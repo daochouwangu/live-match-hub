@@ -153,6 +153,27 @@ body {
   background: var(--surface-hover);
 }
 
+.subscribe-btn {
+  height: 36px;
+  padding: 0 12px;
+  border-radius: 10px;
+  border: 1px solid color-mix(in srgb, var(--accent) 45%, var(--border));
+  background: color-mix(in srgb, var(--accent) 14%, var(--surface));
+  color: var(--accent);
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  transition: all 0.15s;
+  white-space: nowrap;
+}
+
+.subscribe-btn:hover {
+  background: color-mix(in srgb, var(--accent) 24%, var(--surface));
+}
+
 /* 主体 */
 .main-content {
   flex: 1;
@@ -571,14 +592,47 @@ body {
 .team-inline {
   display: inline-flex;
   align-items: center;
-  gap: 6px;
+  gap: 7px;
+}
+
+.team-logo-wrap {
+  width: 24px;
+  height: 24px;
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.9);
+  padding: 2px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.18);
+}
+
+[data-theme="light"] .team-logo-wrap {
+  background: #ffffff;
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  box-shadow: none;
 }
 
 .team-logo {
   width: 20px;
   height: 20px;
   object-fit: contain;
-  border-radius: 4px;
+  display: block;
+}
+
+.team-badge {
+  width: 24px;
+  height: 24px;
+  border-radius: 6px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.68rem;
+  font-weight: 700;
+  color: #ffffff;
+  flex-shrink: 0;
+  letter-spacing: -0.03em;
 }
 
 .vs-sep {
@@ -694,6 +748,199 @@ body {
   flex-direction: column;
   gap: 4px;
   text-align: center;
+}
+
+/* 订阅日历弹窗 */
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  background: rgba(2, 6, 23, 0.68);
+  backdrop-filter: blur(4px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+
+.modal-backdrop.hidden {
+  display: none;
+}
+
+.modal-card {
+  width: 100%;
+  max-width: 500px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 18px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.modal-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.modal-header h2 {
+  font-size: 1.05rem;
+  font-weight: 700;
+}
+
+.modal-desc {
+  margin-top: 4px;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.sub-scope-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.sub-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.sub-action-btn {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 11px 14px;
+  border-radius: 12px;
+  text-decoration: none;
+  color: var(--text);
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  transition: all 0.15s;
+}
+
+.sub-action-btn span {
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.sub-action-btn small {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+.sub-action-btn:hover {
+  border-color: var(--accent);
+  background: var(--surface-hover);
+}
+
+.sub-action-btn.primary {
+  background: color-mix(in srgb, var(--accent) 16%, var(--surface-2));
+  border-color: color-mix(in srgb, var(--accent) 50%, var(--border));
+}
+
+.sub-action-btn.primary span {
+  color: var(--accent);
+}
+
+.sub-copy-box {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding-top: 6px;
+  border-top: 1px solid var(--border);
+}
+
+.sub-copy-box label {
+  font-size: 0.76rem;
+  color: var(--text-muted);
+}
+
+.sub-copy-row {
+  display: flex;
+  gap: 8px;
+}
+
+.sub-copy-row input {
+  flex: 1;
+  min-width: 0;
+  padding: 7px 10px;
+  border-radius: 9px;
+  border: 1px solid var(--border);
+  background: var(--surface-2);
+  color: var(--text-muted);
+  font-size: 0.78rem;
+  outline: none;
+}
+
+.copy-btn {
+  padding: 0 12px;
+  border-radius: 9px;
+  border: 1px solid var(--accent);
+  background: color-mix(in srgb, var(--accent) 16%, transparent);
+  color: var(--accent);
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.copy-btn:hover {
+  background: color-mix(in srgb, var(--accent) 28%, transparent);
+}
+
+/* 单场日历悬浮菜单 */
+.cal-popover {
+  position: fixed;
+  z-index: 55;
+  min-width: 228px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 6px;
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.42);
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.cal-popover.hidden {
+  display: none;
+}
+
+.cal-pop-item {
+  width: 100%;
+  text-align: left;
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: none;
+  background: transparent;
+  color: var(--text);
+  font-size: 0.82rem;
+  font-weight: 500;
+  text-decoration: none;
+  cursor: pointer;
+  display: block;
+}
+
+.cal-pop-item:hover {
+  background: var(--surface-hover);
+  color: var(--accent);
+}
+
+.cal-pop-item.subtle {
+  color: var(--text-muted);
+  font-size: 0.76rem;
+}
+
+.cal-pop-divider {
+  height: 1px;
+  background: var(--border);
+  margin: 4px 2px;
 }
 
 /* 移动端响应式 */

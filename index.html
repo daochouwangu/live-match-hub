@@ -27,6 +27,9 @@
           <span>北京时间</span>
           <strong id="bjt-clock">--:--:--</strong>
         </div>
+        <button id="subscribe-open-btn" class="subscribe-btn" type="button" title="一键同步到手机/电脑日历，免下载文件">
+          📅 订阅日历
+        </button>
         <button id="theme-toggle" class="icon-btn" type="button" title="切换深色/浅色主题" aria-label="切换主题">
           ☀️
         </button>
@@ -121,6 +124,62 @@
       </p>
     </div>
   </footer>
+
+  <!-- 免下载一键订阅日历弹窗 -->
+  <div id="subscribe-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="subscribe-modal-title">
+    <div class="modal-card">
+      <div class="modal-header">
+        <div>
+          <h2 id="subscribe-modal-title">📅 一键订阅到系统日历（免下载）</h2>
+          <p class="modal-desc">订阅后无需手动下载文件，赛程更新会自动同步到你的日历，并提前 15 分钟提醒。</p>
+        </div>
+        <button id="subscribe-close-btn" class="icon-btn" type="button" aria-label="关闭">✕</button>
+      </div>
+
+      <div class="sub-scope-tabs" role="group" aria-label="选择订阅范围">
+        <button class="chip active" data-feed="all" type="button">全部赛程</button>
+        <button class="chip" data-feed="football" type="button">⚽ 仅足球</button>
+        <button class="chip" data-feed="badminton" type="button">🏸 仅羽毛球</button>
+        <button class="chip" data-feed="cs2" type="button">🎮 仅 CS2</button>
+      </div>
+
+      <div class="sub-actions">
+        <a id="sub-apple-link" class="sub-action-btn primary" href="#">
+          <span>🍎 Apple 日历一键订阅（iPhone / iPad / Mac）</span>
+          <small>点击后直接弹出系统“订阅日历”确认，不用下载</small>
+        </a>
+        <a id="sub-google-link" class="sub-action-btn" href="#" target="_blank" rel="noopener noreferrer">
+          <span>📆 Google 日历一键订阅</span>
+          <small>浏览器直达 Google 日历确认添加</small>
+        </a>
+      </div>
+
+      <div class="sub-copy-box">
+        <label for="sub-url-input">或复制订阅地址（Outlook / 飞书 / 钉钉 / 小米 / 华为日历 → 通过网址订阅）：</label>
+        <div class="sub-copy-row">
+          <input id="sub-url-input" type="text" readonly />
+          <button id="sub-copy-btn" class="copy-btn" type="button">复制链接</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 单场比赛免下载加入日历浮层菜单 -->
+  <div id="match-cal-popover" class="cal-popover hidden" role="menu">
+    <a id="pop-google-link" class="cal-pop-item" href="#" target="_blank" rel="noopener noreferrer" role="menuitem">
+      📆 直接加到 Google 日历（免下载）
+    </a>
+    <a id="pop-outlook-link" class="cal-pop-item" href="#" target="_blank" rel="noopener noreferrer" role="menuitem">
+      📨 直接加到 Outlook 日历（免下载）
+    </a>
+    <button id="pop-subscribe-btn" class="cal-pop-item" type="button" role="menuitem">
+      🍎 iPhone / Mac 一键订阅自动同步
+    </button>
+    <div class="cal-pop-divider"></div>
+    <button id="pop-ics-btn" class="cal-pop-item subtle" type="button" role="menuitem">
+      ⬇️ 备用：下载单场 .ics 文件
+    </button>
+  </div>
 
   <script src="./assets/app.js"></script>
 </body>

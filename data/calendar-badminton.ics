@@ -1,0 +1,94 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//LiveMatchHub//CalendarFeed//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:观赛时间表 · 羽毛球（BWF）
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:bwf-tmt-6029@live-match-hub
+DTSTAMP:20261224T130929Z
+DTSTART:20270112T020000Z
+DTEND:20270112T040000Z
+SUMMARY:[Continental Team Championships] 亚洲羽毛球混合团体锦标赛（TSINGTAO Badminton Asia Mixed Team Championship 2027）
+DESCRIPTION:北京时间 2027-01-12 10:00\n赛事：Continental Team Championships 赛期 01/12 - 01/17（开赛后自动更新单场时间）\n直播入口：https://www.youtube.com/@bwftv/streams
+LOCATION:China
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:比赛即将开始：[Continental Team Championships] 亚洲羽毛球混合团体锦标赛（TSINGTAO Badminton Asia Mixed Team Championship 2027）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bwf-tmt-5945@live-match-hub
+DTSTAMP:20261224T130929Z
+DTSTART:20270121T020000Z
+DTEND:20270121T040000Z
+SUMMARY:[BWF World Tour Super 1000] 马来西亚羽毛球公开赛（PETRONAS Malaysia Open 2027）
+DESCRIPTION:北京时间 2027-01-21 10:00\n赛事：BWF World Tour Super 1000 赛期 01/21 - 01/31（开赛后自动更新单场时间）\n直播入口：https://www.youtube.com/@bwftv/streams
+LOCATION:Malaysia
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:比赛即将开始：[BWF World Tour Super 1000] 马来西亚羽毛球公开赛（PETRONAS Malaysia Open 2027）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bwf-tmt-5947@live-match-hub
+DTSTAMP:20261224T130929Z
+DTSTART:20270202T020000Z
+DTEND:20270202T040000Z
+SUMMARY:[BWF World Tour Super 750] 印度羽毛球公开赛（YONEX India Open 2027）
+DESCRIPTION:北京时间 2027-02-02 10:00\n赛事：BWF World Tour Super 750 赛期 02/02 - 02/07（开赛后自动更新单场时间）\n直播入口：https://www.youtube.com/@bwftv/streams
+LOCATION:India
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:比赛即将开始：[BWF World Tour Super 750] 印度羽毛球公开赛（YONEX India Open 2027）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bwf-tmt-5944@live-match-hub
+DTSTAMP:20261224T130929Z
+DTSTART:20270209T020000Z
+DTEND:20270209T040000Z
+SUMMARY:[BWF World Tour Super 500] 印尼羽毛球大师赛（DAIHATSU Indonesia Masters 2027）
+DESCRIPTION:北京时间 2027-02-09 10:00\n赛事：BWF World Tour Super 500 赛期 02/09 - 02/14（开赛后自动更新单场时间）\n直播入口：https://www.youtube.com/@bwftv/streams
+LOCATION:Indonesia
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:比赛即将开始：[BWF World Tour Super 500] 印尼羽毛球大师赛（DAIHATSU Indonesia Masters 2027）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bwf-tmt-5993@live-match-hub
+DTSTAMP:20261224T130929Z
+DTSTART:20270216T020000Z
+DTEND:20270216T040000Z
+SUMMARY:[BWF World Tour Super 300] 泰国羽毛球大师赛（Thailand Masters 2027）
+DESCRIPTION:北京时间 2027-02-16 10:00\n赛事：BWF World Tour Super 300 赛期 02/16 - 02/21（开赛后自动更新单场时间）\n直播入口：https://www.youtube.com/@bwftv/streams
+LOCATION:Thailand
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:比赛即将开始：[BWF World Tour Super 300] 泰国羽毛球大师赛（Thailand Masters 2027）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bwf-tmt-5971@live-match-hub
+DTSTAMP:20261224T130929Z
+DTSTART:20270223T020000Z
+DTEND:20270223T040000Z
+SUMMARY:[BWF World Tour Super 500] 德国羽毛球公开赛（YONEX German Open 2027）
+DESCRIPTION:北京时间 2027-02-23 10:00\n赛事：BWF World Tour Super 500 赛期 02/23 - 02/28（开赛后自动更新单场时间）\n直播入口：https://www.youtube.com/@bwftv/streams
+LOCATION:Germany
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:比赛即将开始：[BWF World Tour Super 500] 德国羽毛球公开赛（YONEX German Open 2027）
+END:VALARM
+END:VEVENT
+END:VCALENDAR

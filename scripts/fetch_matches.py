@@ -19,6 +19,7 @@ import os
 import re
 import sys
 import time
+import unicodedata
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -66,6 +67,8 @@ FOOTBALL_TEAM_ZH: dict[str, str] = {
     "Crystal Palace": "水晶宫",
     "Everton": "埃弗顿",
     "Fulham": "富勒姆",
+    "Hull": "赫尔城",
+    "Hull City": "赫尔城",
     "Ipswich": "伊普斯维奇",
     "Ipswich Town": "伊普斯维奇",
     "Leeds": "利兹联",
@@ -74,6 +77,7 @@ FOOTBALL_TEAM_ZH: dict[str, str] = {
     "Leicester City": "莱斯特城",
     "Liverpool": "利物浦",
     "Luton": "卢顿",
+    "Luton Town": "卢顿",
     "Man City": "曼城",
     "Manchester City": "曼城",
     "Man Utd": "曼联",
@@ -81,14 +85,19 @@ FOOTBALL_TEAM_ZH: dict[str, str] = {
     "Middlesbrough": "米德尔斯堡",
     "Newcastle": "纽卡斯尔联",
     "Newcastle United": "纽卡斯尔联",
+    "Norwich": "诺维奇",
+    "Norwich City": "诺维奇",
     "Nott'm Forest": "诺丁汉森林",
     "Nottingham Forest": "诺丁汉森林",
     "Sheffield Utd": "谢菲尔德联",
+    "Sheffield United": "谢菲尔德联",
     "Southampton": "南安普顿",
     "Spurs": "热刺",
     "Tottenham": "热刺",
     "Tottenham Hotspur": "热刺",
     "Sunderland": "桑德兰",
+    "Watford": "沃特福德",
+    "West Brom": "西布朗",
     "West Ham": "西汉姆联",
     "West Ham United": "西汉姆联",
     "Wolves": "狼队",
@@ -101,12 +110,14 @@ FOOTBALL_TEAM_ZH: dict[str, str] = {
     "Atlético de Madrid": "马德里竞技",
     "Atlético Madrid": "马德里竞技",
     "Atletico Madrid": "马德里竞技",
+    "Atleti": "马德里竞技",
     "Athletic Club": "毕尔巴鄂竞技",
     "Athletic Bilbao": "毕尔巴鄂竞技",
     "Real Sociedad": "皇家社会",
     "Villarreal": "比利亚雷亚尔",
     "Villarreal CF": "比利亚雷亚尔",
     "Real Betis": "皇家贝蒂斯",
+    "Real Betis Balompié": "皇家贝蒂斯",
     "Sevilla": "塞维利亚",
     "Sevilla FC": "塞维利亚",
     "Valencia": "瓦伦西亚",
@@ -123,6 +134,7 @@ FOOTBALL_TEAM_ZH: dict[str, str] = {
     "RCD Mallorca": "马略卡",
     "Mallorca": "马略卡",
     "RCD Espanyol": "西班牙人",
+    "RCD Espanyol de Barcelona": "西班牙人",
     "Espanyol": "西班牙人",
     "Deportivo Alavés": "阿拉维斯",
     "Alavés": "阿拉维斯",
@@ -131,22 +143,31 @@ FOOTBALL_TEAM_ZH: dict[str, str] = {
     "CD Leganés": "莱加内斯",
     "Levante UD": "莱万特",
     "Elche CF": "埃尔切",
+    "Málaga CF": "马拉加",
+    "Málaga": "马拉加",
     "Real Oviedo": "奥维耶多",
-    # 欧冠常见豪门
+    # 欧冠常见豪门及参赛队
     "Bayern München": "拜仁慕尼黑",
     "Bayern Munich": "拜仁慕尼黑",
     "FC Bayern München": "拜仁慕尼黑",
     "Borussia Dortmund": "多特蒙德",
+    "B. Dortmund": "多特蒙德",
     "Bayer Leverkusen": "勒沃库森",
     "Bayer 04 Leverkusen": "勒沃库森",
     "RB Leipzig": "RB莱比锡",
+    "Leipzig": "RB莱比锡",
     "VfB Stuttgart": "斯图加特",
+    "Stuttgart": "斯图加特",
     "Eintracht Frankfurt": "法兰克福",
     "Paris Saint-Germain": "巴黎圣日耳曼",
+    "Paris": "巴黎圣日耳曼",
     "PSG": "巴黎圣日耳曼",
     "AS Monaco": "摩纳哥",
+    "Monaco": "摩纳哥",
     "Lille": "里尔",
     "LOSC Lille": "里尔",
+    "Lens": "朗斯",
+    "RC Lens": "朗斯",
     "Marseille": "马赛",
     "Olympique de Marseille": "马赛",
     "Inter": "国际米兰",
@@ -160,10 +181,14 @@ FOOTBALL_TEAM_ZH: dict[str, str] = {
     "SSC Napoli": "那不勒斯",
     "Bologna": "博洛尼亚",
     "AS Roma": "罗马",
+    "Roma": "罗马",
+    "Como": "科莫",
+    "Como 1907": "科莫",
     "Benfica": "本菲卡",
     "SL Benfica": "本菲卡",
     "Sporting CP": "葡萄牙体育",
     "FC Porto": "波尔图",
+    "Porto": "波尔图",
     "PSV": "埃因霍温",
     "PSV Eindhoven": "埃因霍温",
     "Feyenoord": "费耶诺德",
@@ -171,15 +196,131 @@ FOOTBALL_TEAM_ZH: dict[str, str] = {
     "Celtic": "凯尔特人",
     "Club Brugge": "布鲁日",
     "Shakhtar Donetsk": "顿涅茨克矿工",
+    "Shakhtar": "顿涅茨克矿工",
     "Galatasaray": "加拉塔萨雷",
     "Fenerbahçe": "费内巴切",
     "Salzburg": "萨尔茨堡红牛",
     "RB Salzburg": "萨尔茨堡红牛",
+    "LASK": "林茨",
     "Slavia Praha": "布拉格斯拉维亚",
     "Sparta Praha": "布拉格斯巴达",
+    "S. Bratislava": "布拉迪斯拉发",
+    "Slovan Bratislava": "布拉迪斯拉发",
     "Dinamo Zagreb": "萨格勒布迪纳摩",
     "Olympiacos": "奥林匹亚科斯",
+    "AEK Athens": "雅典AEK",
+    "Bodø/Glimt": "博德闪耀",
+    "Viking": "维京",
+    "Sabah": "萨巴赫",
 }
+
+# 足球队徽映射辅助：别名 -> luukhopman/football-logos 常见标准英文名
+FOOTBALL_LOGO_ALIASES: dict[str, str] = {
+    "man utd": "manchester united",
+    "man city": "manchester city",
+    "spurs": "tottenham hotspur",
+    "nott'm forest": "nottingham forest",
+    "wolves": "wolverhampton wanderers",
+    "atleti": "atletico de madrid",
+    "b. dortmund": "borussia dortmund",
+    "paris": "paris saint germain",
+    "psg": "paris saint germain",
+    "inter": "inter milan",
+    "bayern münchen": "bayern munich",
+    "ipswich": "ipswich town",
+    "leeds": "leeds united",
+    "brighton": "brighton hove albion",
+    "newcastle": "newcastle united",
+    "west ham": "west ham united",
+    "leicester": "leicester city",
+    "porto": "fc porto",
+    "roma": "as roma",
+    "leipzig": "rb leipzig",
+    "stuttgart": "vfb stuttgart",
+    "lens": "rc lens",
+    "lille": "losc lille",
+    "como": "como 1907",
+    "shakhtar": "shakhtar donetsk",
+    "psv": "psv eindhoven",
+    "rcd espanyol de barcelona": "rcd espanyol barcelona",
+    "real betis": "real betis balompie",
+    "slavia praha": "sk slavia prague",
+}
+
+# 已实测验证的官方队徽直链兜底（用于未收录在开源仓库中的部分升班马/球队）
+FOOTBALL_LOGO_DIRECT: dict[str, str] = {
+    "hull": "https://crests.football-data.org/322.png",
+    "hull city": "https://crests.football-data.org/322.png",
+    "coventry": "https://crests.football-data.org/1076.png",
+    "coventry city": "https://crests.football-data.org/1076.png",
+    "málaga cf": "https://crests.football-data.org/84.png",
+    "málaga": "https://crests.football-data.org/84.png",
+    "malaga cf": "https://crests.football-data.org/84.png",
+}
+
+_FOOTBALL_LOGO_INDEX_CACHE: tuple[dict[str, str], dict[str, str]] | None = None
+
+
+def _norm_logo_strict(s: str) -> str:
+    s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode("ascii").lower()
+    return re.sub(r"[^a-z0-9]+", " ", s).strip()
+
+
+def _norm_logo_loose(s: str) -> str:
+    s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode("ascii").lower()
+    s = re.sub(
+        r"\b(fc|cf|afc|sc|ud|cd|ca|rc|rcd|sl|ac|as|ss|ssc|sk|fk|bk|if|nk|ogc|osc|losc|rb|vfb|sv|tsg|fsv|bsc|sg|tsv|de|la|el|club|city|united|utd|town|albion|hotspur|wanderers|athletic|atletico)\b",
+        " ",
+        s,
+    )
+    return re.sub(r"[^a-z0-9]+", " ", s).strip()
+
+
+def get_football_logo_index() -> tuple[dict[str, str], dict[str, str]]:
+    """拉取一次 jsDelivr 开源队徽目录索引（1,700+ 支俱乐部透明 PNG）。"""
+    global _FOOTBALL_LOGO_INDEX_CACHE
+    if _FOOTBALL_LOGO_INDEX_CACHE is not None:
+        return _FOOTBALL_LOGO_INDEX_CACHE
+
+    by_strict: dict[str, str] = {}
+    by_loose: dict[str, str] = {}
+    try:
+        log("加载开源足球队徽索引 (jsDelivr)")
+        data = http_get_json("https://data.jsdelivr.com/v1/packages/gh/luukhopman/football-logos@master?structure=flat")
+        pngs = [f["name"] for f in data.get("files", []) if isinstance(f, dict) and str(f.get("name", "")).endswith(".png")]
+        # 优先使用 /logos/ 最新版队徽，其次 /history/
+        pngs.sort(key=lambda p: (0 if p.startswith("/logos/") else 1, p))
+        for path in pngs:
+            stem = path.rsplit("/", 1)[-1][:-4]
+            encoded_path = urllib.parse.quote(path, safe="/")
+            url = f"https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master{encoded_path}"
+            by_strict.setdefault(_norm_logo_strict(stem), url)
+            loose = _norm_logo_loose(stem)
+            if loose:
+                by_loose.setdefault(loose, url)
+    except Exception as exc:
+        log(f"队徽索引加载失败（将使用直链与前端文字徽章兜底）: {exc}")
+
+    _FOOTBALL_LOGO_INDEX_CACHE = (by_strict, by_loose)
+    return _FOOTBALL_LOGO_INDEX_CACHE
+
+
+def resolve_football_logo(team_en: str) -> str:
+    if not team_en:
+        return ""
+    low = team_en.strip().lower()
+    if low in FOOTBALL_LOGO_DIRECT:
+        return FOOTBALL_LOGO_DIRECT[low]
+
+    by_strict, by_loose = get_football_logo_index()
+    alias = FOOTBALL_LOGO_ALIASES.get(low, team_en)
+    strict_key = _norm_logo_strict(alias)
+    if strict_key in by_strict:
+        return by_strict[strict_key]
+    loose_key = _norm_logo_loose(alias)
+    if loose_key and loose_key in by_loose:
+        return by_loose[loose_key]
+    return ""
 
 BWF_EVENT_ZH = {
     "MS": "男单",
@@ -380,8 +521,8 @@ def fetch_football_fixturedownload(now_utc: datetime, window_past_days: int = 2,
                 "league": league_label,
                 "round": round_label,
                 "title": f"{home_zh} vs {away_zh}",
-                "home": {"name": home_zh, "en": home_en},
-                "away": {"name": away_zh, "en": away_en},
+                "home": {"name": home_zh, "en": home_en, "logo": resolve_football_logo(home_en)},
+                "away": {"name": away_zh, "en": away_en, "logo": resolve_football_logo(away_en)},
                 "venue": row.get("Location") or "",
                 "status": status,
                 "score": score_str,
@@ -534,15 +675,16 @@ def parse_bwf_date(raw: str | None) -> datetime | None:
     return None
 
 
-def bwf_player_names(team_obj: dict[str, Any] | None) -> tuple[str, str]:
+def bwf_player_names(team_obj: dict[str, Any] | None) -> tuple[str, str, str]:
     if not isinstance(team_obj, dict):
-        return "待定", ""
+        return "待定", "", ""
     players = team_obj.get("players") or []
     names = [p.get("nameDisplay") or p.get("nameShort") or "" for p in players if isinstance(p, dict)]
     names = [n.strip() for n in names if n.strip()]
     country = (team_obj.get("countryCode") or "").strip()
+    flag_url = (team_obj.get("countryFlagUrl") or "").strip()
     display = " / ".join(names) if names else (team_obj.get("teamName") or "待定")
-    return display, country
+    return display, country, flag_url
 
 
 def bwf_watch_links(tmt_name: str, tmt_url: str | None = None) -> list[dict[str, str]]:
@@ -644,8 +786,8 @@ def fetch_badminton_bwf(now_utc: datetime) -> list[dict[str, Any]]:
                 if not dt_utc:
                     continue
 
-                p1_name, p1_cc = bwf_player_names(m.get("team1"))
-                p2_name, p2_cc = bwf_player_names(m.get("team2"))
+                p1_name, p1_cc, p1_flag = bwf_player_names(m.get("team1"))
+                p2_name, p2_cc, p2_flag = bwf_player_names(m.get("team2"))
                 ev_code = (m.get("eventName") or "").strip().upper()
                 ev_zh = BWF_EVENT_ZH.get(ev_code, ev_code or "单项")
                 court = (m.get("courtName") or "").strip()
@@ -683,8 +825,8 @@ def fetch_badminton_bwf(now_utc: datetime) -> list[dict[str, Any]]:
                     "league": tmt_name,
                     "round": f"{ev_zh} · {rnd}".strip(" ·"),
                     "title": f"{p1_name} vs {p2_name}",
-                    "home": {"name": p1_name, "en": p1_name, "country": p1_cc},
-                    "away": {"name": p2_name, "en": p2_name, "country": p2_cc},
+                    "home": {"name": p1_name, "en": p1_name, "country": p1_cc, "logo": p1_flag},
+                    "away": {"name": p2_name, "en": p2_name, "country": p2_cc, "logo": p2_flag},
                     "venue": f"{t.get('city') or ''} {court}".strip(),
                     "status": status,
                     "score": score_str,
@@ -1049,6 +1191,74 @@ def deduplicate_matches(matches: list[dict[str, Any]]) -> list[dict[str, Any]]:
     return result
 
 
+def _ics_escape(text: str) -> str:
+    return (
+        str(text or "")
+        .replace("\\", "\\\\")
+        .replace(";", "\\;")
+        .replace(",", "\\,")
+        .replace("\r\n", "\\n")
+        .replace("\n", "\\n")
+    )
+
+
+def write_ics_subscription_feeds(all_matches: list[dict[str, Any]], now_utc: datetime) -> None:
+    """生成可直接通过 webcal:// 订阅的静态日历文件（支持 Apple/Google/Outlook/手机日历自动同步）。"""
+    stamp = now_utc.strftime("%Y%m%dT%H%M%SZ")
+    feeds = [
+        ("calendar.ics", "观赛时间表 · 全部赛程", all_matches),
+        ("calendar-football.ics", "观赛时间表 · 足球（英超/欧冠/巴萨皇马）", [m for m in all_matches if m.get("category") == "football"]),
+        ("calendar-badminton.ics", "观赛时间表 · 羽毛球（BWF）", [m for m in all_matches if m.get("category") == "badminton"]),
+        ("calendar-cs2.ics", "观赛时间表 · CS2 赛事", [m for m in all_matches if m.get("category") == "cs2"]),
+    ]
+
+    for filename, cal_name, items in feeds:
+        lines = [
+            "BEGIN:VCALENDAR",
+            "VERSION:2.0",
+            "PRODID:-//LiveMatchHub//CalendarFeed//CN",
+            "CALSCALE:GREGORIAN",
+            "METHOD:PUBLISH",
+            f"X-WR-CALNAME:{_ics_escape(cal_name)}",
+            "X-WR-TIMEZONE:Asia/Shanghai",
+            "REFRESH-INTERVAL;VALUE=DURATION:PT1H",
+            "X-PUBLISHED-TTL:PT1H",
+        ]
+        for m in items:
+            if m.get("status") == "finished":
+                continue
+            utc_str = m.get("start_time_utc")
+            if not utc_str:
+                continue
+            try:
+                dt_start = datetime.fromisoformat(utc_str.replace("Z", "+00:00")).astimezone(UTC)
+            except ValueError:
+                continue
+            dt_end = dt_start + timedelta(hours=2)
+            first_link = (m.get("watch_links") or [{}])[0].get("url", "")
+            summary = f"[{m.get('league', '')}] {m.get('title', '')}".strip()
+            desc = f"北京时间 {m.get('start_time_bjt', '')}\n赛事：{m.get('league', '')} {m.get('round', '')}\n直播入口：{first_link}"
+            lines.extend([
+                "BEGIN:VEVENT",
+                f"UID:{m.get('id')}@live-match-hub",
+                f"DTSTAMP:{stamp}",
+                f"DTSTART:{dt_start.strftime('%Y%m%dT%H%M%SZ')}",
+                f"DTEND:{dt_end.strftime('%Y%m%dT%H%M%SZ')}",
+                f"SUMMARY:{_ics_escape(summary)}",
+                f"DESCRIPTION:{_ics_escape(desc)}",
+                f"LOCATION:{_ics_escape(m.get('venue') or m.get('league') or '')}",
+                "BEGIN:VALARM",
+                "TRIGGER:-PT15M",
+                "ACTION:DISPLAY",
+                f"DESCRIPTION:{_ics_escape('比赛即将开始：' + summary)}",
+                "END:VALARM",
+                "END:VEVENT",
+            ])
+        lines.append("END:VCALENDAR")
+        (DATA_DIR / filename).write_text("\r\n".join(lines) + "\r\n", encoding="utf-8")
+    log("已生成日历订阅源: calendar.ics / calendar-football.ics / calendar-badminton.ics / calendar-cs2.ics")
+
+
 def main() -> int:
     now_utc = datetime.now(UTC)
     now_bjt = now_utc.astimezone(BJT)
@@ -1117,6 +1327,7 @@ def main() -> int:
 
     DATA_DIR.mkdir(parents=True, exist_ok=True)
     OUTPUT_FILE.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
+    write_ics_subscription_feeds(all_matches, now_utc)
     log(
         f"写入完成: {OUTPUT_FILE} | 总计 {counts['total']} 条 "
         f"(足球 {counts['football']}, 羽毛球 {counts['badminton']}, CS2 {counts['cs2']}, 进行中 {counts['live']})"

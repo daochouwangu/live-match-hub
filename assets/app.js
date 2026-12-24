@@ -13,12 +13,27 @@
     highlightOnly: false,
     search: "",
     favorites: new Set(),
+    subFeed: "all",        // all | football | badminton | cs2
+    activePopoverMatchId: null,
   };
 
   // DOM 引用
   const els = {
     clock: document.getElementById("bjt-clock"),
     themeToggle: document.getElementById("theme-toggle"),
+    subscribeOpenBtn: document.getElementById("subscribe-open-btn"),
+    subscribeModal: document.getElementById("subscribe-modal"),
+    subscribeCloseBtn: document.getElementById("subscribe-close-btn"),
+    subScopeBtns: document.querySelectorAll(".sub-scope-tabs .chip"),
+    subAppleLink: document.getElementById("sub-apple-link"),
+    subGoogleLink: document.getElementById("sub-google-link"),
+    subUrlInput: document.getElementById("sub-url-input"),
+    subCopyBtn: document.getElementById("sub-copy-btn"),
+    calPopover: document.getElementById("match-cal-popover"),
+    popGoogleLink: document.getElementById("pop-google-link"),
+    popOutlookLink: document.getElementById("pop-outlook-link"),
+    popSubscribeBtn: document.getElementById("pop-subscribe-btn"),
+    popIcsBtn: document.getElementById("pop-ics-btn"),
     categoryTabs: document.querySelectorAll(".tab-btn"),
     footballSubRow: document.getElementById("football-subfilters"),
     footballSubBtns: document.querySelectorAll("#football-subfilters .chip"),
@@ -182,7 +197,143 @@
     } catch (_) {}
   }
 
-  // 生成单场比赛 .ics 日历文件（提前15分钟提醒）
+  const BADGE_PALETTE = [
+    "#0f766e", "#1d4ed8", "#7c3aed", "#b45309",
+    "#be123c", "#0369a1", "#4338ca", "#047857",
+  ];
+
+  function teamBadgeHtml(team, hidden = false) {
+    const name = String(team?.name || team?.en || "?").trim();
+    let hash = 0;
+    for (let i = 0; i < name.length; i++) {
+      hash = ((hash << 5) - hash + name.charCodeAt(i)) | 0;
+    }
+    const color = BADGE_PALETTE[Math.abs(hash) % BADGE_PALETTE.length];
+    const isCjk = /[\u4e00-\u9fff]/.test(name);
+    const shortText = isCjk
+      ? name.replace(/[·\s]/g, "").slice(0, 2)
+      : name
+          .split(/\s+/)
+          .filter(Boolean)
+          .slice(0, 2)
+          .map((w) => w[0])
+          .join("")
+          .toUpperCase() || "?";
+    const hideStyle = hidden ? "display:none;" : "";
+    return `<span class="team-badge" style="${hideStyle}background:${color}">${escapeHtml(shortText)}</span>`;
+  }
+
+  function teamIconHtml(team) {
+    if (!team?.logo) return teamBadgeHtml(team, false);
+    const fallback = teamBadgeHtml(team, true);
+    return (
+      `<span class="team-logo-wrap">` +
+      `<img class="team-logo" src="${escapeHtml(team.logo)}" alt="" loading="lazy" referrerpolicy="no-referrer" ` +
+      `onerror="this.parentElement.style.display='none';this.parentElement.nextElementSibling.style.display='inline-flex';" />` +
+      `</span>${fallback}`
+    );
+  }
+
+  function buildCalendarFeedUrls(feedKey) {
+    const fileMap = {
+      all: "data/calendar.ics",
+      football: "data/calendar-football.ics",
+      badminton: "data/calendar-badminton.ics",
+      cs2: "data/calendar-cs2.ics",
+    };
+    const relPath = fileMap[feedKey] || fileMap.all;
+    const isHttp = window.location.protocol === "http:" || window.location.protocol === "https:";
+    const httpsUrl = isHttp
+      ? new URL(relPath, window.location.href).href
+      : `https://daochouwangu.github.io/live-match-hub/${relPath}`;
+    const webcalUrl = httpsUrl.replace(/^https?:\/\//i, "webcal://");
+    const googleSubUrl = `https://calendar.google.com/calendar/r?cid=${encodeURIComponent(webcalUrl)}`;
+    return { httpsUrl, webcalUrl, googleSubUrl };
+  }
+
+  function updateSubscribeModalLinks() {
+    const { httpsUrl, webcalUrl, googleSubUrl } = buildCalendarFeedUrls(state.subFeed);
+    els.subAppleLink.href = webcalUrl;
+    els.subGoogleLink.href = googleSubUrl;
+    els.subUrlInput.value = httpsUrl;
+    els.subScopeBtns.forEach((b) => b.classList.toggle("active", b.dataset.feed === state.subFeed));
+  }
+
+  function openSubscribeModal(defaultFeed) {
+    closeCalPopover();
+    if (defaultFeed && ["all", "football", "badminton", "cs2"].includes(defaultFeed)) {
+      state.subFeed = defaultFeed;
+    } else if (["football", "badminton", "cs2"].includes(state.category)) {
+      state.subFeed = state.category;
+    } else {
+      state.subFeed = "all";
+    }
+    updateSubscribeModalLinks();
+    els.subscribeModal.classList.remove("hidden");
+  }
+
+  function closeSubscribeModal() {
+    els.subscribeModal.classList.add("hidden");
+  }
+
+  function buildSingleMatchCalendarUrls(match) {
+    const startMs = Date.parse(match.start_time_utc);
+    if (Number.isNaN(startMs)) return null;
+    const endMs = startMs + 2 * 60 * 60 * 1000;
+    const fmtGoogle = (ms) => new Date(ms).toISOString().replace(/[-:]/g, "").split(".")[0] + "Z";
+    const fmtIso = (ms) => new Date(ms).toISOString().split(".")[0] + "Z";
+    const firstWatch = (match.watch_links && match.watch_links[0]?.url) || "";
+    const title = `[${match.league}] ${match.title}`;
+    const details = `北京时间：${match.start_time_bjt}\n赛事：${match.league} ${match.round || ""}\n直播入口：${firstWatch}`;
+    const location = match.venue || match.league || "";
+
+    const googleUrl =
+      "https://calendar.google.com/calendar/render?action=TEMPLATE" +
+      `&text=${encodeURIComponent(title)}` +
+      `&dates=${fmtGoogle(startMs)}/${fmtGoogle(endMs)}` +
+      `&details=${encodeURIComponent(details)}` +
+      `&location=${encodeURIComponent(location)}`;
+
+    const outlookUrl =
+      "https://outlook.live.com/calendar/0/deeplink/compose?path=/calendar/action/compose&rru=addevent" +
+      `&subject=${encodeURIComponent(title)}` +
+      `&startdt=${encodeURIComponent(fmtIso(startMs))}` +
+      `&enddt=${encodeURIComponent(fmtIso(endMs))}` +
+      `&body=${encodeURIComponent(details)}` +
+      `&location=${encodeURIComponent(location)}`;
+
+    return { googleUrl, outlookUrl };
+  }
+
+  function openCalPopover(match, anchorEl) {
+    const urls = buildSingleMatchCalendarUrls(match);
+    if (!urls) return;
+    state.activePopoverMatchId = match.id;
+    els.popGoogleLink.href = urls.googleUrl;
+    els.popOutlookLink.href = urls.outlookUrl;
+    els.calPopover.classList.remove("hidden");
+
+    const rect = anchorEl.getBoundingClientRect();
+    const popW = els.calPopover.offsetWidth || 236;
+    const popH = els.calPopover.offsetHeight || 168;
+    let left = rect.right - popW;
+    if (left < 10) left = 10;
+    if (left + popW > window.innerWidth - 10) left = window.innerWidth - popW - 10;
+
+    let top = rect.bottom + 6;
+    if (top + popH > window.innerHeight - 10) {
+      top = Math.max(10, rect.top - popH - 6);
+    }
+    els.calPopover.style.left = `${left}px`;
+    els.calPopover.style.top = `${top}px`;
+  }
+
+  function closeCalPopover() {
+    state.activePopoverMatchId = null;
+    els.calPopover.classList.add("hidden");
+  }
+
+  // 生成单场比赛 .ics 日历文件（备用）
   function downloadMatchIcs(match) {
     const startMs = Date.parse(match.start_time_utc);
     if (Number.isNaN(startMs)) return;
@@ -331,19 +482,15 @@
           const catLabel = categoryNameMap[m.category] || m.category;
           const timeDisplay = m.is_tournament_preview ? "赛事日" : escapeHtml(m.time_bjt || "--:--");
 
-          const homeLogo = m.home?.logo
-            ? `<img class="team-logo" src="${escapeHtml(m.home.logo)}" alt="" loading="lazy" onerror="this.style.display='none'" />`
-            : "";
-          const awayLogo = m.away?.logo
-            ? `<img class="team-logo" src="${escapeHtml(m.away.logo)}" alt="" loading="lazy" onerror="this.style.display='none'" />`
-            : "";
+          const homeIcon = teamIconHtml(m.home);
+          const awayIcon = teamIconHtml(m.away);
 
           const matchupHtml = m.is_tournament_preview
             ? `<div class="matchup-row"><span>${escapeHtml(m.title)}</span></div>`
             : `<div class="matchup-row">
-                <span class="team-inline">${homeLogo}<span>${escapeHtml(m.home?.name || "")}</span></span>
+                <span class="team-inline">${homeIcon}<span>${escapeHtml(m.home?.name || "")}</span></span>
                 ${m.score ? `<span class="score-pill">${escapeHtml(m.score)}</span>` : `<span class="vs-sep">VS</span>`}
-                <span class="team-inline">${awayLogo}<span>${escapeHtml(m.away?.name || "")}</span></span>
+                <span class="team-inline">${awayIcon}<span>${escapeHtml(m.away?.name || "")}</span></span>
               </div>`;
 
           const linksHtml = (m.watch_links || [])
@@ -378,8 +525,8 @@
                   <button class="mini-btn fav-toggle ${isFav ? "favorited" : ""}" data-id="${escapeHtml(m.id)}" type="button">
                     ${isFav ? "★ 已关注" : "☆ 关注"}
                   </button>
-                  <button class="mini-btn ics-btn" data-id="${escapeHtml(m.id)}" type="button" title="导出日历提醒">
-                    📅 提醒
+                  <button class="mini-btn ics-btn" data-id="${escapeHtml(m.id)}" type="button" title="直接加入日历（免下载）">
+                    📅 加日历
                   </button>
                 </div>
               </div>
@@ -500,9 +647,67 @@
 
       const icsBtn = e.target.closest(".ics-btn");
       if (icsBtn) {
+        e.stopPropagation();
         const id = icsBtn.dataset.id;
+        if (state.activePopoverMatchId === id) {
+          closeCalPopover();
+          return;
+        }
         const match = state.matches.find((m) => m.id === id);
-        if (match) downloadMatchIcs(match);
+        if (match) openCalPopover(match, icsBtn);
+      }
+    });
+
+    // 订阅日历弹窗事件
+    els.subscribeOpenBtn.addEventListener("click", () => openSubscribeModal());
+    els.subscribeCloseBtn.addEventListener("click", closeSubscribeModal);
+    els.subscribeModal.addEventListener("click", (e) => {
+      if (e.target === els.subscribeModal) closeSubscribeModal();
+    });
+    els.subScopeBtns.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        state.subFeed = btn.dataset.feed;
+        updateSubscribeModalLinks();
+      });
+    });
+    els.subCopyBtn.addEventListener("click", async () => {
+      const text = els.subUrlInput.value;
+      try {
+        await navigator.clipboard.writeText(text);
+        els.subCopyBtn.textContent = "已复制 ✓";
+      } catch (_) {
+        els.subUrlInput.select();
+        document.execCommand("copy");
+        els.subCopyBtn.textContent = "已复制 ✓";
+      }
+      setTimeout(() => {
+        els.subCopyBtn.textContent = "复制链接";
+      }, 1800);
+    });
+
+    // 单场加日历浮层事件
+    els.popSubscribeBtn.addEventListener("click", () => {
+      const m = state.matches.find((x) => x.id === state.activePopoverMatchId);
+      openSubscribeModal(m?.category);
+    });
+    els.popIcsBtn.addEventListener("click", () => {
+      const m = state.matches.find((x) => x.id === state.activePopoverMatchId);
+      closeCalPopover();
+      if (m) downloadMatchIcs(m);
+    });
+    els.popGoogleLink.addEventListener("click", closeCalPopover);
+    els.popOutlookLink.addEventListener("click", closeCalPopover);
+
+    document.addEventListener("click", (e) => {
+      if (!els.calPopover.classList.contains("hidden") && !els.calPopover.contains(e.target)) {
+        closeCalPopover();
+      }
+    });
+    window.addEventListener("scroll", closeCalPopover, { passive: true });
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") {
+        closeCalPopover();
+        closeSubscribeModal();
       }
     });
   }

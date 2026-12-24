@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-24T12:56:47Z",
-  "updated_at_bjt": "2026-12-24 20:56:47",
+  "updated_at_utc": "2026-12-24T13:09:29Z",
+  "updated_at_bjt": "2026-12-24 21:09:29",
   "timezone": "Asia/Shanghai (UTC+8)",
   "counts": {
     "total": 98,
@@ -79,11 +79,13 @@
       "title": "阿斯顿维拉 vs 利兹联",
       "home": {
         "name": "阿斯顿维拉",
-        "en": "Aston Villa"
+        "en": "Aston Villa",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Aston%20Villa.png"
       },
       "away": {
         "name": "利兹联",
-        "en": "Leeds"
+        "en": "Leeds",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Leeds%20United.png"
       },
       "venue": "Villa Park",
       "status": "upcoming",
@@ -117,11 +119,13 @@
       "title": "伊普斯维奇 vs 布伦特福德",
       "home": {
         "name": "伊普斯维奇",
-        "en": "Ipswich"
+        "en": "Ipswich",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/history/2024-25/England%20-%20Premier%20League/Ipswich%20Town.png"
       },
       "away": {
         "name": "布伦特福德",
-        "en": "Brentford"
+        "en": "Brentford",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Brentford%20FC.png"
       },
       "venue": "Portman Road",
       "status": "upcoming",
@@ -155,11 +159,13 @@
       "title": "埃弗顿 vs 桑德兰",
       "home": {
         "name": "埃弗顿",
-        "en": "Everton"
+        "en": "Everton",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Everton%20FC.png"
       },
       "away": {
         "name": "桑德兰",
-        "en": "Sunderland"
+        "en": "Sunderland",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Sunderland%20AFC.png"
       },
       "venue": "Hill Dickinson Stadium",
       "status": "upcoming",
@@ -193,11 +199,13 @@
       "title": "富勒姆 vs 布莱顿",
       "home": {
         "name": "富勒姆",
-        "en": "Fulham"
+        "en": "Fulham",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Fulham%20FC.png"
       },
       "away": {
         "name": "布莱顿",
-        "en": "Brighton"
+        "en": "Brighton",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Brighton%20%26%20Hove%20Albion.png"
       },
       "venue": "Craven Cottage",
       "status": "upcoming",
@@ -231,11 +239,13 @@
       "title": "热刺 vs 伯恩茅斯",
       "home": {
         "name": "热刺",
-        "en": "Spurs"
+        "en": "Spurs",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Tottenham%20Hotspur.png"
       },
       "away": {
         "name": "伯恩茅斯",
-        "en": "Bournemouth"
+        "en": "Bournemouth",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/AFC%20Bournemouth.png"
       },
       "venue": "Tottenham Hotspur Stadium",
       "status": "upcoming",
@@ -266,14 +276,16 @@
       "sub_category": "epl",
       "league": "英超",
       "round": "第 17 轮",
-      "title": "Hull vs 利物浦",
+      "title": "赫尔城 vs 利物浦",
       "home": {
-        "name": "Hull",
-        "en": "Hull"
+        "name": "赫尔城",
+        "en": "Hull",
+        "logo": "https://crests.football-data.org/322.png"
       },
       "away": {
         "name": "利物浦",
-        "en": "Liverpool"
+        "en": "Liverpool",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Liverpool%20FC.png"
       },
       "venue": "MKM Stadium",
       "status": "upcoming",
@@ -289,7 +301,7 @@
         },
         {
           "label": "爱奇艺体育",
-          "url": "https://sports.iqiyi.com/search?key=Hull%20%E5%88%A9%E7%89%A9%E6%B5%A6"
+          "url": "https://sports.iqiyi.com/search?key=%E8%B5%AB%E5%B0%94%E5%9F%8E%20%E5%88%A9%E7%89%A9%E6%B5%A6"
         }
       ],
       "source": "FixtureDownload",
@@ -307,11 +319,13 @@
       "title": "纽卡斯尔联 vs 曼城",
       "home": {
         "name": "纽卡斯尔联",
-        "en": "Newcastle"
+        "en": "Newcastle",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Newcastle%20United.png"
       },
       "away": {
         "name": "曼城",
-        "en": "Man City"
+        "en": "Man City",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Manchester%20City.png"
       },
       "venue": "St. James' Park",
       "status": "upcoming",
@@ -345,11 +359,13 @@
       "title": "考文垂 vs 切尔西",
       "home": {
         "name": "考文垂",
-        "en": "Coventry"
+        "en": "Coventry",
+        "logo": "https://crests.football-data.org/1076.png"
       },
       "away": {
         "name": "切尔西",
-        "en": "Chelsea"
+        "en": "Chelsea",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/history/2021-22/England%20-%20Premier%20League/Chelsea.png"
       },
       "venue": "Coventry Building Society Arena",
       "status": "upcoming",
@@ -383,11 +399,13 @@
       "title": "曼联 vs 诺丁汉森林",
       "home": {
         "name": "曼联",
-        "en": "Man Utd"
+        "en": "Man Utd",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Manchester%20United.png"
       },
       "away": {
         "name": "诺丁汉森林",
-        "en": "Nott'm Forest"
+        "en": "Nott'm Forest",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Nottingham%20Forest.png"
       },
       "venue": "Old Trafford",
       "status": "upcoming",
@@ -421,11 +439,13 @@
       "title": "水晶宫 vs 阿森纳",
       "home": {
         "name": "水晶宫",
-        "en": "Crystal Palace"
+        "en": "Crystal Palace",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Crystal%20Palace.png"
       },
       "away": {
         "name": "阿森纳",
-        "en": "Arsenal"
+        "en": "Arsenal",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/history/2021-22/England%20-%20Premier%20League/Arsenal.png"
       },
       "venue": "Selhurst Park",
       "status": "upcoming",
@@ -451,44 +471,6 @@
       "time_bjt": "03:00"
     },
     {
-      "id": "fb-epl-2026-176",
-      "category": "football",
-      "sub_category": "epl",
-      "league": "英超",
-      "round": "第 18 轮",
-      "title": "Hull vs 利兹联",
-      "home": {
-        "name": "Hull",
-        "en": "Hull"
-      },
-      "away": {
-        "name": "利兹联",
-        "en": "Leeds"
-      },
-      "venue": "MKM Stadium",
-      "status": "upcoming",
-      "score": null,
-      "highlight": false,
-      "tags": [
-        "英超"
-      ],
-      "watch_links": [
-        {
-          "label": "咪咕视频（英超）",
-          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
-        },
-        {
-          "label": "爱奇艺体育",
-          "url": "https://sports.iqiyi.com/search?key=Hull%20%E5%88%A9%E5%85%B9%E8%81%94"
-        }
-      ],
-      "source": "FixtureDownload",
-      "start_time_utc": "2026-12-29T19:30:00Z",
-      "start_time_bjt": "2026-12-30 03:30",
-      "date_bjt": "2026-12-30",
-      "time_bjt": "03:30"
-    },
-    {
       "id": "fb-epl-2026-180",
       "category": "football",
       "sub_category": "epl",
@@ -497,11 +479,13 @@
       "title": "热刺 vs 布莱顿",
       "home": {
         "name": "热刺",
-        "en": "Spurs"
+        "en": "Spurs",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Tottenham%20Hotspur.png"
       },
       "away": {
         "name": "布莱顿",
-        "en": "Brighton"
+        "en": "Brighton",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Brighton%20%26%20Hove%20Albion.png"
       },
       "venue": "Tottenham Hotspur Stadium",
       "status": "upcoming",
@@ -527,6 +511,46 @@
       "time_bjt": "03:30"
     },
     {
+      "id": "fb-epl-2026-176",
+      "category": "football",
+      "sub_category": "epl",
+      "league": "英超",
+      "round": "第 18 轮",
+      "title": "赫尔城 vs 利兹联",
+      "home": {
+        "name": "赫尔城",
+        "en": "Hull",
+        "logo": "https://crests.football-data.org/322.png"
+      },
+      "away": {
+        "name": "利兹联",
+        "en": "Leeds",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Leeds%20United.png"
+      },
+      "venue": "MKM Stadium",
+      "status": "upcoming",
+      "score": null,
+      "highlight": false,
+      "tags": [
+        "英超"
+      ],
+      "watch_links": [
+        {
+          "label": "咪咕视频（英超）",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "爱奇艺体育",
+          "url": "https://sports.iqiyi.com/search?key=%E8%B5%AB%E5%B0%94%E5%9F%8E%20%E5%88%A9%E5%85%B9%E8%81%94"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2026-12-29T19:30:00Z",
+      "start_time_bjt": "2026-12-30 03:30",
+      "date_bjt": "2026-12-30",
+      "time_bjt": "03:30"
+    },
+    {
       "id": "fb-epl-2026-174",
       "category": "football",
       "sub_category": "epl",
@@ -535,11 +559,13 @@
       "title": "埃弗顿 vs 曼城",
       "home": {
         "name": "埃弗顿",
-        "en": "Everton"
+        "en": "Everton",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Everton%20FC.png"
       },
       "away": {
         "name": "曼城",
-        "en": "Man City"
+        "en": "Man City",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Manchester%20City.png"
       },
       "venue": "Hill Dickinson Stadium",
       "status": "upcoming",
@@ -573,11 +599,13 @@
       "title": "富勒姆 vs 阿森纳",
       "home": {
         "name": "富勒姆",
-        "en": "Fulham"
+        "en": "Fulham",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Fulham%20FC.png"
       },
       "away": {
         "name": "阿森纳",
-        "en": "Arsenal"
+        "en": "Arsenal",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/history/2021-22/England%20-%20Premier%20League/Arsenal.png"
       },
       "venue": "Craven Cottage",
       "status": "upcoming",
@@ -611,11 +639,13 @@
       "title": "曼联 vs 桑德兰",
       "home": {
         "name": "曼联",
-        "en": "Man Utd"
+        "en": "Man Utd",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Manchester%20United.png"
       },
       "away": {
         "name": "桑德兰",
-        "en": "Sunderland"
+        "en": "Sunderland",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Sunderland%20AFC.png"
       },
       "venue": "Old Trafford",
       "status": "upcoming",
@@ -649,11 +679,13 @@
       "title": "水晶宫 vs 伯恩茅斯",
       "home": {
         "name": "水晶宫",
-        "en": "Crystal Palace"
+        "en": "Crystal Palace",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Crystal%20Palace.png"
       },
       "away": {
         "name": "伯恩茅斯",
-        "en": "Bournemouth"
+        "en": "Bournemouth",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/AFC%20Bournemouth.png"
       },
       "venue": "Selhurst Park",
       "status": "upcoming",
@@ -687,11 +719,13 @@
       "title": "纽卡斯尔联 vs 诺丁汉森林",
       "home": {
         "name": "纽卡斯尔联",
-        "en": "Newcastle"
+        "en": "Newcastle",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Newcastle%20United.png"
       },
       "away": {
         "name": "诺丁汉森林",
-        "en": "Nott'm Forest"
+        "en": "Nott'm Forest",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Nottingham%20Forest.png"
       },
       "venue": "St. James' Park",
       "status": "upcoming",
@@ -725,11 +759,13 @@
       "title": "考文垂 vs 布伦特福德",
       "home": {
         "name": "考文垂",
-        "en": "Coventry"
+        "en": "Coventry",
+        "logo": "https://crests.football-data.org/1076.png"
       },
       "away": {
         "name": "布伦特福德",
-        "en": "Brentford"
+        "en": "Brentford",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Brentford%20FC.png"
       },
       "venue": "Coventry Building Society Arena",
       "status": "upcoming",
@@ -763,11 +799,13 @@
       "title": "伊普斯维奇 vs 切尔西",
       "home": {
         "name": "伊普斯维奇",
-        "en": "Ipswich"
+        "en": "Ipswich",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/history/2024-25/England%20-%20Premier%20League/Ipswich%20Town.png"
       },
       "away": {
         "name": "切尔西",
-        "en": "Chelsea"
+        "en": "Chelsea",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/history/2021-22/England%20-%20Premier%20League/Chelsea.png"
       },
       "venue": "Portman Road",
       "status": "upcoming",
@@ -801,11 +839,13 @@
       "title": "阿斯顿维拉 vs 利物浦",
       "home": {
         "name": "阿斯顿维拉",
-        "en": "Aston Villa"
+        "en": "Aston Villa",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Aston%20Villa.png"
       },
       "away": {
         "name": "利物浦",
-        "en": "Liverpool"
+        "en": "Liverpool",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Liverpool%20FC.png"
       },
       "venue": "Villa Park",
       "status": "upcoming",
@@ -839,11 +879,13 @@
       "title": "利兹联 vs 埃弗顿",
       "home": {
         "name": "利兹联",
-        "en": "Leeds"
+        "en": "Leeds",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Leeds%20United.png"
       },
       "away": {
         "name": "埃弗顿",
-        "en": "Everton"
+        "en": "Everton",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Everton%20FC.png"
       },
       "venue": "Elland Road",
       "status": "upcoming",
@@ -877,11 +919,13 @@
       "title": "布莱顿 vs 曼联",
       "home": {
         "name": "布莱顿",
-        "en": "Brighton"
+        "en": "Brighton",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Brighton%20%26%20Hove%20Albion.png"
       },
       "away": {
         "name": "曼联",
-        "en": "Man Utd"
+        "en": "Man Utd",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Manchester%20United.png"
       },
       "venue": "American Express Stadium",
       "status": "upcoming",
@@ -915,11 +959,13 @@
       "title": "利物浦 vs 考文垂",
       "home": {
         "name": "利物浦",
-        "en": "Liverpool"
+        "en": "Liverpool",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Liverpool%20FC.png"
       },
       "away": {
         "name": "考文垂",
-        "en": "Coventry"
+        "en": "Coventry",
+        "logo": "https://crests.football-data.org/1076.png"
       },
       "venue": "Anfield",
       "status": "upcoming",
@@ -953,11 +999,13 @@
       "title": "布伦特福德 vs 水晶宫",
       "home": {
         "name": "布伦特福德",
-        "en": "Brentford"
+        "en": "Brentford",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Brentford%20FC.png"
       },
       "away": {
         "name": "水晶宫",
-        "en": "Crystal Palace"
+        "en": "Crystal Palace",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Crystal%20Palace.png"
       },
       "venue": "Gtech Community Stadium",
       "status": "upcoming",
@@ -988,14 +1036,16 @@
       "sub_category": "epl",
       "league": "英超",
       "round": "第 19 轮",
-      "title": "桑德兰 vs Hull",
+      "title": "桑德兰 vs 赫尔城",
       "home": {
         "name": "桑德兰",
-        "en": "Sunderland"
+        "en": "Sunderland",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Sunderland%20AFC.png"
       },
       "away": {
-        "name": "Hull",
-        "en": "Hull"
+        "name": "赫尔城",
+        "en": "Hull",
+        "logo": "https://crests.football-data.org/322.png"
       },
       "venue": "Stadium of Light",
       "status": "upcoming",
@@ -1011,7 +1061,7 @@
         },
         {
           "label": "爱奇艺体育",
-          "url": "https://sports.iqiyi.com/search?key=%E6%A1%91%E5%BE%B7%E5%85%B0%20Hull"
+          "url": "https://sports.iqiyi.com/search?key=%E6%A1%91%E5%BE%B7%E5%85%B0%20%E8%B5%AB%E5%B0%94%E5%9F%8E"
         }
       ],
       "source": "FixtureDownload",
@@ -1029,11 +1079,13 @@
       "title": "诺丁汉森林 vs 富勒姆",
       "home": {
         "name": "诺丁汉森林",
-        "en": "Nott'm Forest"
+        "en": "Nott'm Forest",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Nottingham%20Forest.png"
       },
       "away": {
         "name": "富勒姆",
-        "en": "Fulham"
+        "en": "Fulham",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Fulham%20FC.png"
       },
       "venue": "The City Ground",
       "status": "upcoming",
@@ -1067,11 +1119,13 @@
       "title": "阿森纳 vs 伊普斯维奇",
       "home": {
         "name": "阿森纳",
-        "en": "Arsenal"
+        "en": "Arsenal",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/history/2021-22/England%20-%20Premier%20League/Arsenal.png"
       },
       "away": {
         "name": "伊普斯维奇",
-        "en": "Ipswich"
+        "en": "Ipswich",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/history/2024-25/England%20-%20Premier%20League/Ipswich%20Town.png"
       },
       "venue": "Emirates Stadium",
       "status": "upcoming",
@@ -1105,11 +1159,13 @@
       "title": "伯恩茅斯 vs 阿斯顿维拉",
       "home": {
         "name": "伯恩茅斯",
-        "en": "Bournemouth"
+        "en": "Bournemouth",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/AFC%20Bournemouth.png"
       },
       "away": {
         "name": "阿斯顿维拉",
-        "en": "Aston Villa"
+        "en": "Aston Villa",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Aston%20Villa.png"
       },
       "venue": "Vitality Stadium",
       "status": "upcoming",
@@ -1140,14 +1196,16 @@
       "sub_category": "laliga",
       "league": "西甲 · 巴萨/皇马",
       "round": "第 18 轮",
-      "title": "RCD Espanyol de Barcelona vs 巴塞罗那",
+      "title": "西班牙人 vs 巴塞罗那",
       "home": {
-        "name": "RCD Espanyol de Barcelona",
-        "en": "RCD Espanyol de Barcelona"
+        "name": "西班牙人",
+        "en": "RCD Espanyol de Barcelona",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/Spain%20-%20LaLiga/RCD%20Espanyol%20Barcelona.png"
       },
       "away": {
         "name": "巴塞罗那",
-        "en": "FC Barcelona"
+        "en": "FC Barcelona",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/Spain%20-%20LaLiga/FC%20Barcelona.png"
       },
       "venue": "RCDE Stadium",
       "status": "upcoming",
@@ -1164,7 +1222,7 @@
         },
         {
           "label": "爱奇艺体育",
-          "url": "https://sports.iqiyi.com/search?key=RCD%20Espanyol%20de%20Barcelona%20%E5%B7%B4%E5%A1%9E%E7%BD%97%E9%82%A3"
+          "url": "https://sports.iqiyi.com/search?key=%E8%A5%BF%E7%8F%AD%E7%89%99%E4%BA%BA%20%E5%B7%B4%E5%A1%9E%E7%BD%97%E9%82%A3"
         }
       ],
       "source": "FixtureDownload",
@@ -1182,11 +1240,13 @@
       "title": "切尔西 vs 纽卡斯尔联",
       "home": {
         "name": "切尔西",
-        "en": "Chelsea"
+        "en": "Chelsea",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/history/2021-22/England%20-%20Premier%20League/Chelsea.png"
       },
       "away": {
         "name": "纽卡斯尔联",
-        "en": "Newcastle"
+        "en": "Newcastle",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Newcastle%20United.png"
       },
       "venue": "Stamford Bridge",
       "status": "upcoming",
@@ -1220,11 +1280,13 @@
       "title": "皇家马德里 vs 赫塔费",
       "home": {
         "name": "皇家马德里",
-        "en": "Real Madrid"
+        "en": "Real Madrid",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/Spain%20-%20LaLiga/Real%20Madrid.png"
       },
       "away": {
         "name": "赫塔费",
-        "en": "Getafe CF"
+        "en": "Getafe CF",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/Spain%20-%20LaLiga/Getafe%20CF.png"
       },
       "venue": "Bernabéu",
       "status": "upcoming",
@@ -1259,11 +1321,13 @@
       "title": "曼城 vs 热刺",
       "home": {
         "name": "曼城",
-        "en": "Man City"
+        "en": "Man City",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Manchester%20City.png"
       },
       "away": {
         "name": "热刺",
-        "en": "Spurs"
+        "en": "Spurs",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Tottenham%20Hotspur.png"
       },
       "venue": "Etihad Stadium",
       "status": "upcoming",
@@ -1297,11 +1361,13 @@
       "title": "埃弗顿 vs 阿斯顿维拉",
       "home": {
         "name": "埃弗顿",
-        "en": "Everton"
+        "en": "Everton",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Everton%20FC.png"
       },
       "away": {
         "name": "阿斯顿维拉",
-        "en": "Aston Villa"
+        "en": "Aston Villa",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Aston%20Villa.png"
       },
       "venue": "Hill Dickinson Stadium",
       "status": "upcoming",
@@ -1335,11 +1401,13 @@
       "title": "布莱顿 vs 伯恩茅斯",
       "home": {
         "name": "布莱顿",
-        "en": "Brighton"
+        "en": "Brighton",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Brighton%20%26%20Hove%20Albion.png"
       },
       "away": {
         "name": "伯恩茅斯",
-        "en": "Bournemouth"
+        "en": "Bournemouth",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/AFC%20Bournemouth.png"
       },
       "venue": "American Express Stadium",
       "status": "upcoming",
@@ -1370,14 +1438,16 @@
       "sub_category": "epl",
       "league": "英超",
       "round": "第 20 轮",
-      "title": "诺丁汉森林 vs Hull",
+      "title": "诺丁汉森林 vs 赫尔城",
       "home": {
         "name": "诺丁汉森林",
-        "en": "Nott'm Forest"
+        "en": "Nott'm Forest",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Nottingham%20Forest.png"
       },
       "away": {
-        "name": "Hull",
-        "en": "Hull"
+        "name": "赫尔城",
+        "en": "Hull",
+        "logo": "https://crests.football-data.org/322.png"
       },
       "venue": "The City Ground",
       "status": "upcoming",
@@ -1393,7 +1463,7 @@
         },
         {
           "label": "爱奇艺体育",
-          "url": "https://sports.iqiyi.com/search?key=%E8%AF%BA%E4%B8%81%E6%B1%89%E6%A3%AE%E6%9E%97%20Hull"
+          "url": "https://sports.iqiyi.com/search?key=%E8%AF%BA%E4%B8%81%E6%B1%89%E6%A3%AE%E6%9E%97%20%E8%B5%AB%E5%B0%94%E5%9F%8E"
         }
       ],
       "source": "FixtureDownload",
@@ -1411,11 +1481,13 @@
       "title": "阿森纳 vs 布伦特福德",
       "home": {
         "name": "阿森纳",
-        "en": "Arsenal"
+        "en": "Arsenal",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/history/2021-22/England%20-%20Premier%20League/Arsenal.png"
       },
       "away": {
         "name": "布伦特福德",
-        "en": "Brentford"
+        "en": "Brentford",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Brentford%20FC.png"
       },
       "venue": "Emirates Stadium",
       "status": "upcoming",
@@ -1449,11 +1521,13 @@
       "title": "桑德兰 vs 利物浦",
       "home": {
         "name": "桑德兰",
-        "en": "Sunderland"
+        "en": "Sunderland",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Sunderland%20AFC.png"
       },
       "away": {
         "name": "利物浦",
-        "en": "Liverpool"
+        "en": "Liverpool",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Liverpool%20FC.png"
       },
       "venue": "Stadium of Light",
       "status": "upcoming",
@@ -1487,11 +1561,13 @@
       "title": "伊普斯维奇 vs 考文垂",
       "home": {
         "name": "伊普斯维奇",
-        "en": "Ipswich"
+        "en": "Ipswich",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/history/2024-25/England%20-%20Premier%20League/Ipswich%20Town.png"
       },
       "away": {
         "name": "考文垂",
-        "en": "Coventry"
+        "en": "Coventry",
+        "logo": "https://crests.football-data.org/1076.png"
       },
       "venue": "Portman Road",
       "status": "upcoming",
@@ -1525,11 +1601,13 @@
       "title": "富勒姆 vs 热刺",
       "home": {
         "name": "富勒姆",
-        "en": "Fulham"
+        "en": "Fulham",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Fulham%20FC.png"
       },
       "away": {
         "name": "热刺",
-        "en": "Spurs"
+        "en": "Spurs",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Tottenham%20Hotspur.png"
       },
       "venue": "Craven Cottage",
       "status": "upcoming",
@@ -1563,11 +1641,13 @@
       "title": "水晶宫 vs 切尔西",
       "home": {
         "name": "水晶宫",
-        "en": "Crystal Palace"
+        "en": "Crystal Palace",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Crystal%20Palace.png"
       },
       "away": {
         "name": "切尔西",
-        "en": "Chelsea"
+        "en": "Chelsea",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/history/2021-22/England%20-%20Premier%20League/Chelsea.png"
       },
       "venue": "Selhurst Park",
       "status": "upcoming",
@@ -1601,11 +1681,13 @@
       "title": "利兹联 vs 曼城",
       "home": {
         "name": "利兹联",
-        "en": "Leeds"
+        "en": "Leeds",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Leeds%20United.png"
       },
       "away": {
         "name": "曼城",
-        "en": "Man City"
+        "en": "Man City",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Manchester%20City.png"
       },
       "venue": "Elland Road",
       "status": "upcoming",
@@ -1639,11 +1721,13 @@
       "title": "曼联 vs 纽卡斯尔联",
       "home": {
         "name": "曼联",
-        "en": "Man Utd"
+        "en": "Man Utd",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Manchester%20United.png"
       },
       "away": {
         "name": "纽卡斯尔联",
-        "en": "Newcastle"
+        "en": "Newcastle",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Newcastle%20United.png"
       },
       "venue": "Old Trafford",
       "status": "upcoming",
@@ -1677,11 +1761,13 @@
       "title": "皇家马德里 vs 莱万特",
       "home": {
         "name": "皇家马德里",
-        "en": "Real Madrid"
+        "en": "Real Madrid",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/Spain%20-%20LaLiga/Real%20Madrid.png"
       },
       "away": {
         "name": "莱万特",
-        "en": "Levante UD"
+        "en": "Levante UD",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/Spain%20-%20LaLiga/Levante%20UD.png"
       },
       "venue": "Bernabéu",
       "status": "upcoming",
@@ -1713,14 +1799,16 @@
       "sub_category": "laliga",
       "league": "西甲 · 巴萨/皇马",
       "round": "第 19 轮",
-      "title": "RCD Espanyol de Barcelona vs 皇家贝蒂斯",
+      "title": "西班牙人 vs 皇家贝蒂斯",
       "home": {
-        "name": "RCD Espanyol de Barcelona",
-        "en": "RCD Espanyol de Barcelona"
+        "name": "西班牙人",
+        "en": "RCD Espanyol de Barcelona",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/Spain%20-%20LaLiga/RCD%20Espanyol%20Barcelona.png"
       },
       "away": {
         "name": "皇家贝蒂斯",
-        "en": "Real Betis"
+        "en": "Real Betis",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/Spain%20-%20LaLiga/Real%20Betis%20Balompi%C3%A9.png"
       },
       "venue": "RCDE Stadium",
       "status": "upcoming",
@@ -1737,7 +1825,7 @@
         },
         {
           "label": "爱奇艺体育",
-          "url": "https://sports.iqiyi.com/search?key=RCD%20Espanyol%20de%20Barcelona%20%E7%9A%87%E5%AE%B6%E8%B4%9D%E8%92%82%E6%96%AF"
+          "url": "https://sports.iqiyi.com/search?key=%E8%A5%BF%E7%8F%AD%E7%89%99%E4%BA%BA%20%E7%9A%87%E5%AE%B6%E8%B4%9D%E8%92%82%E6%96%AF"
         }
       ],
       "source": "FixtureDownload",
@@ -1755,11 +1843,13 @@
       "title": "奥萨苏纳 vs 巴塞罗那",
       "home": {
         "name": "奥萨苏纳",
-        "en": "CA Osasuna"
+        "en": "CA Osasuna",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/Spain%20-%20LaLiga/CA%20Osasuna.png"
       },
       "away": {
         "name": "巴塞罗那",
-        "en": "FC Barcelona"
+        "en": "FC Barcelona",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/Spain%20-%20LaLiga/FC%20Barcelona.png"
       },
       "venue": "Estadio El Sadar",
       "status": "upcoming",
@@ -1835,45 +1925,6 @@
       "time_bjt": "10:00"
     },
     {
-      "id": "fb-laliga-2026-197",
-      "category": "football",
-      "sub_category": "laliga",
-      "league": "西甲 · 巴萨/皇马",
-      "round": "第 20 轮",
-      "title": "Málaga CF vs 皇家马德里",
-      "home": {
-        "name": "Málaga CF",
-        "en": "Málaga CF"
-      },
-      "away": {
-        "name": "皇家马德里",
-        "en": "Real Madrid"
-      },
-      "venue": "La Rosaleda",
-      "status": "upcoming",
-      "score": null,
-      "highlight": true,
-      "tags": [
-        "西甲 · 巴萨/皇马",
-        "皇马"
-      ],
-      "watch_links": [
-        {
-          "label": "咪咕视频（西甲）",
-          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
-        },
-        {
-          "label": "爱奇艺体育",
-          "url": "https://sports.iqiyi.com/search?key=M%C3%A1laga%20CF%20%E7%9A%87%E5%AE%B6%E9%A9%AC%E5%BE%B7%E9%87%8C"
-        }
-      ],
-      "source": "FixtureDownload",
-      "start_time_utc": "2027-01-17T00:00:00Z",
-      "start_time_bjt": "2027-01-17 08:00",
-      "date_bjt": "2027-01-17",
-      "time_bjt": "08:00"
-    },
-    {
       "id": "fb-laliga-2026-194",
       "category": "football",
       "sub_category": "laliga",
@@ -1882,11 +1933,13 @@
       "title": "巴塞罗那 vs 埃尔切",
       "home": {
         "name": "巴塞罗那",
-        "en": "FC Barcelona"
+        "en": "FC Barcelona",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/Spain%20-%20LaLiga/FC%20Barcelona.png"
       },
       "away": {
         "name": "埃尔切",
-        "en": "Elche CF"
+        "en": "Elche CF",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/Spain%20-%20LaLiga/Elche%20CF.png"
       },
       "venue": "Spotify Camp Nou",
       "status": "upcoming",
@@ -1918,14 +1971,16 @@
       "sub_category": "laliga",
       "league": "西甲 · 巴萨/皇马",
       "round": "第 20 轮",
-      "title": "莱万特 vs RCD Espanyol de Barcelona",
+      "title": "莱万特 vs 西班牙人",
       "home": {
         "name": "莱万特",
-        "en": "Levante UD"
+        "en": "Levante UD",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/Spain%20-%20LaLiga/Levante%20UD.png"
       },
       "away": {
-        "name": "RCD Espanyol de Barcelona",
-        "en": "RCD Espanyol de Barcelona"
+        "name": "西班牙人",
+        "en": "RCD Espanyol de Barcelona",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/Spain%20-%20LaLiga/RCD%20Espanyol%20Barcelona.png"
       },
       "venue": "Estadio Ciutat de València",
       "status": "upcoming",
@@ -1942,7 +1997,7 @@
         },
         {
           "label": "爱奇艺体育",
-          "url": "https://sports.iqiyi.com/search?key=%E8%8E%B1%E4%B8%87%E7%89%B9%20RCD%20Espanyol%20de%20Barcelona"
+          "url": "https://sports.iqiyi.com/search?key=%E8%8E%B1%E4%B8%87%E7%89%B9%20%E8%A5%BF%E7%8F%AD%E7%89%99%E4%BA%BA"
         }
       ],
       "source": "FixtureDownload",
@@ -1952,46 +2007,45 @@
       "time_bjt": "08:00"
     },
     {
-      "id": "fb-ucl-2026-37",
+      "id": "fb-laliga-2026-197",
       "category": "football",
-      "sub_category": "ucl",
-      "league": "欧冠",
-      "round": "第 7 轮",
-      "title": "Bodø/Glimt vs Atleti",
+      "sub_category": "laliga",
+      "league": "西甲 · 巴萨/皇马",
+      "round": "第 20 轮",
+      "title": "马拉加 vs 皇家马德里",
       "home": {
-        "name": "Bodø/Glimt",
-        "en": "Bodø/Glimt"
+        "name": "马拉加",
+        "en": "Málaga CF",
+        "logo": "https://crests.football-data.org/84.png"
       },
       "away": {
-        "name": "Atleti",
-        "en": "Atleti"
+        "name": "皇家马德里",
+        "en": "Real Madrid",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/Spain%20-%20LaLiga/Real%20Madrid.png"
       },
-      "venue": "Aspmyra",
+      "venue": "La Rosaleda",
       "status": "upcoming",
       "score": null,
       "highlight": true,
       "tags": [
-        "欧冠"
+        "西甲 · 巴萨/皇马",
+        "皇马"
       ],
       "watch_links": [
         {
-          "label": "爱奇艺体育（欧冠）",
-          "url": "https://sports.iqiyi.com/"
-        },
-        {
-          "label": "咪咕视频",
+          "label": "咪咕视频（西甲）",
           "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
         },
         {
-          "label": "央视频",
-          "url": "https://www.yangshipin.cn/"
+          "label": "爱奇艺体育",
+          "url": "https://sports.iqiyi.com/search?key=%E9%A9%AC%E6%8B%89%E5%8A%A0%20%E7%9A%87%E5%AE%B6%E9%A9%AC%E5%BE%B7%E9%87%8C"
         }
       ],
       "source": "FixtureDownload",
-      "start_time_utc": "2027-01-19T17:45:00Z",
-      "start_time_bjt": "2027-01-20 01:45",
-      "date_bjt": "2027-01-20",
-      "time_bjt": "01:45"
+      "start_time_utc": "2027-01-17T00:00:00Z",
+      "start_time_bjt": "2027-01-17 08:00",
+      "date_bjt": "2027-01-17",
+      "time_bjt": "08:00"
     },
     {
       "id": "fb-ucl-2026-38",
@@ -2002,11 +2056,13 @@
       "title": "加拉塔萨雷 vs 费耶诺德",
       "home": {
         "name": "加拉塔萨雷",
-        "en": "Galatasaray"
+        "en": "Galatasaray",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/T%C3%BCrkiye%20-%20S%C3%BCper%20Lig/Galatasaray.png"
       },
       "away": {
         "name": "费耶诺德",
-        "en": "Feyenoord"
+        "en": "Feyenoord",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/history/2021-22/Netherlands%20-%20Eredivisie/Feyenoord.png"
       },
       "venue": "Ali Sami Yen Spor Kompleksi",
       "status": "upcoming",
@@ -2036,21 +2092,23 @@
       "time_bjt": "01:45"
     },
     {
-      "id": "fb-ucl-2026-45",
+      "id": "fb-ucl-2026-37",
       "category": "football",
       "sub_category": "ucl",
       "league": "欧冠",
       "round": "第 7 轮",
-      "title": "AEK Athens vs Roma",
+      "title": "博德闪耀 vs 马德里竞技",
       "home": {
-        "name": "AEK Athens",
-        "en": "AEK Athens"
+        "name": "博德闪耀",
+        "en": "Bodø/Glimt",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/history/2024-25/Norway%20-%20Eliteserien/FK%20Bod%C3%B8%20Glimt.png"
       },
       "away": {
-        "name": "Roma",
-        "en": "Roma"
+        "name": "马德里竞技",
+        "en": "Atleti",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/Spain%20-%20LaLiga/Atl%C3%A9tico%20de%20Madrid.png"
       },
-      "venue": "AEK Arena",
+      "venue": "Aspmyra",
       "status": "upcoming",
       "score": null,
       "highlight": true,
@@ -2072,27 +2130,29 @@
         }
       ],
       "source": "FixtureDownload",
-      "start_time_utc": "2027-01-19T20:00:00Z",
-      "start_time_bjt": "2027-01-20 04:00",
+      "start_time_utc": "2027-01-19T17:45:00Z",
+      "start_time_bjt": "2027-01-20 01:45",
       "date_bjt": "2027-01-20",
-      "time_bjt": "04:00"
+      "time_bjt": "01:45"
     },
     {
-      "id": "fb-ucl-2026-42",
+      "id": "fb-ucl-2026-40",
       "category": "football",
       "sub_category": "ucl",
       "league": "欧冠",
       "round": "第 7 轮",
-      "title": "Porto vs 布拉格斯拉维亚",
+      "title": "国际米兰 vs 利物浦",
       "home": {
-        "name": "Porto",
-        "en": "Porto"
+        "name": "国际米兰",
+        "en": "Inter",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/Italy%20-%20Serie%20A/Inter%20Milan.png"
       },
       "away": {
-        "name": "布拉格斯拉维亚",
-        "en": "Slavia Praha"
+        "name": "利物浦",
+        "en": "Liverpool",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Liverpool%20FC.png"
       },
-      "venue": "Estádio do Dragão",
+      "venue": "Stadio San Siro",
       "status": "upcoming",
       "score": null,
       "highlight": true,
@@ -2125,14 +2185,16 @@
       "sub_category": "ucl",
       "league": "欧冠",
       "round": "第 7 轮",
-      "title": "Stuttgart vs 布鲁日",
+      "title": "斯图加特 vs 布鲁日",
       "home": {
-        "name": "Stuttgart",
-        "en": "Stuttgart"
+        "name": "斯图加特",
+        "en": "Stuttgart",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/Germany%20-%20Bundesliga/VfB%20Stuttgart.png"
       },
       "away": {
         "name": "布鲁日",
-        "en": "Club Brugge"
+        "en": "Club Brugge",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/history/2021-22/Belgium%20-%20Jupiler%20Pro%20League/Club%20Brugge.png"
       },
       "venue": "Arena Stuttgart",
       "status": "upcoming",
@@ -2162,21 +2224,23 @@
       "time_bjt": "04:00"
     },
     {
-      "id": "fb-ucl-2026-40",
+      "id": "fb-ucl-2026-42",
       "category": "football",
       "sub_category": "ucl",
       "league": "欧冠",
       "round": "第 7 轮",
-      "title": "国际米兰 vs 利物浦",
+      "title": "波尔图 vs 布拉格斯拉维亚",
       "home": {
-        "name": "国际米兰",
-        "en": "Inter"
+        "name": "波尔图",
+        "en": "Porto",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/Portugal%20-%20Liga%20Portugal/FC%20Porto.png"
       },
       "away": {
-        "name": "利物浦",
-        "en": "Liverpool"
+        "name": "布拉格斯拉维亚",
+        "en": "Slavia Praha",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/Czech%20Republic%20-%20Chance%20Liga/SK%20Slavia%20Prague.png"
       },
-      "venue": "Stadio San Siro",
+      "venue": "Estádio do Dragão",
       "status": "upcoming",
       "score": null,
       "highlight": true,
@@ -2209,14 +2273,16 @@
       "sub_category": "ucl",
       "league": "欧冠",
       "round": "第 7 轮",
-      "title": "皇家马德里 vs LASK",
+      "title": "皇家马德里 vs 林茨",
       "home": {
         "name": "皇家马德里",
-        "en": "Real Madrid"
+        "en": "Real Madrid",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/Spain%20-%20LaLiga/Real%20Madrid.png"
       },
       "away": {
-        "name": "LASK",
-        "en": "LASK"
+        "name": "林茨",
+        "en": "LASK",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/Austria%20-%20Bundesliga/LASK.png"
       },
       "venue": "Estadio Santiago Bernabéu",
       "status": "upcoming",
@@ -2252,14 +2318,16 @@
       "sub_category": "ucl",
       "league": "欧冠",
       "round": "第 7 轮",
-      "title": "里尔 vs S. Bratislava",
+      "title": "里尔 vs 布拉迪斯拉发",
       "home": {
         "name": "里尔",
-        "en": "Lille"
+        "en": "Lille",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/France%20-%20Ligue%201/LOSC%20Lille.png"
       },
       "away": {
-        "name": "S. Bratislava",
-        "en": "S. Bratislava"
+        "name": "布拉迪斯拉发",
+        "en": "S. Bratislava",
+        "logo": ""
       },
       "venue": "Stade Pierre Mauroy",
       "status": "upcoming",
@@ -2294,16 +2362,62 @@
       "sub_category": "ucl",
       "league": "欧冠",
       "round": "第 7 轮",
-      "title": "阿斯顿维拉 vs B. Dortmund",
+      "title": "阿斯顿维拉 vs 多特蒙德",
       "home": {
         "name": "阿斯顿维拉",
-        "en": "Aston Villa"
+        "en": "Aston Villa",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Aston%20Villa.png"
       },
       "away": {
-        "name": "B. Dortmund",
-        "en": "B. Dortmund"
+        "name": "多特蒙德",
+        "en": "B. Dortmund",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/Germany%20-%20Bundesliga/Borussia%20Dortmund.png"
       },
       "venue": "Villa Park",
+      "status": "upcoming",
+      "score": null,
+      "highlight": true,
+      "tags": [
+        "欧冠"
+      ],
+      "watch_links": [
+        {
+          "label": "爱奇艺体育（欧冠）",
+          "url": "https://sports.iqiyi.com/"
+        },
+        {
+          "label": "咪咕视频",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "央视频",
+          "url": "https://www.yangshipin.cn/"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2027-01-19T20:00:00Z",
+      "start_time_bjt": "2027-01-20 04:00",
+      "date_bjt": "2027-01-20",
+      "time_bjt": "04:00"
+    },
+    {
+      "id": "fb-ucl-2026-45",
+      "category": "football",
+      "sub_category": "ucl",
+      "league": "欧冠",
+      "round": "第 7 轮",
+      "title": "雅典AEK vs 罗马",
+      "home": {
+        "name": "雅典AEK",
+        "en": "AEK Athens",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/Greece%20-%20Super%20League%201/AEK%20Athens.png"
+      },
+      "away": {
+        "name": "罗马",
+        "en": "Roma",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/Italy%20-%20Serie%20A/AS%20Roma.png"
+      },
+      "venue": "AEK Arena",
       "status": "upcoming",
       "score": null,
       "highlight": true,
@@ -2336,14 +2450,16 @@
       "sub_category": "ucl",
       "league": "欧冠",
       "round": "第 7 轮",
-      "title": "Sabah vs 那不勒斯",
+      "title": "萨巴赫 vs 那不勒斯",
       "home": {
-        "name": "Sabah",
-        "en": "Sabah"
+        "name": "萨巴赫",
+        "en": "Sabah",
+        "logo": ""
       },
       "away": {
         "name": "那不勒斯",
-        "en": "Napoli"
+        "en": "Napoli",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/Italy%20-%20Serie%20A/SSC%20Napoli.png"
       },
       "venue": "Baku Olympic Stadium",
       "status": "upcoming",
@@ -2381,11 +2497,13 @@
       "title": "费内巴切 vs 比利亚雷亚尔",
       "home": {
         "name": "费内巴切",
-        "en": "Fenerbahçe"
+        "en": "Fenerbahçe",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/T%C3%BCrkiye%20-%20S%C3%BCper%20Lig/Fenerbahce.png"
       },
       "away": {
         "name": "比利亚雷亚尔",
-        "en": "Villarreal"
+        "en": "Villarreal",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/Spain%20-%20LaLiga/Villarreal%20CF.png"
       },
       "venue": "Fenerbahçe Sükrü Saracoglu Spor Kompleksi",
       "status": "upcoming",
@@ -2415,147 +2533,23 @@
       "time_bjt": "01:45"
     },
     {
-      "id": "fb-ucl-2026-52",
-      "category": "football",
-      "sub_category": "ucl",
-      "league": "欧冠",
-      "round": "第 7 轮",
-      "title": "Como vs Paris",
-      "home": {
-        "name": "Como",
-        "en": "Como"
-      },
-      "away": {
-        "name": "Paris",
-        "en": "Paris"
-      },
-      "venue": "Giuseppe Sinigaglia",
-      "status": "upcoming",
-      "score": null,
-      "highlight": true,
-      "tags": [
-        "欧冠"
-      ],
-      "watch_links": [
-        {
-          "label": "爱奇艺体育（欧冠）",
-          "url": "https://sports.iqiyi.com/"
-        },
-        {
-          "label": "咪咕视频",
-          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
-        },
-        {
-          "label": "央视频",
-          "url": "https://www.yangshipin.cn/"
-        }
-      ],
-      "source": "FixtureDownload",
-      "start_time_utc": "2027-01-20T20:00:00Z",
-      "start_time_bjt": "2027-01-21 04:00",
-      "date_bjt": "2027-01-21",
-      "time_bjt": "04:00"
-    },
-    {
       "id": "fb-ucl-2026-51",
       "category": "football",
       "sub_category": "ucl",
       "league": "欧冠",
       "round": "第 7 轮",
-      "title": "Leipzig vs Shakhtar",
+      "title": "RB莱比锡 vs 顿涅茨克矿工",
       "home": {
-        "name": "Leipzig",
-        "en": "Leipzig"
+        "name": "RB莱比锡",
+        "en": "Leipzig",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/Germany%20-%20Bundesliga/RB%20Leipzig.png"
       },
       "away": {
-        "name": "Shakhtar",
-        "en": "Shakhtar"
+        "name": "顿涅茨克矿工",
+        "en": "Shakhtar",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/Ukraine%20-%20Premier%20Liga/Shakhtar%20Donetsk.png"
       },
       "venue": "RB Arena",
-      "status": "upcoming",
-      "score": null,
-      "highlight": true,
-      "tags": [
-        "欧冠"
-      ],
-      "watch_links": [
-        {
-          "label": "爱奇艺体育（欧冠）",
-          "url": "https://sports.iqiyi.com/"
-        },
-        {
-          "label": "咪咕视频",
-          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
-        },
-        {
-          "label": "央视频",
-          "url": "https://www.yangshipin.cn/"
-        }
-      ],
-      "source": "FixtureDownload",
-      "start_time_utc": "2027-01-20T20:00:00Z",
-      "start_time_bjt": "2027-01-21 04:00",
-      "date_bjt": "2027-01-21",
-      "time_bjt": "04:00"
-    },
-    {
-      "id": "fb-ucl-2026-53",
-      "category": "football",
-      "sub_category": "ucl",
-      "league": "欧冠",
-      "round": "第 7 轮",
-      "title": "Lens vs 曼城",
-      "home": {
-        "name": "Lens",
-        "en": "Lens"
-      },
-      "away": {
-        "name": "曼城",
-        "en": "Man City"
-      },
-      "venue": "Stade Bollaert-Delelis",
-      "status": "upcoming",
-      "score": null,
-      "highlight": true,
-      "tags": [
-        "欧冠"
-      ],
-      "watch_links": [
-        {
-          "label": "爱奇艺体育（欧冠）",
-          "url": "https://sports.iqiyi.com/"
-        },
-        {
-          "label": "咪咕视频",
-          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
-        },
-        {
-          "label": "央视频",
-          "url": "https://www.yangshipin.cn/"
-        }
-      ],
-      "source": "FixtureDownload",
-      "start_time_utc": "2027-01-20T20:00:00Z",
-      "start_time_bjt": "2027-01-21 04:00",
-      "date_bjt": "2027-01-21",
-      "time_bjt": "04:00"
-    },
-    {
-      "id": "fb-ucl-2026-54",
-      "category": "football",
-      "sub_category": "ucl",
-      "league": "欧冠",
-      "round": "第 7 轮",
-      "title": "Viking vs 埃因霍温",
-      "home": {
-        "name": "Viking",
-        "en": "Viking"
-      },
-      "away": {
-        "name": "埃因霍温",
-        "en": "PSV"
-      },
-      "venue": "Viking stadion",
       "status": "upcoming",
       "score": null,
       "highlight": true,
@@ -2591,13 +2585,59 @@
       "title": "曼联 vs 拜仁慕尼黑",
       "home": {
         "name": "曼联",
-        "en": "Man Utd"
+        "en": "Man Utd",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Manchester%20United.png"
       },
       "away": {
         "name": "拜仁慕尼黑",
-        "en": "Bayern München"
+        "en": "Bayern München",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/Germany%20-%20Bundesliga/Bayern%20Munich.png"
       },
       "venue": "Old Trafford",
+      "status": "upcoming",
+      "score": null,
+      "highlight": true,
+      "tags": [
+        "欧冠"
+      ],
+      "watch_links": [
+        {
+          "label": "爱奇艺体育（欧冠）",
+          "url": "https://sports.iqiyi.com/"
+        },
+        {
+          "label": "咪咕视频",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "央视频",
+          "url": "https://www.yangshipin.cn/"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2027-01-20T20:00:00Z",
+      "start_time_bjt": "2027-01-21 04:00",
+      "date_bjt": "2027-01-21",
+      "time_bjt": "04:00"
+    },
+    {
+      "id": "fb-ucl-2026-53",
+      "category": "football",
+      "sub_category": "ucl",
+      "league": "欧冠",
+      "round": "第 7 轮",
+      "title": "朗斯 vs 曼城",
+      "home": {
+        "name": "朗斯",
+        "en": "Lens",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/France%20-%20Ligue%201/RC%20Lens.png"
+      },
+      "away": {
+        "name": "曼城",
+        "en": "Man City",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Manchester%20City.png"
+      },
+      "venue": "Stade Bollaert-Delelis",
       "status": "upcoming",
       "score": null,
       "highlight": true,
@@ -2633,13 +2673,103 @@
       "title": "皇家贝蒂斯 vs 阿森纳",
       "home": {
         "name": "皇家贝蒂斯",
-        "en": "Real Betis"
+        "en": "Real Betis",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/Spain%20-%20LaLiga/Real%20Betis%20Balompi%C3%A9.png"
       },
       "away": {
         "name": "阿森纳",
-        "en": "Arsenal"
+        "en": "Arsenal",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/history/2021-22/England%20-%20Premier%20League/Arsenal.png"
       },
       "venue": " La Cartuja de Sevilla",
+      "status": "upcoming",
+      "score": null,
+      "highlight": true,
+      "tags": [
+        "欧冠"
+      ],
+      "watch_links": [
+        {
+          "label": "爱奇艺体育（欧冠）",
+          "url": "https://sports.iqiyi.com/"
+        },
+        {
+          "label": "咪咕视频",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "央视频",
+          "url": "https://www.yangshipin.cn/"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2027-01-20T20:00:00Z",
+      "start_time_bjt": "2027-01-21 04:00",
+      "date_bjt": "2027-01-21",
+      "time_bjt": "04:00"
+    },
+    {
+      "id": "fb-ucl-2026-52",
+      "category": "football",
+      "sub_category": "ucl",
+      "league": "欧冠",
+      "round": "第 7 轮",
+      "title": "科莫 vs 巴黎圣日耳曼",
+      "home": {
+        "name": "科莫",
+        "en": "Como",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/Italy%20-%20Serie%20A/Como%201907.png"
+      },
+      "away": {
+        "name": "巴黎圣日耳曼",
+        "en": "Paris",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/France%20-%20Ligue%201/Paris%20Saint-Germain.png"
+      },
+      "venue": "Giuseppe Sinigaglia",
+      "status": "upcoming",
+      "score": null,
+      "highlight": true,
+      "tags": [
+        "欧冠"
+      ],
+      "watch_links": [
+        {
+          "label": "爱奇艺体育（欧冠）",
+          "url": "https://sports.iqiyi.com/"
+        },
+        {
+          "label": "咪咕视频",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "央视频",
+          "url": "https://www.yangshipin.cn/"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2027-01-20T20:00:00Z",
+      "start_time_bjt": "2027-01-21 04:00",
+      "date_bjt": "2027-01-21",
+      "time_bjt": "04:00"
+    },
+    {
+      "id": "fb-ucl-2026-54",
+      "category": "football",
+      "sub_category": "ucl",
+      "league": "欧冠",
+      "round": "第 7 轮",
+      "title": "维京 vs 埃因霍温",
+      "home": {
+        "name": "维京",
+        "en": "Viking",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/Norway%20-%20Eliteserien/Viking%20FK.png"
+      },
+      "away": {
+        "name": "埃因霍温",
+        "en": "PSV",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/Netherlands%20-%20Eredivisie/PSV%20Eindhoven.png"
+      },
+      "venue": "Viking stadion",
       "status": "upcoming",
       "score": null,
       "highlight": true,
@@ -2675,11 +2805,13 @@
       "title": "葡萄牙体育 vs 巴塞罗那",
       "home": {
         "name": "葡萄牙体育",
-        "en": "Sporting CP"
+        "en": "Sporting CP",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/Portugal%20-%20Liga%20Portugal/Sporting%20CP.png"
       },
       "away": {
         "name": "巴塞罗那",
-        "en": "Barcelona"
+        "en": "Barcelona",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/history/2021-22/Spain%20-%20LaLiga/Barcelona.png"
       },
       "venue": "Estádio José Alvalade",
       "status": "upcoming",
@@ -2759,45 +2891,6 @@
       "time_bjt": "10:00"
     },
     {
-      "id": "fb-laliga-2026-205",
-      "category": "football",
-      "sub_category": "laliga",
-      "league": "西甲 · 巴萨/皇马",
-      "round": "第 21 轮",
-      "title": "RCD Espanyol de Barcelona vs 比利亚雷亚尔",
-      "home": {
-        "name": "RCD Espanyol de Barcelona",
-        "en": "RCD Espanyol de Barcelona"
-      },
-      "away": {
-        "name": "比利亚雷亚尔",
-        "en": "Villarreal CF"
-      },
-      "venue": "RCDE Stadium",
-      "status": "upcoming",
-      "score": null,
-      "highlight": true,
-      "tags": [
-        "西甲 · 巴萨/皇马",
-        "巴萨"
-      ],
-      "watch_links": [
-        {
-          "label": "咪咕视频（西甲）",
-          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
-        },
-        {
-          "label": "爱奇艺体育",
-          "url": "https://sports.iqiyi.com/search?key=RCD%20Espanyol%20de%20Barcelona%20%E6%AF%94%E5%88%A9%E4%BA%9A%E9%9B%B7%E4%BA%9A%E5%B0%94"
-        }
-      ],
-      "source": "FixtureDownload",
-      "start_time_utc": "2027-01-24T00:00:00Z",
-      "start_time_bjt": "2027-01-24 08:00",
-      "date_bjt": "2027-01-24",
-      "time_bjt": "08:00"
-    },
-    {
       "id": "fb-laliga-2026-208",
       "category": "football",
       "sub_category": "laliga",
@@ -2806,11 +2899,13 @@
       "title": "皇家马德里 vs 皇家贝蒂斯",
       "home": {
         "name": "皇家马德里",
-        "en": "Real Madrid"
+        "en": "Real Madrid",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/Spain%20-%20LaLiga/Real%20Madrid.png"
       },
       "away": {
         "name": "皇家贝蒂斯",
-        "en": "Real Betis"
+        "en": "Real Betis",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/Spain%20-%20LaLiga/Real%20Betis%20Balompi%C3%A9.png"
       },
       "venue": "Bernabéu",
       "status": "upcoming",
@@ -2837,6 +2932,47 @@
       "time_bjt": "08:00"
     },
     {
+      "id": "fb-laliga-2026-205",
+      "category": "football",
+      "sub_category": "laliga",
+      "league": "西甲 · 巴萨/皇马",
+      "round": "第 21 轮",
+      "title": "西班牙人 vs 比利亚雷亚尔",
+      "home": {
+        "name": "西班牙人",
+        "en": "RCD Espanyol de Barcelona",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/Spain%20-%20LaLiga/RCD%20Espanyol%20Barcelona.png"
+      },
+      "away": {
+        "name": "比利亚雷亚尔",
+        "en": "Villarreal CF",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/Spain%20-%20LaLiga/Villarreal%20CF.png"
+      },
+      "venue": "RCDE Stadium",
+      "status": "upcoming",
+      "score": null,
+      "highlight": true,
+      "tags": [
+        "西甲 · 巴萨/皇马",
+        "巴萨"
+      ],
+      "watch_links": [
+        {
+          "label": "咪咕视频（西甲）",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "爱奇艺体育",
+          "url": "https://sports.iqiyi.com/search?key=%E8%A5%BF%E7%8F%AD%E7%89%99%E4%BA%BA%20%E6%AF%94%E5%88%A9%E4%BA%9A%E9%9B%B7%E4%BA%9A%E5%B0%94"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2027-01-24T00:00:00Z",
+      "start_time_bjt": "2027-01-24 08:00",
+      "date_bjt": "2027-01-24",
+      "time_bjt": "08:00"
+    },
+    {
       "id": "fb-laliga-2026-201",
       "category": "football",
       "sub_category": "laliga",
@@ -2845,11 +2981,13 @@
       "title": "阿拉维斯 vs 巴塞罗那",
       "home": {
         "name": "阿拉维斯",
-        "en": "Deportivo Alavés"
+        "en": "Deportivo Alavés",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/Spain%20-%20LaLiga/Deportivo%20Alav%C3%A9s.png"
       },
       "away": {
         "name": "巴塞罗那",
-        "en": "FC Barcelona"
+        "en": "FC Barcelona",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/Spain%20-%20LaLiga/FC%20Barcelona.png"
       },
       "venue": "Mendizorroza",
       "status": "upcoming",
@@ -2876,314 +3014,21 @@
       "time_bjt": "08:00"
     },
     {
-      "id": "fb-ucl-2026-61",
-      "category": "football",
-      "sub_category": "ucl",
-      "league": "欧冠",
-      "round": "第 8 轮",
-      "title": "Atleti vs 费内巴切",
-      "home": {
-        "name": "Atleti",
-        "en": "Atleti"
-      },
-      "away": {
-        "name": "费内巴切",
-        "en": "Fenerbahçe"
-      },
-      "venue": "Estadio Metropolitano",
-      "status": "upcoming",
-      "score": null,
-      "highlight": true,
-      "tags": [
-        "欧冠"
-      ],
-      "watch_links": [
-        {
-          "label": "爱奇艺体育（欧冠）",
-          "url": "https://sports.iqiyi.com/"
-        },
-        {
-          "label": "咪咕视频",
-          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
-        },
-        {
-          "label": "央视频",
-          "url": "https://www.yangshipin.cn/"
-        }
-      ],
-      "source": "FixtureDownload",
-      "start_time_utc": "2027-01-27T20:00:00Z",
-      "start_time_bjt": "2027-01-28 04:00",
-      "date_bjt": "2027-01-28",
-      "time_bjt": "04:00"
-    },
-    {
-      "id": "fb-ucl-2026-62",
-      "category": "football",
-      "sub_category": "ucl",
-      "league": "欧冠",
-      "round": "第 8 轮",
-      "title": "B. Dortmund vs AEK Athens",
-      "home": {
-        "name": "B. Dortmund",
-        "en": "B. Dortmund"
-      },
-      "away": {
-        "name": "AEK Athens",
-        "en": "AEK Athens"
-      },
-      "venue": "BVB Stadion Dortmund",
-      "status": "upcoming",
-      "score": null,
-      "highlight": true,
-      "tags": [
-        "欧冠"
-      ],
-      "watch_links": [
-        {
-          "label": "爱奇艺体育（欧冠）",
-          "url": "https://sports.iqiyi.com/"
-        },
-        {
-          "label": "咪咕视频",
-          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
-        },
-        {
-          "label": "央视频",
-          "url": "https://www.yangshipin.cn/"
-        }
-      ],
-      "source": "FixtureDownload",
-      "start_time_utc": "2027-01-27T20:00:00Z",
-      "start_time_bjt": "2027-01-28 04:00",
-      "date_bjt": "2027-01-28",
-      "time_bjt": "04:00"
-    },
-    {
-      "id": "fb-ucl-2026-72",
-      "category": "football",
-      "sub_category": "ucl",
-      "league": "欧冠",
-      "round": "第 8 轮",
-      "title": "LASK vs Porto",
-      "home": {
-        "name": "LASK",
-        "en": "LASK"
-      },
-      "away": {
-        "name": "Porto",
-        "en": "Porto"
-      },
-      "venue": "Oberösterreich Arena",
-      "status": "upcoming",
-      "score": null,
-      "highlight": true,
-      "tags": [
-        "欧冠"
-      ],
-      "watch_links": [
-        {
-          "label": "爱奇艺体育（欧冠）",
-          "url": "https://sports.iqiyi.com/"
-        },
-        {
-          "label": "咪咕视频",
-          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
-        },
-        {
-          "label": "央视频",
-          "url": "https://www.yangshipin.cn/"
-        }
-      ],
-      "source": "FixtureDownload",
-      "start_time_utc": "2027-01-27T20:00:00Z",
-      "start_time_bjt": "2027-01-28 04:00",
-      "date_bjt": "2027-01-28",
-      "time_bjt": "04:00"
-    },
-    {
-      "id": "fb-ucl-2026-55",
-      "category": "football",
-      "sub_category": "ucl",
-      "league": "欧冠",
-      "round": "第 8 轮",
-      "title": "Paris vs 加拉塔萨雷",
-      "home": {
-        "name": "Paris",
-        "en": "Paris"
-      },
-      "away": {
-        "name": "加拉塔萨雷",
-        "en": "Galatasaray"
-      },
-      "venue": "Parc des Princes",
-      "status": "upcoming",
-      "score": null,
-      "highlight": true,
-      "tags": [
-        "欧冠"
-      ],
-      "watch_links": [
-        {
-          "label": "爱奇艺体育（欧冠）",
-          "url": "https://sports.iqiyi.com/"
-        },
-        {
-          "label": "咪咕视频",
-          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
-        },
-        {
-          "label": "央视频",
-          "url": "https://www.yangshipin.cn/"
-        }
-      ],
-      "source": "FixtureDownload",
-      "start_time_utc": "2027-01-27T20:00:00Z",
-      "start_time_bjt": "2027-01-28 04:00",
-      "date_bjt": "2027-01-28",
-      "time_bjt": "04:00"
-    },
-    {
-      "id": "fb-ucl-2026-63",
-      "category": "football",
-      "sub_category": "ucl",
-      "league": "欧冠",
-      "round": "第 8 轮",
-      "title": "Roma vs 里尔",
-      "home": {
-        "name": "Roma",
-        "en": "Roma"
-      },
-      "away": {
-        "name": "里尔",
-        "en": "Lille"
-      },
-      "venue": "Stadio Olimpico",
-      "status": "upcoming",
-      "score": null,
-      "highlight": true,
-      "tags": [
-        "欧冠"
-      ],
-      "watch_links": [
-        {
-          "label": "爱奇艺体育（欧冠）",
-          "url": "https://sports.iqiyi.com/"
-        },
-        {
-          "label": "咪咕视频",
-          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
-        },
-        {
-          "label": "央视频",
-          "url": "https://www.yangshipin.cn/"
-        }
-      ],
-      "source": "FixtureDownload",
-      "start_time_utc": "2027-01-27T20:00:00Z",
-      "start_time_bjt": "2027-01-28 04:00",
-      "date_bjt": "2027-01-28",
-      "time_bjt": "04:00"
-    },
-    {
-      "id": "fb-ucl-2026-71",
-      "category": "football",
-      "sub_category": "ucl",
-      "league": "欧冠",
-      "round": "第 8 轮",
-      "title": "S. Bratislava vs 国际米兰",
-      "home": {
-        "name": "S. Bratislava",
-        "en": "S. Bratislava"
-      },
-      "away": {
-        "name": "国际米兰",
-        "en": "Inter"
-      },
-      "venue": "Národný futbalový štadión ",
-      "status": "upcoming",
-      "score": null,
-      "highlight": true,
-      "tags": [
-        "欧冠"
-      ],
-      "watch_links": [
-        {
-          "label": "爱奇艺体育（欧冠）",
-          "url": "https://sports.iqiyi.com/"
-        },
-        {
-          "label": "咪咕视频",
-          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
-        },
-        {
-          "label": "央视频",
-          "url": "https://www.yangshipin.cn/"
-        }
-      ],
-      "source": "FixtureDownload",
-      "start_time_utc": "2027-01-27T20:00:00Z",
-      "start_time_bjt": "2027-01-28 04:00",
-      "date_bjt": "2027-01-28",
-      "time_bjt": "04:00"
-    },
-    {
-      "id": "fb-ucl-2026-69",
-      "category": "football",
-      "sub_category": "ucl",
-      "league": "欧冠",
-      "round": "第 8 轮",
-      "title": "Shakhtar vs 皇家马德里",
-      "home": {
-        "name": "Shakhtar",
-        "en": "Shakhtar"
-      },
-      "away": {
-        "name": "皇家马德里",
-        "en": "Real Madrid"
-      },
-      "venue": "Stamford Bridge",
-      "status": "upcoming",
-      "score": null,
-      "highlight": true,
-      "tags": [
-        "欧冠",
-        "皇马"
-      ],
-      "watch_links": [
-        {
-          "label": "爱奇艺体育（欧冠）",
-          "url": "https://sports.iqiyi.com/"
-        },
-        {
-          "label": "咪咕视频",
-          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
-        },
-        {
-          "label": "央视频",
-          "url": "https://www.yangshipin.cn/"
-        }
-      ],
-      "source": "FixtureDownload",
-      "start_time_utc": "2027-01-27T20:00:00Z",
-      "start_time_bjt": "2027-01-28 04:00",
-      "date_bjt": "2027-01-28",
-      "time_bjt": "04:00"
-    },
-    {
       "id": "fb-ucl-2026-57",
       "category": "football",
       "sub_category": "ucl",
       "league": "欧冠",
       "round": "第 8 轮",
-      "title": "利物浦 vs Lens",
+      "title": "利物浦 vs 朗斯",
       "home": {
         "name": "利物浦",
-        "en": "Liverpool"
+        "en": "Liverpool",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Liverpool%20FC.png"
       },
       "away": {
-        "name": "Lens",
-        "en": "Lens"
+        "name": "朗斯",
+        "en": "Lens",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/France%20-%20Ligue%201/RC%20Lens.png"
       },
       "venue": "Anfield",
       "status": "upcoming",
@@ -3218,16 +3063,62 @@
       "sub_category": "ucl",
       "league": "欧冠",
       "round": "第 8 轮",
-      "title": "埃因霍温 vs Stuttgart",
+      "title": "埃因霍温 vs 斯图加特",
       "home": {
         "name": "埃因霍温",
-        "en": "PSV"
+        "en": "PSV",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/Netherlands%20-%20Eredivisie/PSV%20Eindhoven.png"
       },
       "away": {
-        "name": "Stuttgart",
-        "en": "Stuttgart"
+        "name": "斯图加特",
+        "en": "Stuttgart",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/Germany%20-%20Bundesliga/VfB%20Stuttgart.png"
       },
       "venue": "PSV Stadion",
+      "status": "upcoming",
+      "score": null,
+      "highlight": true,
+      "tags": [
+        "欧冠"
+      ],
+      "watch_links": [
+        {
+          "label": "爱奇艺体育（欧冠）",
+          "url": "https://sports.iqiyi.com/"
+        },
+        {
+          "label": "咪咕视频",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "央视频",
+          "url": "https://www.yangshipin.cn/"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2027-01-27T20:00:00Z",
+      "start_time_bjt": "2027-01-28 04:00",
+      "date_bjt": "2027-01-28",
+      "time_bjt": "04:00"
+    },
+    {
+      "id": "fb-ucl-2026-62",
+      "category": "football",
+      "sub_category": "ucl",
+      "league": "欧冠",
+      "round": "第 8 轮",
+      "title": "多特蒙德 vs 雅典AEK",
+      "home": {
+        "name": "多特蒙德",
+        "en": "B. Dortmund",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/Germany%20-%20Bundesliga/Borussia%20Dortmund.png"
+      },
+      "away": {
+        "name": "雅典AEK",
+        "en": "AEK Athens",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/Greece%20-%20Super%20League%201/AEK%20Athens.png"
+      },
+      "venue": "BVB Stadion Dortmund",
       "status": "upcoming",
       "score": null,
       "highlight": true,
@@ -3260,14 +3151,16 @@
       "sub_category": "ucl",
       "league": "欧冠",
       "round": "第 8 轮",
-      "title": "巴塞罗那 vs Como",
+      "title": "巴塞罗那 vs 科莫",
       "home": {
         "name": "巴塞罗那",
-        "en": "Barcelona"
+        "en": "Barcelona",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/history/2021-22/Spain%20-%20LaLiga/Barcelona.png"
       },
       "away": {
-        "name": "Como",
-        "en": "Como"
+        "name": "科莫",
+        "en": "Como",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/Italy%20-%20Serie%20A/Como%201907.png"
       },
       "venue": "Camp Nou",
       "status": "upcoming",
@@ -3298,6 +3191,50 @@
       "time_bjt": "04:00"
     },
     {
+      "id": "fb-ucl-2026-55",
+      "category": "football",
+      "sub_category": "ucl",
+      "league": "欧冠",
+      "round": "第 8 轮",
+      "title": "巴黎圣日耳曼 vs 加拉塔萨雷",
+      "home": {
+        "name": "巴黎圣日耳曼",
+        "en": "Paris",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/France%20-%20Ligue%201/Paris%20Saint-Germain.png"
+      },
+      "away": {
+        "name": "加拉塔萨雷",
+        "en": "Galatasaray",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/T%C3%BCrkiye%20-%20S%C3%BCper%20Lig/Galatasaray.png"
+      },
+      "venue": "Parc des Princes",
+      "status": "upcoming",
+      "score": null,
+      "highlight": true,
+      "tags": [
+        "欧冠"
+      ],
+      "watch_links": [
+        {
+          "label": "爱奇艺体育（欧冠）",
+          "url": "https://sports.iqiyi.com/"
+        },
+        {
+          "label": "咪咕视频",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "央视频",
+          "url": "https://www.yangshipin.cn/"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2027-01-27T20:00:00Z",
+      "start_time_bjt": "2027-01-28 04:00",
+      "date_bjt": "2027-01-28",
+      "time_bjt": "04:00"
+    },
+    {
       "id": "fb-ucl-2026-70",
       "category": "football",
       "sub_category": "ucl",
@@ -3306,13 +3243,59 @@
       "title": "布拉格斯拉维亚 vs 阿斯顿维拉",
       "home": {
         "name": "布拉格斯拉维亚",
-        "en": "Slavia Praha"
+        "en": "Slavia Praha",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/Czech%20Republic%20-%20Chance%20Liga/SK%20Slavia%20Prague.png"
       },
       "away": {
         "name": "阿斯顿维拉",
-        "en": "Aston Villa"
+        "en": "Aston Villa",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Aston%20Villa.png"
       },
       "venue": "Eden Arena",
+      "status": "upcoming",
+      "score": null,
+      "highlight": true,
+      "tags": [
+        "欧冠"
+      ],
+      "watch_links": [
+        {
+          "label": "爱奇艺体育（欧冠）",
+          "url": "https://sports.iqiyi.com/"
+        },
+        {
+          "label": "咪咕视频",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "央视频",
+          "url": "https://www.yangshipin.cn/"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2027-01-27T20:00:00Z",
+      "start_time_bjt": "2027-01-28 04:00",
+      "date_bjt": "2027-01-28",
+      "time_bjt": "04:00"
+    },
+    {
+      "id": "fb-ucl-2026-71",
+      "category": "football",
+      "sub_category": "ucl",
+      "league": "欧冠",
+      "round": "第 8 轮",
+      "title": "布拉迪斯拉发 vs 国际米兰",
+      "home": {
+        "name": "布拉迪斯拉发",
+        "en": "S. Bratislava",
+        "logo": ""
+      },
+      "away": {
+        "name": "国际米兰",
+        "en": "Inter",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/Italy%20-%20Serie%20A/Inter%20Milan.png"
+      },
+      "venue": "Národný futbalový štadión ",
       "status": "upcoming",
       "score": null,
       "highlight": true,
@@ -3345,14 +3328,16 @@
       "sub_category": "ucl",
       "league": "欧冠",
       "round": "第 8 轮",
-      "title": "布鲁日 vs Bodø/Glimt",
+      "title": "布鲁日 vs 博德闪耀",
       "home": {
         "name": "布鲁日",
-        "en": "Club Brugge"
+        "en": "Club Brugge",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/history/2021-22/Belgium%20-%20Jupiler%20Pro%20League/Club%20Brugge.png"
       },
       "away": {
-        "name": "Bodø/Glimt",
-        "en": "Bodø/Glimt"
+        "name": "博德闪耀",
+        "en": "Bodø/Glimt",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/history/2024-25/Norway%20-%20Eliteserien/FK%20Bod%C3%B8%20Glimt.png"
       },
       "venue": "Jan Breydelstadion",
       "status": "upcoming",
@@ -3390,11 +3375,13 @@
       "title": "拜仁慕尼黑 vs 皇家贝蒂斯",
       "home": {
         "name": "拜仁慕尼黑",
-        "en": "Bayern München"
+        "en": "Bayern München",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/Germany%20-%20Bundesliga/Bayern%20Munich.png"
       },
       "away": {
         "name": "皇家贝蒂斯",
-        "en": "Real Betis"
+        "en": "Real Betis",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/Spain%20-%20LaLiga/Real%20Betis%20Balompi%C3%A9.png"
       },
       "venue": "Fußball Arena München",
       "status": "upcoming",
@@ -3432,13 +3419,59 @@
       "title": "曼城 vs 葡萄牙体育",
       "home": {
         "name": "曼城",
-        "en": "Man City"
+        "en": "Man City",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Manchester%20City.png"
       },
       "away": {
         "name": "葡萄牙体育",
-        "en": "Sporting CP"
+        "en": "Sporting CP",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/Portugal%20-%20Liga%20Portugal/Sporting%20CP.png"
       },
       "venue": "City of Manchester Stadium",
+      "status": "upcoming",
+      "score": null,
+      "highlight": true,
+      "tags": [
+        "欧冠"
+      ],
+      "watch_links": [
+        {
+          "label": "爱奇艺体育（欧冠）",
+          "url": "https://sports.iqiyi.com/"
+        },
+        {
+          "label": "咪咕视频",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "央视频",
+          "url": "https://www.yangshipin.cn/"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2027-01-27T20:00:00Z",
+      "start_time_bjt": "2027-01-28 04:00",
+      "date_bjt": "2027-01-28",
+      "time_bjt": "04:00"
+    },
+    {
+      "id": "fb-ucl-2026-72",
+      "category": "football",
+      "sub_category": "ucl",
+      "league": "欧冠",
+      "round": "第 8 轮",
+      "title": "林茨 vs 波尔图",
+      "home": {
+        "name": "林茨",
+        "en": "LASK",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/Austria%20-%20Bundesliga/LASK.png"
+      },
+      "away": {
+        "name": "波尔图",
+        "en": "Porto",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/Portugal%20-%20Liga%20Portugal/FC%20Porto.png"
+      },
+      "venue": "Oberösterreich Arena",
       "status": "upcoming",
       "score": null,
       "highlight": true,
@@ -3474,13 +3507,59 @@
       "title": "比利亚雷亚尔 vs 曼联",
       "home": {
         "name": "比利亚雷亚尔",
-        "en": "Villarreal"
+        "en": "Villarreal",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/Spain%20-%20LaLiga/Villarreal%20CF.png"
       },
       "away": {
         "name": "曼联",
-        "en": "Man Utd"
+        "en": "Man Utd",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Manchester%20United.png"
       },
       "venue": "Estadio de la Cerámica",
+      "status": "upcoming",
+      "score": null,
+      "highlight": true,
+      "tags": [
+        "欧冠"
+      ],
+      "watch_links": [
+        {
+          "label": "爱奇艺体育（欧冠）",
+          "url": "https://sports.iqiyi.com/"
+        },
+        {
+          "label": "咪咕视频",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "央视频",
+          "url": "https://www.yangshipin.cn/"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2027-01-27T20:00:00Z",
+      "start_time_bjt": "2027-01-28 04:00",
+      "date_bjt": "2027-01-28",
+      "time_bjt": "04:00"
+    },
+    {
+      "id": "fb-ucl-2026-63",
+      "category": "football",
+      "sub_category": "ucl",
+      "league": "欧冠",
+      "round": "第 8 轮",
+      "title": "罗马 vs 里尔",
+      "home": {
+        "name": "罗马",
+        "en": "Roma",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/Italy%20-%20Serie%20A/AS%20Roma.png"
+      },
+      "away": {
+        "name": "里尔",
+        "en": "Lille",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/France%20-%20Ligue%201/LOSC%20Lille.png"
+      },
+      "venue": "Stadio Olimpico",
       "status": "upcoming",
       "score": null,
       "highlight": true,
@@ -3513,14 +3592,16 @@
       "sub_category": "ucl",
       "league": "欧冠",
       "round": "第 8 轮",
-      "title": "费耶诺德 vs Leipzig",
+      "title": "费耶诺德 vs RB莱比锡",
       "home": {
         "name": "费耶诺德",
-        "en": "Feyenoord"
+        "en": "Feyenoord",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/history/2021-22/Netherlands%20-%20Eredivisie/Feyenoord.png"
       },
       "away": {
-        "name": "Leipzig",
-        "en": "Leipzig"
+        "name": "RB莱比锡",
+        "en": "Leipzig",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/Germany%20-%20Bundesliga/RB%20Leipzig.png"
       },
       "venue": "Stadion Feijenoord 'De Kuip'",
       "status": "upcoming",
@@ -3555,14 +3636,16 @@
       "sub_category": "ucl",
       "league": "欧冠",
       "round": "第 8 轮",
-      "title": "那不勒斯 vs Viking",
+      "title": "那不勒斯 vs 维京",
       "home": {
         "name": "那不勒斯",
-        "en": "Napoli"
+        "en": "Napoli",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/Italy%20-%20Serie%20A/SSC%20Napoli.png"
       },
       "away": {
-        "name": "Viking",
-        "en": "Viking"
+        "name": "维京",
+        "en": "Viking",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/Norway%20-%20Eliteserien/Viking%20FK.png"
       },
       "venue": "Stadio Diego Armando Maradona",
       "status": "upcoming",
@@ -3597,16 +3680,107 @@
       "sub_category": "ucl",
       "league": "欧冠",
       "round": "第 8 轮",
-      "title": "阿森纳 vs Sabah",
+      "title": "阿森纳 vs 萨巴赫",
       "home": {
         "name": "阿森纳",
-        "en": "Arsenal"
+        "en": "Arsenal",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/history/2021-22/England%20-%20Premier%20League/Arsenal.png"
       },
       "away": {
-        "name": "Sabah",
-        "en": "Sabah"
+        "name": "萨巴赫",
+        "en": "Sabah",
+        "logo": ""
       },
       "venue": "Arsenal Stadium",
+      "status": "upcoming",
+      "score": null,
+      "highlight": true,
+      "tags": [
+        "欧冠"
+      ],
+      "watch_links": [
+        {
+          "label": "爱奇艺体育（欧冠）",
+          "url": "https://sports.iqiyi.com/"
+        },
+        {
+          "label": "咪咕视频",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "央视频",
+          "url": "https://www.yangshipin.cn/"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2027-01-27T20:00:00Z",
+      "start_time_bjt": "2027-01-28 04:00",
+      "date_bjt": "2027-01-28",
+      "time_bjt": "04:00"
+    },
+    {
+      "id": "fb-ucl-2026-69",
+      "category": "football",
+      "sub_category": "ucl",
+      "league": "欧冠",
+      "round": "第 8 轮",
+      "title": "顿涅茨克矿工 vs 皇家马德里",
+      "home": {
+        "name": "顿涅茨克矿工",
+        "en": "Shakhtar",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/Ukraine%20-%20Premier%20Liga/Shakhtar%20Donetsk.png"
+      },
+      "away": {
+        "name": "皇家马德里",
+        "en": "Real Madrid",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/Spain%20-%20LaLiga/Real%20Madrid.png"
+      },
+      "venue": "Stamford Bridge",
+      "status": "upcoming",
+      "score": null,
+      "highlight": true,
+      "tags": [
+        "欧冠",
+        "皇马"
+      ],
+      "watch_links": [
+        {
+          "label": "爱奇艺体育（欧冠）",
+          "url": "https://sports.iqiyi.com/"
+        },
+        {
+          "label": "咪咕视频",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "央视频",
+          "url": "https://www.yangshipin.cn/"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2027-01-27T20:00:00Z",
+      "start_time_bjt": "2027-01-28 04:00",
+      "date_bjt": "2027-01-28",
+      "time_bjt": "04:00"
+    },
+    {
+      "id": "fb-ucl-2026-61",
+      "category": "football",
+      "sub_category": "ucl",
+      "league": "欧冠",
+      "round": "第 8 轮",
+      "title": "马德里竞技 vs 费内巴切",
+      "home": {
+        "name": "马德里竞技",
+        "en": "Atleti",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/Spain%20-%20LaLiga/Atl%C3%A9tico%20de%20Madrid.png"
+      },
+      "away": {
+        "name": "费内巴切",
+        "en": "Fenerbahçe",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/T%C3%BCrkiye%20-%20S%C3%BCper%20Lig/Fenerbahce.png"
+      },
+      "venue": "Estadio Metropolitano",
       "status": "upcoming",
       "score": null,
       "highlight": true,
@@ -3642,11 +3816,13 @@
       "title": "巴列卡诺 vs 皇家马德里",
       "home": {
         "name": "巴列卡诺",
-        "en": "Rayo Vallecano"
+        "en": "Rayo Vallecano",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/Spain%20-%20LaLiga/Rayo%20Vallecano.png"
       },
       "away": {
         "name": "皇家马德里",
-        "en": "Real Madrid"
+        "en": "Real Madrid",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/Spain%20-%20LaLiga/Real%20Madrid.png"
       },
       "venue": "Estadio de Vallecas",
       "status": "upcoming",
@@ -3681,11 +3857,13 @@
       "title": "巴塞罗那 vs 瓦伦西亚",
       "home": {
         "name": "巴塞罗那",
-        "en": "FC Barcelona"
+        "en": "FC Barcelona",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/Spain%20-%20LaLiga/FC%20Barcelona.png"
       },
       "away": {
         "name": "瓦伦西亚",
-        "en": "Valencia CF"
+        "en": "Valencia CF",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/Spain%20-%20LaLiga/Valencia%20CF.png"
       },
       "venue": "Spotify Camp Nou",
       "status": "upcoming",
@@ -3717,14 +3895,16 @@
       "sub_category": "laliga",
       "league": "西甲 · 巴萨/皇马",
       "round": "第 22 轮",
-      "title": "马德里竞技 vs RCD Espanyol de Barcelona",
+      "title": "马德里竞技 vs 西班牙人",
       "home": {
         "name": "马德里竞技",
-        "en": "Atlético de Madrid"
+        "en": "Atlético de Madrid",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/Spain%20-%20LaLiga/Atl%C3%A9tico%20de%20Madrid.png"
       },
       "away": {
-        "name": "RCD Espanyol de Barcelona",
-        "en": "RCD Espanyol de Barcelona"
+        "name": "西班牙人",
+        "en": "RCD Espanyol de Barcelona",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/Spain%20-%20LaLiga/RCD%20Espanyol%20Barcelona.png"
       },
       "venue": "Riyadh Air Metropolitano",
       "status": "upcoming",
@@ -3741,7 +3921,7 @@
         },
         {
           "label": "爱奇艺体育",
-          "url": "https://sports.iqiyi.com/search?key=%E9%A9%AC%E5%BE%B7%E9%87%8C%E7%AB%9E%E6%8A%80%20RCD%20Espanyol%20de%20Barcelona"
+          "url": "https://sports.iqiyi.com/search?key=%E9%A9%AC%E5%BE%B7%E9%87%8C%E7%AB%9E%E6%8A%80%20%E8%A5%BF%E7%8F%AD%E7%89%99%E4%BA%BA"
         }
       ],
       "source": "FixtureDownload",
@@ -3805,14 +3985,16 @@
       "sub_category": "laliga",
       "league": "西甲 · 巴萨/皇马",
       "round": "第 23 轮",
-      "title": "RCD Espanyol de Barcelona vs 巴列卡诺",
+      "title": "西班牙人 vs 巴列卡诺",
       "home": {
-        "name": "RCD Espanyol de Barcelona",
-        "en": "RCD Espanyol de Barcelona"
+        "name": "西班牙人",
+        "en": "RCD Espanyol de Barcelona",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/Spain%20-%20LaLiga/RCD%20Espanyol%20Barcelona.png"
       },
       "away": {
         "name": "巴列卡诺",
-        "en": "Rayo Vallecano"
+        "en": "Rayo Vallecano",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/Spain%20-%20LaLiga/Rayo%20Vallecano.png"
       },
       "venue": "RCDE Stadium",
       "status": "upcoming",
@@ -3829,7 +4011,7 @@
         },
         {
           "label": "爱奇艺体育",
-          "url": "https://sports.iqiyi.com/search?key=RCD%20Espanyol%20de%20Barcelona%20%E5%B7%B4%E5%88%97%E5%8D%A1%E8%AF%BA"
+          "url": "https://sports.iqiyi.com/search?key=%E8%A5%BF%E7%8F%AD%E7%89%99%E4%BA%BA%20%E5%B7%B4%E5%88%97%E5%8D%A1%E8%AF%BA"
         }
       ],
       "source": "FixtureDownload",
