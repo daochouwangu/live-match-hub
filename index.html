@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>观赛时间表 · 足球 / 羽毛球 / CS2（北京时间）</title>
+  <meta name="description" content="聚合英超、欧冠、巴萨皇马、BWF羽毛球与CS2职业赛事直播时间，按中国北京时间顺序显示。" />
+  <meta name="theme-color" content="#0f172a" />
+  <link rel="icon" href="./assets/icon.svg" type="image/svg+xml" />
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="stylesheet" href="./assets/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand">
+        <img src="./assets/icon.svg" alt="Logo" class="brand-icon" width="36" height="36" />
+        <div>
+          <h1>观赛时间表</h1>
+          <p class="subtitle">足球 · 羽毛球 · CS2 直播日历（中国北京时间 UTC+8）</p>
+        </div>
+      </div>
+
+      <div class="topbar-meta">
+        <div class="clock-pill" title="当前中国北京时间">
+          <span class="clock-dot"></span>
+          <span>北京时间</span>
+          <strong id="bjt-clock">--:--:--</strong>
+        </div>
+        <button id="theme-toggle" class="icon-btn" type="button" title="切换深色/浅色主题" aria-label="切换主题">
+          ☀️
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <!-- 顶部状态与快速过滤栏 -->
+    <section class="controls-panel" aria-label="赛程筛选">
+      <div class="category-tabs" role="tablist" aria-label="比赛类别">
+        <button class="tab-btn active" data-category="all" role="tab" aria-selected="true">
+          <span>全部</span>
+          <span class="badge" id="count-all">0</span>
+        </button>
+        <button class="tab-btn cat-football" data-category="football" role="tab" aria-selected="false">
+          <span>⚽ 足球</span>
+          <span class="badge" id="count-football">0</span>
+        </button>
+        <button class="tab-btn cat-badminton" data-category="badminton" role="tab" aria-selected="false">
+          <span>🏸 羽毛球</span>
+          <span class="badge" id="count-badminton">0</span>
+        </button>
+        <button class="tab-btn cat-cs2" data-category="cs2" role="tab" aria-selected="false">
+          <span>🎮 CS2</span>
+          <span class="badge" id="count-cs2">0</span>
+        </button>
+        <button class="tab-btn cat-fav" data-category="favorites" role="tab" aria-selected="false">
+          <span>⭐ 关注</span>
+          <span class="badge" id="count-favorites">0</span>
+        </button>
+      </div>
+
+      <!-- 足球子分类快捷标签 -->
+      <div class="subfilter-row" id="football-subfilters">
+        <span class="subfilter-label">足球细分：</span>
+        <button class="chip active" data-sub="all" type="button">全部足球</button>
+        <button class="chip" data-sub="epl" type="button">英超</button>
+        <button class="chip" data-sub="ucl" type="button">欧冠</button>
+        <button class="chip" data-sub="barca_real" type="button">巴萨 &amp; 皇马</button>
+      </div>
+
+      <!-- 时间范围、焦点赛与搜索 -->
+      <div class="toolbar-row">
+        <div class="time-filters" role="group" aria-label="时间范围">
+          <button class="chip active" data-range="upcoming" type="button">即将 &amp; 进行中</button>
+          <button class="chip" data-range="today" type="button">今天</button>
+          <button class="chip" data-range="3d" type="button">近3天</button>
+          <button class="chip" data-range="7d" type="button">近7天</button>
+          <button class="chip" data-range="all" type="button">全部</button>
+        </div>
+
+        <div class="right-tools">
+          <label class="toggle-chip">
+            <input type="checkbox" id="highlight-only" />
+            <span>仅看焦点赛</span>
+          </label>
+          <div class="search-box">
+            <input
+              type="search"
+              id="search-input"
+              placeholder="搜球队 / 选手 / 赛事（如 英超、巴萨、Lynn）"
+              autocomplete="off"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 数据元信息条 -->
+    <div class="meta-bar">
+      <div id="result-summary">正在加载赛程数据...</div>
+      <div class="meta-right">
+        <span id="updated-at">更新时间：--</span>
+        <button id="refresh-btn" class="link-btn" type="button">重新拉取页面数据</button>
+      </div>
+    </div>
+
+    <!-- 赛程时间线容器 -->
+    <section id="schedule-root" class="schedule-root" aria-live="polite">
+      <div class="empty-state">正在加载赛程...</div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>
+        所有开赛时间均自动换算为 <strong>中国北京时间（UTC+8）</strong>，数据由 GitHub Actions 定时免费更新。
+      </p>
+      <p class="sources-note" id="sources-note">
+        数据源：FixtureDownload / BWF Official / BO3.gg
+      </p>
+    </div>
+  </footer>
+
+  <script src="./assets/app.js"></script>
+</body>
+</html>

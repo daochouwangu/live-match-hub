@@ -1,0 +1,5500 @@
+{
+  "updated_at_utc": "2026-12-24T12:44:28Z",
+  "updated_at_bjt": "2026-12-24 20:44:28",
+  "timezone": "Asia/Shanghai (UTC+8)",
+  "counts": {
+    "total": 126,
+    "football": 91,
+    "badminton": 6,
+    "cs2": 29,
+    "live": 0
+  },
+  "sources": {
+    "football": "FixtureDownload",
+    "badminton": "BWF Official API",
+    "cs2": "BO3.gg"
+  },
+  "matches": [
+    {
+      "id": "cs2-bo3-136588",
+      "category": "cs2",
+      "sub_category": "tier_c",
+      "league": "LG UltraGear 1000Hz Cup",
+      "round": "BO3 · C级",
+      "title": "Young27 vs LUNTIKI",
+      "home": {
+        "name": "Young27",
+        "en": "Young27",
+        "logo": "https://files.bo3.gg/uploads/team/25308/image/webp-781ab9e98b9952d6cf82d2de8cc97439.webp"
+      },
+      "away": {
+        "name": "LUNTIKI",
+        "en": "LUNTIKI",
+        "logo": "https://files.bo3.gg/uploads/team/25757/image/webp-8e79babe76259e3066764256fa8889d9.webp"
+      },
+      "venue": "线上/线下赛",
+      "status": "upcoming",
+      "score": null,
+      "highlight": false,
+      "tier": "C",
+      "tags": [
+        "BO3",
+        "C级赛事"
+      ],
+      "watch_links": [
+        {
+          "label": "官方 Kick(RU)",
+          "url": "https://kick.com/watchfultvb"
+        },
+        {
+          "label": "Twitch(RU)",
+          "url": "https://www.twitch.tv/krat0ntv"
+        },
+        {
+          "label": "Twitch(RU)",
+          "url": "https://www.twitch.tv/karmaflexxx"
+        },
+        {
+          "label": "BO3.gg 赛事详情",
+          "url": "https://bo3.gg/matches/luntiki-vs-young27-24-12-2026"
+        },
+        {
+          "label": "B站 CS2 直播",
+          "url": "https://live.bilibili.com/p/eden/area-tags?parentAreaId=2&areaId=89"
+        }
+      ],
+      "source": "BO3.gg",
+      "start_time_utc": "2026-12-24T13:00:00Z",
+      "start_time_bjt": "2026-12-24 21:00",
+      "date_bjt": "2026-12-24",
+      "time_bjt": "21:00"
+    },
+    {
+      "id": "cs2-bo3-135913",
+      "category": "cs2",
+      "sub_category": "tier_c",
+      "league": "VOID Masters 2026",
+      "round": "BO3 · C级",
+      "title": "Lynn Vision vs DQZS",
+      "home": {
+        "name": "Lynn Vision",
+        "en": "Lynn Vision",
+        "logo": "https://files.bo3.gg/uploads/team/476/image/webp-dc07b6696fe9fa7c009eea7649fe1985.webp"
+      },
+      "away": {
+        "name": "DQZS",
+        "en": "DQZS",
+        "logo": "https://files.bo3.gg/uploads/team/9109/image/webp-8c741433669168de93bee78ce679b917.webp"
+      },
+      "venue": "线上/线下赛",
+      "status": "upcoming",
+      "score": null,
+      "highlight": false,
+      "tier": "C",
+      "tags": [
+        "BO3",
+        "C级赛事"
+      ],
+      "watch_links": [
+        {
+          "label": "BO3.gg 赛事详情",
+          "url": "https://bo3.gg/matches/lynn-vision-vs-dqzs-25-12-2026"
+        },
+        {
+          "label": "B站 CS2 直播",
+          "url": "https://live.bilibili.com/p/eden/area-tags?parentAreaId=2&areaId=89"
+        },
+        {
+          "label": "虎牙 CS2 直播",
+          "url": "https://www.huya.com/g/862"
+        },
+        {
+          "label": "斗鱼 CS2 直播",
+          "url": "https://www.douyu.com/g_CSGO"
+        },
+        {
+          "label": "HLTV 赛程",
+          "url": "https://www.hltv.org/matches"
+        }
+      ],
+      "source": "BO3.gg",
+      "start_time_utc": "2026-12-25T03:00:00Z",
+      "start_time_bjt": "2026-12-25 11:00",
+      "date_bjt": "2026-12-25",
+      "time_bjt": "11:00"
+    },
+    {
+      "id": "cs2-bo3-135918",
+      "category": "cs2",
+      "sub_category": "tier_c",
+      "league": "VOID Masters 2026",
+      "round": "BO3 · C级",
+      "title": "5star vs Beast Gaming",
+      "home": {
+        "name": "5star",
+        "en": "5star",
+        "logo": "https://files.bo3.gg/uploads/team/23051/image/webp-b86177778e1d3054497e474ce64312bd.webp"
+      },
+      "away": {
+        "name": "Beast Gaming",
+        "en": "Beast Gaming",
+        "logo": ""
+      },
+      "venue": "线上/线下赛",
+      "status": "upcoming",
+      "score": null,
+      "highlight": false,
+      "tier": "C",
+      "tags": [
+        "BO3",
+        "C级赛事"
+      ],
+      "watch_links": [
+        {
+          "label": "BO3.gg 赛事详情",
+          "url": "https://bo3.gg/matches/5star-esports-vs-beast-gaming-25-12-2026"
+        },
+        {
+          "label": "B站 CS2 直播",
+          "url": "https://live.bilibili.com/p/eden/area-tags?parentAreaId=2&areaId=89"
+        },
+        {
+          "label": "虎牙 CS2 直播",
+          "url": "https://www.huya.com/g/862"
+        },
+        {
+          "label": "斗鱼 CS2 直播",
+          "url": "https://www.douyu.com/g_CSGO"
+        },
+        {
+          "label": "HLTV 赛程",
+          "url": "https://www.hltv.org/matches"
+        }
+      ],
+      "source": "BO3.gg",
+      "start_time_utc": "2026-12-25T05:00:00Z",
+      "start_time_bjt": "2026-12-25 13:00",
+      "date_bjt": "2026-12-25",
+      "time_bjt": "13:00"
+    },
+    {
+      "id": "cs2-bo3-135914",
+      "category": "cs2",
+      "sub_category": "tier_c",
+      "league": "VOID Masters 2026",
+      "round": "BO3 · C级",
+      "title": "Kaleido vs Morningstar",
+      "home": {
+        "name": "Kaleido",
+        "en": "Kaleido",
+        "logo": "https://files.bo3.gg/uploads/team/21032/image/webp-b13964bf4ac7fb4ccd9b57180c5bcc5a.webp"
+      },
+      "away": {
+        "name": "Morningstar",
+        "en": "Morningstar",
+        "logo": "https://files.bo3.gg/uploads/team/22125/image/webp-6ee7400b973873603e6de06256e545cb.webp"
+      },
+      "venue": "线上/线下赛",
+      "status": "upcoming",
+      "score": null,
+      "highlight": false,
+      "tier": "C",
+      "tags": [
+        "BO3",
+        "C级赛事"
+      ],
+      "watch_links": [
+        {
+          "label": "BO3.gg 赛事详情",
+          "url": "https://bo3.gg/matches/kaleido-vs-morningstar-25-12-2026"
+        },
+        {
+          "label": "B站 CS2 直播",
+          "url": "https://live.bilibili.com/p/eden/area-tags?parentAreaId=2&areaId=89"
+        },
+        {
+          "label": "虎牙 CS2 直播",
+          "url": "https://www.huya.com/g/862"
+        },
+        {
+          "label": "斗鱼 CS2 直播",
+          "url": "https://www.douyu.com/g_CSGO"
+        },
+        {
+          "label": "HLTV 赛程",
+          "url": "https://www.hltv.org/matches"
+        }
+      ],
+      "source": "BO3.gg",
+      "start_time_utc": "2026-12-25T07:00:00Z",
+      "start_time_bjt": "2026-12-25 15:00",
+      "date_bjt": "2026-12-25",
+      "time_bjt": "15:00"
+    },
+    {
+      "id": "cs2-bo3-136476",
+      "category": "cs2",
+      "sub_category": "tier_c",
+      "league": "United21 Season 60",
+      "round": "BO3 · C级",
+      "title": "Passion Academy vs Fortress",
+      "home": {
+        "name": "Passion Academy",
+        "en": "Passion Academy",
+        "logo": "https://files.bo3.gg/uploads/team/22861/image/webp-667bae51e4ae73958d98f991f576c749.webp"
+      },
+      "away": {
+        "name": "Fortress",
+        "en": "Fortress",
+        "logo": "https://files.bo3.gg/uploads/team/22418/image/webp-4d43bf99c05b683fdad4d57ebf1ea041.webp"
+      },
+      "venue": "线上/线下赛",
+      "status": "upcoming",
+      "score": null,
+      "highlight": false,
+      "tier": "C",
+      "tags": [
+        "BO3",
+        "C级赛事"
+      ],
+      "watch_links": [
+        {
+          "label": "官方 Kick(EN)",
+          "url": "https://kick.com/united21_en"
+        },
+        {
+          "label": "BO3.gg 赛事详情",
+          "url": "https://bo3.gg/matches/passion-academy-vs-fortress-25-12-2026"
+        },
+        {
+          "label": "B站 CS2 直播",
+          "url": "https://live.bilibili.com/p/eden/area-tags?parentAreaId=2&areaId=89"
+        },
+        {
+          "label": "虎牙 CS2 直播",
+          "url": "https://www.huya.com/g/862"
+        },
+        {
+          "label": "斗鱼 CS2 直播",
+          "url": "https://www.douyu.com/g_CSGO"
+        }
+      ],
+      "source": "BO3.gg",
+      "start_time_utc": "2026-12-25T09:00:00Z",
+      "start_time_bjt": "2026-12-25 17:00",
+      "date_bjt": "2026-12-25",
+      "time_bjt": "17:00"
+    },
+    {
+      "id": "cs2-bo3-135919",
+      "category": "cs2",
+      "sub_category": "tier_c",
+      "league": "VOID Masters 2026",
+      "round": "BO3 · C级",
+      "title": "The Huns vs WXM",
+      "home": {
+        "name": "The Huns",
+        "en": "The Huns",
+        "logo": "https://files.bo3.gg/uploads/team/9127/image/webp-4b378baf075ccb78d55f401e94893d24.webp"
+      },
+      "away": {
+        "name": "WXM",
+        "en": "WXM",
+        "logo": "https://files.bo3.gg/uploads/team/25531/image/webp-2ed9db6fcc231acb4fc91e10417e7d5c.webp"
+      },
+      "venue": "线上/线下赛",
+      "status": "upcoming",
+      "score": null,
+      "highlight": false,
+      "tier": "C",
+      "tags": [
+        "BO3",
+        "C级赛事"
+      ],
+      "watch_links": [
+        {
+          "label": "BO3.gg 赛事详情",
+          "url": "https://bo3.gg/matches/the-huns-esports-vs-wept-xyloid-melancholy-25-12-2026"
+        },
+        {
+          "label": "B站 CS2 直播",
+          "url": "https://live.bilibili.com/p/eden/area-tags?parentAreaId=2&areaId=89"
+        },
+        {
+          "label": "虎牙 CS2 直播",
+          "url": "https://www.huya.com/g/862"
+        },
+        {
+          "label": "斗鱼 CS2 直播",
+          "url": "https://www.douyu.com/g_CSGO"
+        },
+        {
+          "label": "HLTV 赛程",
+          "url": "https://www.hltv.org/matches"
+        }
+      ],
+      "source": "BO3.gg",
+      "start_time_utc": "2026-12-25T09:00:00Z",
+      "start_time_bjt": "2026-12-25 17:00",
+      "date_bjt": "2026-12-25",
+      "time_bjt": "17:00"
+    },
+    {
+      "id": "cs2-bo3-136477",
+      "category": "cs2",
+      "sub_category": "tier_c",
+      "league": "United21 Season 60",
+      "round": "BO3 · C级",
+      "title": "Bad Beavers vs Invicta",
+      "home": {
+        "name": "Bad Beavers",
+        "en": "Bad Beavers",
+        "logo": "https://files.bo3.gg/uploads/team/25664/image/webp-b0b6e212b7140f2c44d4f5a83c6b82f2.webp"
+      },
+      "away": {
+        "name": "Invicta",
+        "en": "Invicta",
+        "logo": "https://files.bo3.gg/uploads/team/22420/image/webp-ece84484b8a5e39baca5dc4f2abb68ae.webp"
+      },
+      "venue": "线上/线下赛",
+      "status": "upcoming",
+      "score": null,
+      "highlight": false,
+      "tier": "C",
+      "tags": [
+        "BO3",
+        "C级赛事"
+      ],
+      "watch_links": [
+        {
+          "label": "官方 Kick(EN)",
+          "url": "https://kick.com/united21_en"
+        },
+        {
+          "label": "BO3.gg 赛事详情",
+          "url": "https://bo3.gg/matches/invicta-dk-vs-bad-beavers-25-12-2026"
+        },
+        {
+          "label": "B站 CS2 直播",
+          "url": "https://live.bilibili.com/p/eden/area-tags?parentAreaId=2&areaId=89"
+        },
+        {
+          "label": "虎牙 CS2 直播",
+          "url": "https://www.huya.com/g/862"
+        },
+        {
+          "label": "斗鱼 CS2 直播",
+          "url": "https://www.douyu.com/g_CSGO"
+        }
+      ],
+      "source": "BO3.gg",
+      "start_time_utc": "2026-12-25T11:30:00Z",
+      "start_time_bjt": "2026-12-25 19:30",
+      "date_bjt": "2026-12-25",
+      "time_bjt": "19:30"
+    },
+    {
+      "id": "cs2-bo3-136442",
+      "category": "cs2",
+      "sub_category": "tier_c",
+      "league": "CyberClash Season 3",
+      "round": "BO3 · C级",
+      "title": "WW vs LUNTIKI",
+      "home": {
+        "name": "WW",
+        "en": "WW",
+        "logo": "https://files.bo3.gg/uploads/team/16748/image/webp-5a8b3944bae1d4ac8f0d7389f6534e71.webp"
+      },
+      "away": {
+        "name": "LUNTIKI",
+        "en": "LUNTIKI",
+        "logo": "https://files.bo3.gg/uploads/team/25757/image/webp-8e79babe76259e3066764256fa8889d9.webp"
+      },
+      "venue": "线上/线下赛",
+      "status": "upcoming",
+      "score": null,
+      "highlight": false,
+      "tier": "C",
+      "tags": [
+        "BO3",
+        "C级赛事"
+      ],
+      "watch_links": [
+        {
+          "label": "BO3.gg 赛事详情",
+          "url": "https://bo3.gg/matches/ww-vs-luntiki-25-12-2026"
+        },
+        {
+          "label": "B站 CS2 直播",
+          "url": "https://live.bilibili.com/p/eden/area-tags?parentAreaId=2&areaId=89"
+        },
+        {
+          "label": "虎牙 CS2 直播",
+          "url": "https://www.huya.com/g/862"
+        },
+        {
+          "label": "斗鱼 CS2 直播",
+          "url": "https://www.douyu.com/g_CSGO"
+        },
+        {
+          "label": "HLTV 赛程",
+          "url": "https://www.hltv.org/matches"
+        }
+      ],
+      "source": "BO3.gg",
+      "start_time_utc": "2026-12-25T12:00:00Z",
+      "start_time_bjt": "2026-12-25 20:00",
+      "date_bjt": "2026-12-25",
+      "time_bjt": "20:00"
+    },
+    {
+      "id": "cs2-bo3-136443",
+      "category": "cs2",
+      "sub_category": "tier_c",
+      "league": "CyberClash Season 3",
+      "round": "BO3 · C级",
+      "title": "Nemesis vs Young27",
+      "home": {
+        "name": "Nemesis",
+        "en": "Nemesis",
+        "logo": "https://files.bo3.gg/uploads/team/21388/image/webp-160641ad1ee216616765928a5ebc6a76.webp"
+      },
+      "away": {
+        "name": "Young27",
+        "en": "Young27",
+        "logo": "https://files.bo3.gg/uploads/team/25308/image/webp-781ab9e98b9952d6cf82d2de8cc97439.webp"
+      },
+      "venue": "线上/线下赛",
+      "status": "upcoming",
+      "score": null,
+      "highlight": false,
+      "tier": "C",
+      "tags": [
+        "BO3",
+        "C级赛事"
+      ],
+      "watch_links": [
+        {
+          "label": "BO3.gg 赛事详情",
+          "url": "https://bo3.gg/matches/team-nemesis-cs-vs-young27-25-12-2026"
+        },
+        {
+          "label": "B站 CS2 直播",
+          "url": "https://live.bilibili.com/p/eden/area-tags?parentAreaId=2&areaId=89"
+        },
+        {
+          "label": "虎牙 CS2 直播",
+          "url": "https://www.huya.com/g/862"
+        },
+        {
+          "label": "斗鱼 CS2 直播",
+          "url": "https://www.douyu.com/g_CSGO"
+        },
+        {
+          "label": "HLTV 赛程",
+          "url": "https://www.hltv.org/matches"
+        }
+      ],
+      "source": "BO3.gg",
+      "start_time_utc": "2026-12-25T15:00:00Z",
+      "start_time_bjt": "2026-12-25 23:00",
+      "date_bjt": "2026-12-25",
+      "time_bjt": "23:00"
+    },
+    {
+      "id": "cs2-bo3-135915",
+      "category": "cs2",
+      "sub_category": "tier_c",
+      "league": "VOID Masters 2026",
+      "round": "BO3 · C级",
+      "title": "TBD vs TBD",
+      "home": {
+        "name": "TBD",
+        "en": "TBD",
+        "logo": ""
+      },
+      "away": {
+        "name": "TBD",
+        "en": "TBD",
+        "logo": ""
+      },
+      "venue": "线上/线下赛",
+      "status": "upcoming",
+      "score": null,
+      "highlight": false,
+      "tier": "C",
+      "tags": [
+        "BO3",
+        "C级赛事"
+      ],
+      "watch_links": [
+        {
+          "label": "BO3.gg 赛事详情",
+          "url": "https://bo3.gg/matches/0867521cc4-vs-736642e386-26-12-2026"
+        },
+        {
+          "label": "B站 CS2 直播",
+          "url": "https://live.bilibili.com/p/eden/area-tags?parentAreaId=2&areaId=89"
+        },
+        {
+          "label": "虎牙 CS2 直播",
+          "url": "https://www.huya.com/g/862"
+        },
+        {
+          "label": "斗鱼 CS2 直播",
+          "url": "https://www.douyu.com/g_CSGO"
+        },
+        {
+          "label": "HLTV 赛程",
+          "url": "https://www.hltv.org/matches"
+        }
+      ],
+      "source": "BO3.gg",
+      "start_time_utc": "2026-12-26T03:00:00Z",
+      "start_time_bjt": "2026-12-26 11:00",
+      "date_bjt": "2026-12-26",
+      "time_bjt": "11:00"
+    },
+    {
+      "id": "cs2-bo3-135920",
+      "category": "cs2",
+      "sub_category": "tier_c",
+      "league": "VOID Masters 2026",
+      "round": "BO3 · C级",
+      "title": "TBD vs TBD",
+      "home": {
+        "name": "TBD",
+        "en": "TBD",
+        "logo": ""
+      },
+      "away": {
+        "name": "TBD",
+        "en": "TBD",
+        "logo": ""
+      },
+      "venue": "线上/线下赛",
+      "status": "upcoming",
+      "score": null,
+      "highlight": false,
+      "tier": "C",
+      "tags": [
+        "BO3",
+        "C级赛事"
+      ],
+      "watch_links": [
+        {
+          "label": "BO3.gg 赛事详情",
+          "url": "https://bo3.gg/matches/82449024c7-vs-b7167856b3-26-12-2026"
+        },
+        {
+          "label": "B站 CS2 直播",
+          "url": "https://live.bilibili.com/p/eden/area-tags?parentAreaId=2&areaId=89"
+        },
+        {
+          "label": "虎牙 CS2 直播",
+          "url": "https://www.huya.com/g/862"
+        },
+        {
+          "label": "斗鱼 CS2 直播",
+          "url": "https://www.douyu.com/g_CSGO"
+        },
+        {
+          "label": "HLTV 赛程",
+          "url": "https://www.hltv.org/matches"
+        }
+      ],
+      "source": "BO3.gg",
+      "start_time_utc": "2026-12-26T05:00:00Z",
+      "start_time_bjt": "2026-12-26 13:00",
+      "date_bjt": "2026-12-26",
+      "time_bjt": "13:00"
+    },
+    {
+      "id": "cs2-bo3-135916",
+      "category": "cs2",
+      "sub_category": "tier_c",
+      "league": "VOID Masters 2026",
+      "round": "BO3 · C级",
+      "title": "TBD vs TBD",
+      "home": {
+        "name": "TBD",
+        "en": "TBD",
+        "logo": ""
+      },
+      "away": {
+        "name": "TBD",
+        "en": "TBD",
+        "logo": ""
+      },
+      "venue": "线上/线下赛",
+      "status": "upcoming",
+      "score": null,
+      "highlight": false,
+      "tier": "C",
+      "tags": [
+        "BO3",
+        "C级赛事"
+      ],
+      "watch_links": [
+        {
+          "label": "BO3.gg 赛事详情",
+          "url": "https://bo3.gg/matches/c148e0e967-vs-08349b32b0-26-12-2026"
+        },
+        {
+          "label": "B站 CS2 直播",
+          "url": "https://live.bilibili.com/p/eden/area-tags?parentAreaId=2&areaId=89"
+        },
+        {
+          "label": "虎牙 CS2 直播",
+          "url": "https://www.huya.com/g/862"
+        },
+        {
+          "label": "斗鱼 CS2 直播",
+          "url": "https://www.douyu.com/g_CSGO"
+        },
+        {
+          "label": "HLTV 赛程",
+          "url": "https://www.hltv.org/matches"
+        }
+      ],
+      "source": "BO3.gg",
+      "start_time_utc": "2026-12-26T07:00:00Z",
+      "start_time_bjt": "2026-12-26 15:00",
+      "date_bjt": "2026-12-26",
+      "time_bjt": "15:00"
+    },
+    {
+      "id": "cs2-bo3-136478",
+      "category": "cs2",
+      "sub_category": "tier_c",
+      "league": "United21 Season 60",
+      "round": "BO3 · C级",
+      "title": "KOMANDA vs EAC",
+      "home": {
+        "name": "KOMANDA",
+        "en": "KOMANDA",
+        "logo": ""
+      },
+      "away": {
+        "name": "EAC",
+        "en": "EAC",
+        "logo": "https://files.bo3.gg/uploads/team/23942/image/webp-0545a1f3170cde695778a169559e973f.webp"
+      },
+      "venue": "线上/线下赛",
+      "status": "upcoming",
+      "score": null,
+      "highlight": false,
+      "tier": "C",
+      "tags": [
+        "BO3",
+        "C级赛事"
+      ],
+      "watch_links": [
+        {
+          "label": "官方 Kick(EN)",
+          "url": "https://kick.com/united21_en"
+        },
+        {
+          "label": "BO3.gg 赛事详情",
+          "url": "https://bo3.gg/matches/esport-academy-copenhagen-vs-komanda-cs-26-12-2026"
+        },
+        {
+          "label": "B站 CS2 直播",
+          "url": "https://live.bilibili.com/p/eden/area-tags?parentAreaId=2&areaId=89"
+        },
+        {
+          "label": "虎牙 CS2 直播",
+          "url": "https://www.huya.com/g/862"
+        },
+        {
+          "label": "斗鱼 CS2 直播",
+          "url": "https://www.douyu.com/g_CSGO"
+        }
+      ],
+      "source": "BO3.gg",
+      "start_time_utc": "2026-12-26T09:00:00Z",
+      "start_time_bjt": "2026-12-26 17:00",
+      "date_bjt": "2026-12-26",
+      "time_bjt": "17:00"
+    },
+    {
+      "id": "cs2-bo3-135921",
+      "category": "cs2",
+      "sub_category": "tier_c",
+      "league": "VOID Masters 2026",
+      "round": "BO3 · C级",
+      "title": "TBD vs TBD",
+      "home": {
+        "name": "TBD",
+        "en": "TBD",
+        "logo": ""
+      },
+      "away": {
+        "name": "TBD",
+        "en": "TBD",
+        "logo": ""
+      },
+      "venue": "线上/线下赛",
+      "status": "upcoming",
+      "score": null,
+      "highlight": false,
+      "tier": "C",
+      "tags": [
+        "BO3",
+        "C级赛事"
+      ],
+      "watch_links": [
+        {
+          "label": "BO3.gg 赛事详情",
+          "url": "https://bo3.gg/matches/64fad14531-vs-67b0ab93d5-26-12-2026"
+        },
+        {
+          "label": "B站 CS2 直播",
+          "url": "https://live.bilibili.com/p/eden/area-tags?parentAreaId=2&areaId=89"
+        },
+        {
+          "label": "虎牙 CS2 直播",
+          "url": "https://www.huya.com/g/862"
+        },
+        {
+          "label": "斗鱼 CS2 直播",
+          "url": "https://www.douyu.com/g_CSGO"
+        },
+        {
+          "label": "HLTV 赛程",
+          "url": "https://www.hltv.org/matches"
+        }
+      ],
+      "source": "BO3.gg",
+      "start_time_utc": "2026-12-26T09:00:00Z",
+      "start_time_bjt": "2026-12-26 17:00",
+      "date_bjt": "2026-12-26",
+      "time_bjt": "17:00"
+    },
+    {
+      "id": "cs2-bo3-136479",
+      "category": "cs2",
+      "sub_category": "tier_c",
+      "league": "United21 Season 60",
+      "round": "BO3 · C级",
+      "title": "TBD vs TBD",
+      "home": {
+        "name": "TBD",
+        "en": "TBD",
+        "logo": ""
+      },
+      "away": {
+        "name": "TBD",
+        "en": "TBD",
+        "logo": ""
+      },
+      "venue": "线上/线下赛",
+      "status": "upcoming",
+      "score": null,
+      "highlight": false,
+      "tier": "C",
+      "tags": [
+        "BO3",
+        "C级赛事"
+      ],
+      "watch_links": [
+        {
+          "label": "官方 Kick(EN)",
+          "url": "https://kick.com/united21_en"
+        },
+        {
+          "label": "BO3.gg 赛事详情",
+          "url": "https://bo3.gg/matches/2827b1ad90-vs-902da7946d-26-12-2026"
+        },
+        {
+          "label": "B站 CS2 直播",
+          "url": "https://live.bilibili.com/p/eden/area-tags?parentAreaId=2&areaId=89"
+        },
+        {
+          "label": "虎牙 CS2 直播",
+          "url": "https://www.huya.com/g/862"
+        },
+        {
+          "label": "斗鱼 CS2 直播",
+          "url": "https://www.douyu.com/g_CSGO"
+        }
+      ],
+      "source": "BO3.gg",
+      "start_time_utc": "2026-12-26T11:30:00Z",
+      "start_time_bjt": "2026-12-26 19:30",
+      "date_bjt": "2026-12-26",
+      "time_bjt": "19:30"
+    },
+    {
+      "id": "cs2-bo3-136444",
+      "category": "cs2",
+      "sub_category": "tier_c",
+      "league": "CyberClash Season 3",
+      "round": "BO3 · C级",
+      "title": "TBD vs TBD",
+      "home": {
+        "name": "TBD",
+        "en": "TBD",
+        "logo": ""
+      },
+      "away": {
+        "name": "TBD",
+        "en": "TBD",
+        "logo": ""
+      },
+      "venue": "线上/线下赛",
+      "status": "upcoming",
+      "score": null,
+      "highlight": false,
+      "tier": "C",
+      "tags": [
+        "BO3",
+        "C级赛事"
+      ],
+      "watch_links": [
+        {
+          "label": "BO3.gg 赛事详情",
+          "url": "https://bo3.gg/matches/63e0166a70-vs-62c9589619-26-12-2026"
+        },
+        {
+          "label": "B站 CS2 直播",
+          "url": "https://live.bilibili.com/p/eden/area-tags?parentAreaId=2&areaId=89"
+        },
+        {
+          "label": "虎牙 CS2 直播",
+          "url": "https://www.huya.com/g/862"
+        },
+        {
+          "label": "斗鱼 CS2 直播",
+          "url": "https://www.douyu.com/g_CSGO"
+        },
+        {
+          "label": "HLTV 赛程",
+          "url": "https://www.hltv.org/matches"
+        }
+      ],
+      "source": "BO3.gg",
+      "start_time_utc": "2026-12-26T12:00:00Z",
+      "start_time_bjt": "2026-12-26 20:00",
+      "date_bjt": "2026-12-26",
+      "time_bjt": "20:00"
+    },
+    {
+      "id": "fb-epl-2026-161",
+      "category": "football",
+      "sub_category": "epl",
+      "league": "英超",
+      "round": "第 17 轮",
+      "title": "阿斯顿维拉 vs 利兹联",
+      "home": {
+        "name": "阿斯顿维拉",
+        "en": "Aston Villa"
+      },
+      "away": {
+        "name": "利兹联",
+        "en": "Leeds"
+      },
+      "venue": "Villa Park",
+      "status": "upcoming",
+      "score": null,
+      "highlight": false,
+      "tags": [
+        "英超"
+      ],
+      "watch_links": [
+        {
+          "label": "咪咕视频（英超）",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "爱奇艺体育",
+          "url": "https://sports.iqiyi.com/search?key=%E9%98%BF%E6%96%AF%E9%A1%BF%E7%BB%B4%E6%8B%89%20%E5%88%A9%E5%85%B9%E8%81%94"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2026-12-26T12:30:00Z",
+      "start_time_bjt": "2026-12-26 20:30",
+      "date_bjt": "2026-12-26",
+      "time_bjt": "20:30"
+    },
+    {
+      "id": "cs2-bo3-136445",
+      "category": "cs2",
+      "sub_category": "tier_c",
+      "league": "CyberClash Season 3",
+      "round": "BO3 · C级",
+      "title": "TBD vs TBD",
+      "home": {
+        "name": "TBD",
+        "en": "TBD",
+        "logo": ""
+      },
+      "away": {
+        "name": "TBD",
+        "en": "TBD",
+        "logo": ""
+      },
+      "venue": "线上/线下赛",
+      "status": "upcoming",
+      "score": null,
+      "highlight": false,
+      "tier": "C",
+      "tags": [
+        "BO3",
+        "C级赛事"
+      ],
+      "watch_links": [
+        {
+          "label": "BO3.gg 赛事详情",
+          "url": "https://bo3.gg/matches/3ef62efddf-vs-15dedfd83a-26-12-2026"
+        },
+        {
+          "label": "B站 CS2 直播",
+          "url": "https://live.bilibili.com/p/eden/area-tags?parentAreaId=2&areaId=89"
+        },
+        {
+          "label": "虎牙 CS2 直播",
+          "url": "https://www.huya.com/g/862"
+        },
+        {
+          "label": "斗鱼 CS2 直播",
+          "url": "https://www.douyu.com/g_CSGO"
+        },
+        {
+          "label": "HLTV 赛程",
+          "url": "https://www.hltv.org/matches"
+        }
+      ],
+      "source": "BO3.gg",
+      "start_time_utc": "2026-12-26T15:00:00Z",
+      "start_time_bjt": "2026-12-26 23:00",
+      "date_bjt": "2026-12-26",
+      "time_bjt": "23:00"
+    },
+    {
+      "id": "fb-epl-2026-167",
+      "category": "football",
+      "sub_category": "epl",
+      "league": "英超",
+      "round": "第 17 轮",
+      "title": "伊普斯维奇 vs 布伦特福德",
+      "home": {
+        "name": "伊普斯维奇",
+        "en": "Ipswich"
+      },
+      "away": {
+        "name": "布伦特福德",
+        "en": "Brentford"
+      },
+      "venue": "Portman Road",
+      "status": "upcoming",
+      "score": null,
+      "highlight": false,
+      "tags": [
+        "英超"
+      ],
+      "watch_links": [
+        {
+          "label": "咪咕视频（英超）",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "爱奇艺体育",
+          "url": "https://sports.iqiyi.com/search?key=%E4%BC%8A%E6%99%AE%E6%96%AF%E7%BB%B4%E5%A5%87%20%E5%B8%83%E4%BC%A6%E7%89%B9%E7%A6%8F%E5%BE%B7"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2026-12-26T15:00:00Z",
+      "start_time_bjt": "2026-12-26 23:00",
+      "date_bjt": "2026-12-26",
+      "time_bjt": "23:00"
+    },
+    {
+      "id": "fb-epl-2026-164",
+      "category": "football",
+      "sub_category": "epl",
+      "league": "英超",
+      "round": "第 17 轮",
+      "title": "埃弗顿 vs 桑德兰",
+      "home": {
+        "name": "埃弗顿",
+        "en": "Everton"
+      },
+      "away": {
+        "name": "桑德兰",
+        "en": "Sunderland"
+      },
+      "venue": "Hill Dickinson Stadium",
+      "status": "upcoming",
+      "score": null,
+      "highlight": false,
+      "tags": [
+        "英超"
+      ],
+      "watch_links": [
+        {
+          "label": "咪咕视频（英超）",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "爱奇艺体育",
+          "url": "https://sports.iqiyi.com/search?key=%E5%9F%83%E5%BC%97%E9%A1%BF%20%E6%A1%91%E5%BE%B7%E5%85%B0"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2026-12-26T15:00:00Z",
+      "start_time_bjt": "2026-12-26 23:00",
+      "date_bjt": "2026-12-26",
+      "time_bjt": "23:00"
+    },
+    {
+      "id": "fb-epl-2026-165",
+      "category": "football",
+      "sub_category": "epl",
+      "league": "英超",
+      "round": "第 17 轮",
+      "title": "富勒姆 vs 布莱顿",
+      "home": {
+        "name": "富勒姆",
+        "en": "Fulham"
+      },
+      "away": {
+        "name": "布莱顿",
+        "en": "Brighton"
+      },
+      "venue": "Craven Cottage",
+      "status": "upcoming",
+      "score": null,
+      "highlight": false,
+      "tags": [
+        "英超"
+      ],
+      "watch_links": [
+        {
+          "label": "咪咕视频（英超）",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "爱奇艺体育",
+          "url": "https://sports.iqiyi.com/search?key=%E5%AF%8C%E5%8B%92%E5%A7%86%20%E5%B8%83%E8%8E%B1%E9%A1%BF"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2026-12-26T15:00:00Z",
+      "start_time_bjt": "2026-12-26 23:00",
+      "date_bjt": "2026-12-26",
+      "time_bjt": "23:00"
+    },
+    {
+      "id": "fb-epl-2026-170",
+      "category": "football",
+      "sub_category": "epl",
+      "league": "英超",
+      "round": "第 17 轮",
+      "title": "热刺 vs 伯恩茅斯",
+      "home": {
+        "name": "热刺",
+        "en": "Spurs"
+      },
+      "away": {
+        "name": "伯恩茅斯",
+        "en": "Bournemouth"
+      },
+      "venue": "Tottenham Hotspur Stadium",
+      "status": "upcoming",
+      "score": null,
+      "highlight": true,
+      "tags": [
+        "英超"
+      ],
+      "watch_links": [
+        {
+          "label": "咪咕视频（英超）",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "爱奇艺体育",
+          "url": "https://sports.iqiyi.com/search?key=%E7%83%AD%E5%88%BA%20%E4%BC%AF%E6%81%A9%E8%8C%85%E6%96%AF"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2026-12-26T15:00:00Z",
+      "start_time_bjt": "2026-12-26 23:00",
+      "date_bjt": "2026-12-26",
+      "time_bjt": "23:00"
+    },
+    {
+      "id": "fb-epl-2026-166",
+      "category": "football",
+      "sub_category": "epl",
+      "league": "英超",
+      "round": "第 17 轮",
+      "title": "Hull vs 利物浦",
+      "home": {
+        "name": "Hull",
+        "en": "Hull"
+      },
+      "away": {
+        "name": "利物浦",
+        "en": "Liverpool"
+      },
+      "venue": "MKM Stadium",
+      "status": "upcoming",
+      "score": null,
+      "highlight": true,
+      "tags": [
+        "英超"
+      ],
+      "watch_links": [
+        {
+          "label": "咪咕视频（英超）",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "爱奇艺体育",
+          "url": "https://sports.iqiyi.com/search?key=Hull%20%E5%88%A9%E7%89%A9%E6%B5%A6"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2026-12-26T17:30:00Z",
+      "start_time_bjt": "2026-12-27 01:30",
+      "date_bjt": "2026-12-27",
+      "time_bjt": "01:30"
+    },
+    {
+      "id": "fb-epl-2026-169",
+      "category": "football",
+      "sub_category": "epl",
+      "league": "英超",
+      "round": "第 17 轮",
+      "title": "纽卡斯尔联 vs 曼城",
+      "home": {
+        "name": "纽卡斯尔联",
+        "en": "Newcastle"
+      },
+      "away": {
+        "name": "曼城",
+        "en": "Man City"
+      },
+      "venue": "St. James' Park",
+      "status": "upcoming",
+      "score": null,
+      "highlight": true,
+      "tags": [
+        "英超"
+      ],
+      "watch_links": [
+        {
+          "label": "咪咕视频（英超）",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "爱奇艺体育",
+          "url": "https://sports.iqiyi.com/search?key=%E7%BA%BD%E5%8D%A1%E6%96%AF%E5%B0%94%E8%81%94%20%E6%9B%BC%E5%9F%8E"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2026-12-26T20:00:00Z",
+      "start_time_bjt": "2026-12-27 04:00",
+      "date_bjt": "2026-12-27",
+      "time_bjt": "04:00"
+    },
+    {
+      "id": "cs2-bo3-135917",
+      "category": "cs2",
+      "sub_category": "tier_c",
+      "league": "VOID Masters 2026",
+      "round": "BO3 · C级",
+      "title": "TBD vs TBD",
+      "home": {
+        "name": "TBD",
+        "en": "TBD",
+        "logo": ""
+      },
+      "away": {
+        "name": "TBD",
+        "en": "TBD",
+        "logo": ""
+      },
+      "venue": "线上/线下赛",
+      "status": "upcoming",
+      "score": null,
+      "highlight": false,
+      "tier": "C",
+      "tags": [
+        "BO3",
+        "C级赛事"
+      ],
+      "watch_links": [
+        {
+          "label": "BO3.gg 赛事详情",
+          "url": "https://bo3.gg/matches/9ad157300c-vs-628daa3596-27-12-2026"
+        },
+        {
+          "label": "B站 CS2 直播",
+          "url": "https://live.bilibili.com/p/eden/area-tags?parentAreaId=2&areaId=89"
+        },
+        {
+          "label": "虎牙 CS2 直播",
+          "url": "https://www.huya.com/g/862"
+        },
+        {
+          "label": "斗鱼 CS2 直播",
+          "url": "https://www.douyu.com/g_CSGO"
+        },
+        {
+          "label": "HLTV 赛程",
+          "url": "https://www.hltv.org/matches"
+        }
+      ],
+      "source": "BO3.gg",
+      "start_time_utc": "2026-12-27T03:00:00Z",
+      "start_time_bjt": "2026-12-27 11:00",
+      "date_bjt": "2026-12-27",
+      "time_bjt": "11:00"
+    },
+    {
+      "id": "cs2-bo3-135922",
+      "category": "cs2",
+      "sub_category": "tier_c",
+      "league": "VOID Masters 2026",
+      "round": "BO3 · C级",
+      "title": "TBD vs TBD",
+      "home": {
+        "name": "TBD",
+        "en": "TBD",
+        "logo": ""
+      },
+      "away": {
+        "name": "TBD",
+        "en": "TBD",
+        "logo": ""
+      },
+      "venue": "线上/线下赛",
+      "status": "upcoming",
+      "score": null,
+      "highlight": false,
+      "tier": "C",
+      "tags": [
+        "BO3",
+        "C级赛事"
+      ],
+      "watch_links": [
+        {
+          "label": "BO3.gg 赛事详情",
+          "url": "https://bo3.gg/matches/319bb78abd-vs-49e7b51085-27-12-2026"
+        },
+        {
+          "label": "B站 CS2 直播",
+          "url": "https://live.bilibili.com/p/eden/area-tags?parentAreaId=2&areaId=89"
+        },
+        {
+          "label": "虎牙 CS2 直播",
+          "url": "https://www.huya.com/g/862"
+        },
+        {
+          "label": "斗鱼 CS2 直播",
+          "url": "https://www.douyu.com/g_CSGO"
+        },
+        {
+          "label": "HLTV 赛程",
+          "url": "https://www.hltv.org/matches"
+        }
+      ],
+      "source": "BO3.gg",
+      "start_time_utc": "2026-12-27T05:00:00Z",
+      "start_time_bjt": "2026-12-27 13:00",
+      "date_bjt": "2026-12-27",
+      "time_bjt": "13:00"
+    },
+    {
+      "id": "cs2-bo3-136480",
+      "category": "cs2",
+      "sub_category": "tier_c",
+      "league": "United21 Season 60",
+      "round": "BO3 · C级",
+      "title": "TBD vs TBD",
+      "home": {
+        "name": "TBD",
+        "en": "TBD",
+        "logo": ""
+      },
+      "away": {
+        "name": "TBD",
+        "en": "TBD",
+        "logo": ""
+      },
+      "venue": "线上/线下赛",
+      "status": "upcoming",
+      "score": null,
+      "highlight": false,
+      "tier": "C",
+      "tags": [
+        "BO3",
+        "C级赛事"
+      ],
+      "watch_links": [
+        {
+          "label": "官方 Kick(EN)",
+          "url": "https://kick.com/united21_en"
+        },
+        {
+          "label": "BO3.gg 赛事详情",
+          "url": "https://bo3.gg/matches/56f300e264-vs-22a6e24a35-27-12-2026"
+        },
+        {
+          "label": "B站 CS2 直播",
+          "url": "https://live.bilibili.com/p/eden/area-tags?parentAreaId=2&areaId=89"
+        },
+        {
+          "label": "虎牙 CS2 直播",
+          "url": "https://www.huya.com/g/862"
+        },
+        {
+          "label": "斗鱼 CS2 直播",
+          "url": "https://www.douyu.com/g_CSGO"
+        }
+      ],
+      "source": "BO3.gg",
+      "start_time_utc": "2026-12-27T09:00:00Z",
+      "start_time_bjt": "2026-12-27 17:00",
+      "date_bjt": "2026-12-27",
+      "time_bjt": "17:00"
+    },
+    {
+      "id": "cs2-bo3-136446",
+      "category": "cs2",
+      "sub_category": "tier_c",
+      "league": "CyberClash Season 3",
+      "round": "BO3 · C级",
+      "title": "TBD vs TBD",
+      "home": {
+        "name": "TBD",
+        "en": "TBD",
+        "logo": ""
+      },
+      "away": {
+        "name": "TBD",
+        "en": "TBD",
+        "logo": ""
+      },
+      "venue": "线上/线下赛",
+      "status": "upcoming",
+      "score": null,
+      "highlight": false,
+      "tier": "C",
+      "tags": [
+        "BO3",
+        "C级赛事"
+      ],
+      "watch_links": [
+        {
+          "label": "BO3.gg 赛事详情",
+          "url": "https://bo3.gg/matches/79800d5873-vs-6d745617ff-27-12-2026"
+        },
+        {
+          "label": "B站 CS2 直播",
+          "url": "https://live.bilibili.com/p/eden/area-tags?parentAreaId=2&areaId=89"
+        },
+        {
+          "label": "虎牙 CS2 直播",
+          "url": "https://www.huya.com/g/862"
+        },
+        {
+          "label": "斗鱼 CS2 直播",
+          "url": "https://www.douyu.com/g_CSGO"
+        },
+        {
+          "label": "HLTV 赛程",
+          "url": "https://www.hltv.org/matches"
+        }
+      ],
+      "source": "BO3.gg",
+      "start_time_utc": "2026-12-27T12:00:00Z",
+      "start_time_bjt": "2026-12-27 20:00",
+      "date_bjt": "2026-12-27",
+      "time_bjt": "20:00"
+    },
+    {
+      "id": "fb-epl-2026-162",
+      "category": "football",
+      "sub_category": "epl",
+      "league": "英超",
+      "round": "第 17 轮",
+      "title": "考文垂 vs 切尔西",
+      "home": {
+        "name": "考文垂",
+        "en": "Coventry"
+      },
+      "away": {
+        "name": "切尔西",
+        "en": "Chelsea"
+      },
+      "venue": "Coventry Building Society Arena",
+      "status": "upcoming",
+      "score": null,
+      "highlight": true,
+      "tags": [
+        "英超"
+      ],
+      "watch_links": [
+        {
+          "label": "咪咕视频（英超）",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "爱奇艺体育",
+          "url": "https://sports.iqiyi.com/search?key=%E8%80%83%E6%96%87%E5%9E%82%20%E5%88%87%E5%B0%94%E8%A5%BF"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2026-12-27T14:00:00Z",
+      "start_time_bjt": "2026-12-27 22:00",
+      "date_bjt": "2026-12-27",
+      "time_bjt": "22:00"
+    },
+    {
+      "id": "cs2-bo3-136447",
+      "category": "cs2",
+      "sub_category": "tier_c",
+      "league": "CyberClash Season 3",
+      "round": "BO3 · C级",
+      "title": "TBD vs TBD",
+      "home": {
+        "name": "TBD",
+        "en": "TBD",
+        "logo": ""
+      },
+      "away": {
+        "name": "TBD",
+        "en": "TBD",
+        "logo": ""
+      },
+      "venue": "线上/线下赛",
+      "status": "upcoming",
+      "score": null,
+      "highlight": false,
+      "tier": "C",
+      "tags": [
+        "BO3",
+        "C级赛事"
+      ],
+      "watch_links": [
+        {
+          "label": "BO3.gg 赛事详情",
+          "url": "https://bo3.gg/matches/309db3e004-vs-191f805f5f-27-12-2026"
+        },
+        {
+          "label": "B站 CS2 直播",
+          "url": "https://live.bilibili.com/p/eden/area-tags?parentAreaId=2&areaId=89"
+        },
+        {
+          "label": "虎牙 CS2 直播",
+          "url": "https://www.huya.com/g/862"
+        },
+        {
+          "label": "斗鱼 CS2 直播",
+          "url": "https://www.douyu.com/g_CSGO"
+        },
+        {
+          "label": "HLTV 赛程",
+          "url": "https://www.hltv.org/matches"
+        }
+      ],
+      "source": "BO3.gg",
+      "start_time_utc": "2026-12-27T15:00:00Z",
+      "start_time_bjt": "2026-12-27 23:00",
+      "date_bjt": "2026-12-27",
+      "time_bjt": "23:00"
+    },
+    {
+      "id": "fb-epl-2026-168",
+      "category": "football",
+      "sub_category": "epl",
+      "league": "英超",
+      "round": "第 17 轮",
+      "title": "曼联 vs 诺丁汉森林",
+      "home": {
+        "name": "曼联",
+        "en": "Man Utd"
+      },
+      "away": {
+        "name": "诺丁汉森林",
+        "en": "Nott'm Forest"
+      },
+      "venue": "Old Trafford",
+      "status": "upcoming",
+      "score": null,
+      "highlight": true,
+      "tags": [
+        "英超"
+      ],
+      "watch_links": [
+        {
+          "label": "咪咕视频（英超）",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "爱奇艺体育",
+          "url": "https://sports.iqiyi.com/search?key=%E6%9B%BC%E8%81%94%20%E8%AF%BA%E4%B8%81%E6%B1%89%E6%A3%AE%E6%9E%97"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2026-12-27T16:30:00Z",
+      "start_time_bjt": "2026-12-28 00:30",
+      "date_bjt": "2026-12-28",
+      "time_bjt": "00:30"
+    },
+    {
+      "id": "fb-epl-2026-163",
+      "category": "football",
+      "sub_category": "epl",
+      "league": "英超",
+      "round": "第 17 轮",
+      "title": "水晶宫 vs 阿森纳",
+      "home": {
+        "name": "水晶宫",
+        "en": "Crystal Palace"
+      },
+      "away": {
+        "name": "阿森纳",
+        "en": "Arsenal"
+      },
+      "venue": "Selhurst Park",
+      "status": "upcoming",
+      "score": null,
+      "highlight": true,
+      "tags": [
+        "英超"
+      ],
+      "watch_links": [
+        {
+          "label": "咪咕视频（英超）",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "爱奇艺体育",
+          "url": "https://sports.iqiyi.com/search?key=%E6%B0%B4%E6%99%B6%E5%AE%AB%20%E9%98%BF%E6%A3%AE%E7%BA%B3"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2026-12-27T19:00:00Z",
+      "start_time_bjt": "2026-12-28 03:00",
+      "date_bjt": "2026-12-28",
+      "time_bjt": "03:00"
+    },
+    {
+      "id": "cs2-bo3-135923",
+      "category": "cs2",
+      "sub_category": "tier_c",
+      "league": "VOID Masters 2026",
+      "round": "BO3 · C级",
+      "title": "TBD vs TBD",
+      "home": {
+        "name": "TBD",
+        "en": "TBD",
+        "logo": ""
+      },
+      "away": {
+        "name": "TBD",
+        "en": "TBD",
+        "logo": ""
+      },
+      "venue": "线上/线下赛",
+      "status": "upcoming",
+      "score": null,
+      "highlight": false,
+      "tier": "C",
+      "tags": [
+        "BO3",
+        "C级赛事"
+      ],
+      "watch_links": [
+        {
+          "label": "BO3.gg 赛事详情",
+          "url": "https://bo3.gg/matches/62419469fb-vs-c5914e7a86-28-12-2026"
+        },
+        {
+          "label": "B站 CS2 直播",
+          "url": "https://live.bilibili.com/p/eden/area-tags?parentAreaId=2&areaId=89"
+        },
+        {
+          "label": "虎牙 CS2 直播",
+          "url": "https://www.huya.com/g/862"
+        },
+        {
+          "label": "斗鱼 CS2 直播",
+          "url": "https://www.douyu.com/g_CSGO"
+        },
+        {
+          "label": "HLTV 赛程",
+          "url": "https://www.hltv.org/matches"
+        }
+      ],
+      "source": "BO3.gg",
+      "start_time_utc": "2026-12-28T03:00:00Z",
+      "start_time_bjt": "2026-12-28 11:00",
+      "date_bjt": "2026-12-28",
+      "time_bjt": "11:00"
+    },
+    {
+      "id": "cs2-bo3-135924",
+      "category": "cs2",
+      "sub_category": "tier_c",
+      "league": "VOID Masters 2026",
+      "round": "BO3 · C级",
+      "title": "TBD vs TBD",
+      "home": {
+        "name": "TBD",
+        "en": "TBD",
+        "logo": ""
+      },
+      "away": {
+        "name": "TBD",
+        "en": "TBD",
+        "logo": ""
+      },
+      "venue": "线上/线下赛",
+      "status": "upcoming",
+      "score": null,
+      "highlight": false,
+      "tier": "C",
+      "tags": [
+        "BO3",
+        "C级赛事"
+      ],
+      "watch_links": [
+        {
+          "label": "BO3.gg 赛事详情",
+          "url": "https://bo3.gg/matches/d658943f77-vs-a7404d3d6a-28-12-2026"
+        },
+        {
+          "label": "B站 CS2 直播",
+          "url": "https://live.bilibili.com/p/eden/area-tags?parentAreaId=2&areaId=89"
+        },
+        {
+          "label": "虎牙 CS2 直播",
+          "url": "https://www.huya.com/g/862"
+        },
+        {
+          "label": "斗鱼 CS2 直播",
+          "url": "https://www.douyu.com/g_CSGO"
+        },
+        {
+          "label": "HLTV 赛程",
+          "url": "https://www.hltv.org/matches"
+        }
+      ],
+      "source": "BO3.gg",
+      "start_time_utc": "2026-12-28T05:00:00Z",
+      "start_time_bjt": "2026-12-28 13:00",
+      "date_bjt": "2026-12-28",
+      "time_bjt": "13:00"
+    },
+    {
+      "id": "cs2-bo3-136481",
+      "category": "cs2",
+      "sub_category": "tier_c",
+      "league": "United21 Season 60",
+      "round": "BO3 · C级",
+      "title": "TBD vs TBD",
+      "home": {
+        "name": "TBD",
+        "en": "TBD",
+        "logo": ""
+      },
+      "away": {
+        "name": "TBD",
+        "en": "TBD",
+        "logo": ""
+      },
+      "venue": "线上/线下赛",
+      "status": "upcoming",
+      "score": null,
+      "highlight": false,
+      "tier": "C",
+      "tags": [
+        "BO3",
+        "C级赛事"
+      ],
+      "watch_links": [
+        {
+          "label": "官方 Kick(EN)",
+          "url": "https://kick.com/united21_en"
+        },
+        {
+          "label": "BO3.gg 赛事详情",
+          "url": "https://bo3.gg/matches/9faf9d3f2b-vs-d7f6c5f491-28-12-2026"
+        },
+        {
+          "label": "B站 CS2 直播",
+          "url": "https://live.bilibili.com/p/eden/area-tags?parentAreaId=2&areaId=89"
+        },
+        {
+          "label": "虎牙 CS2 直播",
+          "url": "https://www.huya.com/g/862"
+        },
+        {
+          "label": "斗鱼 CS2 直播",
+          "url": "https://www.douyu.com/g_CSGO"
+        }
+      ],
+      "source": "BO3.gg",
+      "start_time_utc": "2026-12-28T09:00:00Z",
+      "start_time_bjt": "2026-12-28 17:00",
+      "date_bjt": "2026-12-28",
+      "time_bjt": "17:00"
+    },
+    {
+      "id": "cs2-bo3-135925",
+      "category": "cs2",
+      "sub_category": "tier_c",
+      "league": "VOID Masters 2026",
+      "round": "BO3 · C级",
+      "title": "TBD vs TBD",
+      "home": {
+        "name": "TBD",
+        "en": "TBD",
+        "logo": ""
+      },
+      "away": {
+        "name": "TBD",
+        "en": "TBD",
+        "logo": ""
+      },
+      "venue": "线上/线下赛",
+      "status": "upcoming",
+      "score": null,
+      "highlight": false,
+      "tier": "C",
+      "tags": [
+        "BO3",
+        "C级赛事"
+      ],
+      "watch_links": [
+        {
+          "label": "BO3.gg 赛事详情",
+          "url": "https://bo3.gg/matches/3c28ff183a-vs-2b5ac2a0bd-29-12-2026"
+        },
+        {
+          "label": "B站 CS2 直播",
+          "url": "https://live.bilibili.com/p/eden/area-tags?parentAreaId=2&areaId=89"
+        },
+        {
+          "label": "虎牙 CS2 直播",
+          "url": "https://www.huya.com/g/862"
+        },
+        {
+          "label": "斗鱼 CS2 直播",
+          "url": "https://www.douyu.com/g_CSGO"
+        },
+        {
+          "label": "HLTV 赛程",
+          "url": "https://www.hltv.org/matches"
+        }
+      ],
+      "source": "BO3.gg",
+      "start_time_utc": "2026-12-29T03:00:00Z",
+      "start_time_bjt": "2026-12-29 11:00",
+      "date_bjt": "2026-12-29",
+      "time_bjt": "11:00"
+    },
+    {
+      "id": "cs2-bo3-135926",
+      "category": "cs2",
+      "sub_category": "tier_c",
+      "league": "VOID Masters 2026",
+      "round": "BO3 · C级",
+      "title": "TBD vs TBD",
+      "home": {
+        "name": "TBD",
+        "en": "TBD",
+        "logo": ""
+      },
+      "away": {
+        "name": "TBD",
+        "en": "TBD",
+        "logo": ""
+      },
+      "venue": "线上/线下赛",
+      "status": "upcoming",
+      "score": null,
+      "highlight": false,
+      "tier": "C",
+      "tags": [
+        "BO3",
+        "C级赛事"
+      ],
+      "watch_links": [
+        {
+          "label": "BO3.gg 赛事详情",
+          "url": "https://bo3.gg/matches/5e82c1a424-vs-b6a12d2017-29-12-2026"
+        },
+        {
+          "label": "B站 CS2 直播",
+          "url": "https://live.bilibili.com/p/eden/area-tags?parentAreaId=2&areaId=89"
+        },
+        {
+          "label": "虎牙 CS2 直播",
+          "url": "https://www.huya.com/g/862"
+        },
+        {
+          "label": "斗鱼 CS2 直播",
+          "url": "https://www.douyu.com/g_CSGO"
+        },
+        {
+          "label": "HLTV 赛程",
+          "url": "https://www.hltv.org/matches"
+        }
+      ],
+      "source": "BO3.gg",
+      "start_time_utc": "2026-12-29T05:00:00Z",
+      "start_time_bjt": "2026-12-29 13:00",
+      "date_bjt": "2026-12-29",
+      "time_bjt": "13:00"
+    },
+    {
+      "id": "fb-epl-2026-176",
+      "category": "football",
+      "sub_category": "epl",
+      "league": "英超",
+      "round": "第 18 轮",
+      "title": "Hull vs 利兹联",
+      "home": {
+        "name": "Hull",
+        "en": "Hull"
+      },
+      "away": {
+        "name": "利兹联",
+        "en": "Leeds"
+      },
+      "venue": "MKM Stadium",
+      "status": "upcoming",
+      "score": null,
+      "highlight": false,
+      "tags": [
+        "英超"
+      ],
+      "watch_links": [
+        {
+          "label": "咪咕视频（英超）",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "爱奇艺体育",
+          "url": "https://sports.iqiyi.com/search?key=Hull%20%E5%88%A9%E5%85%B9%E8%81%94"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2026-12-29T19:30:00Z",
+      "start_time_bjt": "2026-12-30 03:30",
+      "date_bjt": "2026-12-30",
+      "time_bjt": "03:30"
+    },
+    {
+      "id": "fb-epl-2026-180",
+      "category": "football",
+      "sub_category": "epl",
+      "league": "英超",
+      "round": "第 18 轮",
+      "title": "热刺 vs 布莱顿",
+      "home": {
+        "name": "热刺",
+        "en": "Spurs"
+      },
+      "away": {
+        "name": "布莱顿",
+        "en": "Brighton"
+      },
+      "venue": "Tottenham Hotspur Stadium",
+      "status": "upcoming",
+      "score": null,
+      "highlight": true,
+      "tags": [
+        "英超"
+      ],
+      "watch_links": [
+        {
+          "label": "咪咕视频（英超）",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "爱奇艺体育",
+          "url": "https://sports.iqiyi.com/search?key=%E7%83%AD%E5%88%BA%20%E5%B8%83%E8%8E%B1%E9%A1%BF"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2026-12-29T19:30:00Z",
+      "start_time_bjt": "2026-12-30 03:30",
+      "date_bjt": "2026-12-30",
+      "time_bjt": "03:30"
+    },
+    {
+      "id": "fb-epl-2026-174",
+      "category": "football",
+      "sub_category": "epl",
+      "league": "英超",
+      "round": "第 18 轮",
+      "title": "埃弗顿 vs 曼城",
+      "home": {
+        "name": "埃弗顿",
+        "en": "Everton"
+      },
+      "away": {
+        "name": "曼城",
+        "en": "Man City"
+      },
+      "venue": "Hill Dickinson Stadium",
+      "status": "upcoming",
+      "score": null,
+      "highlight": true,
+      "tags": [
+        "英超"
+      ],
+      "watch_links": [
+        {
+          "label": "咪咕视频（英超）",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "爱奇艺体育",
+          "url": "https://sports.iqiyi.com/search?key=%E5%9F%83%E5%BC%97%E9%A1%BF%20%E6%9B%BC%E5%9F%8E"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2026-12-29T20:15:00Z",
+      "start_time_bjt": "2026-12-30 04:15",
+      "date_bjt": "2026-12-30",
+      "time_bjt": "04:15"
+    },
+    {
+      "id": "cs2-bo3-135927",
+      "category": "cs2",
+      "sub_category": "tier_c",
+      "league": "VOID Masters 2026",
+      "round": "BO3 · C级",
+      "title": "TBD vs TBD",
+      "home": {
+        "name": "TBD",
+        "en": "TBD",
+        "logo": ""
+      },
+      "away": {
+        "name": "TBD",
+        "en": "TBD",
+        "logo": ""
+      },
+      "venue": "线上/线下赛",
+      "status": "upcoming",
+      "score": null,
+      "highlight": false,
+      "tier": "C",
+      "tags": [
+        "BO3",
+        "C级赛事"
+      ],
+      "watch_links": [
+        {
+          "label": "BO3.gg 赛事详情",
+          "url": "https://bo3.gg/matches/a8d3944035-vs-e018cef765-30-12-2026"
+        },
+        {
+          "label": "B站 CS2 直播",
+          "url": "https://live.bilibili.com/p/eden/area-tags?parentAreaId=2&areaId=89"
+        },
+        {
+          "label": "虎牙 CS2 直播",
+          "url": "https://www.huya.com/g/862"
+        },
+        {
+          "label": "斗鱼 CS2 直播",
+          "url": "https://www.douyu.com/g_CSGO"
+        },
+        {
+          "label": "HLTV 赛程",
+          "url": "https://www.hltv.org/matches"
+        }
+      ],
+      "source": "BO3.gg",
+      "start_time_utc": "2026-12-30T03:00:00Z",
+      "start_time_bjt": "2026-12-30 11:00",
+      "date_bjt": "2026-12-30",
+      "time_bjt": "11:00"
+    },
+    {
+      "id": "cs2-bo3-135928",
+      "category": "cs2",
+      "sub_category": "tier_c",
+      "league": "VOID Masters 2026",
+      "round": "BO3 · C级",
+      "title": "TBD vs TBD",
+      "home": {
+        "name": "TBD",
+        "en": "TBD",
+        "logo": ""
+      },
+      "away": {
+        "name": "TBD",
+        "en": "TBD",
+        "logo": ""
+      },
+      "venue": "线上/线下赛",
+      "status": "upcoming",
+      "score": null,
+      "highlight": false,
+      "tier": "C",
+      "tags": [
+        "BO3",
+        "C级赛事"
+      ],
+      "watch_links": [
+        {
+          "label": "BO3.gg 赛事详情",
+          "url": "https://bo3.gg/matches/19ca566025-vs-88705085a7-30-12-2026"
+        },
+        {
+          "label": "B站 CS2 直播",
+          "url": "https://live.bilibili.com/p/eden/area-tags?parentAreaId=2&areaId=89"
+        },
+        {
+          "label": "虎牙 CS2 直播",
+          "url": "https://www.huya.com/g/862"
+        },
+        {
+          "label": "斗鱼 CS2 直播",
+          "url": "https://www.douyu.com/g_CSGO"
+        },
+        {
+          "label": "HLTV 赛程",
+          "url": "https://www.hltv.org/matches"
+        }
+      ],
+      "source": "BO3.gg",
+      "start_time_utc": "2026-12-30T05:00:00Z",
+      "start_time_bjt": "2026-12-30 13:00",
+      "date_bjt": "2026-12-30",
+      "time_bjt": "13:00"
+    },
+    {
+      "id": "fb-epl-2026-175",
+      "category": "football",
+      "sub_category": "epl",
+      "league": "英超",
+      "round": "第 18 轮",
+      "title": "富勒姆 vs 阿森纳",
+      "home": {
+        "name": "富勒姆",
+        "en": "Fulham"
+      },
+      "away": {
+        "name": "阿森纳",
+        "en": "Arsenal"
+      },
+      "venue": "Craven Cottage",
+      "status": "upcoming",
+      "score": null,
+      "highlight": true,
+      "tags": [
+        "英超"
+      ],
+      "watch_links": [
+        {
+          "label": "咪咕视频（英超）",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "爱奇艺体育",
+          "url": "https://sports.iqiyi.com/search?key=%E5%AF%8C%E5%8B%92%E5%A7%86%20%E9%98%BF%E6%A3%AE%E7%BA%B3"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2026-12-30T19:30:00Z",
+      "start_time_bjt": "2026-12-31 03:30",
+      "date_bjt": "2026-12-31",
+      "time_bjt": "03:30"
+    },
+    {
+      "id": "fb-epl-2026-178",
+      "category": "football",
+      "sub_category": "epl",
+      "league": "英超",
+      "round": "第 18 轮",
+      "title": "曼联 vs 桑德兰",
+      "home": {
+        "name": "曼联",
+        "en": "Man Utd"
+      },
+      "away": {
+        "name": "桑德兰",
+        "en": "Sunderland"
+      },
+      "venue": "Old Trafford",
+      "status": "upcoming",
+      "score": null,
+      "highlight": true,
+      "tags": [
+        "英超"
+      ],
+      "watch_links": [
+        {
+          "label": "咪咕视频（英超）",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "爱奇艺体育",
+          "url": "https://sports.iqiyi.com/search?key=%E6%9B%BC%E8%81%94%20%E6%A1%91%E5%BE%B7%E5%85%B0"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2026-12-30T19:30:00Z",
+      "start_time_bjt": "2026-12-31 03:30",
+      "date_bjt": "2026-12-31",
+      "time_bjt": "03:30"
+    },
+    {
+      "id": "fb-epl-2026-173",
+      "category": "football",
+      "sub_category": "epl",
+      "league": "英超",
+      "round": "第 18 轮",
+      "title": "水晶宫 vs 伯恩茅斯",
+      "home": {
+        "name": "水晶宫",
+        "en": "Crystal Palace"
+      },
+      "away": {
+        "name": "伯恩茅斯",
+        "en": "Bournemouth"
+      },
+      "venue": "Selhurst Park",
+      "status": "upcoming",
+      "score": null,
+      "highlight": false,
+      "tags": [
+        "英超"
+      ],
+      "watch_links": [
+        {
+          "label": "咪咕视频（英超）",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "爱奇艺体育",
+          "url": "https://sports.iqiyi.com/search?key=%E6%B0%B4%E6%99%B6%E5%AE%AB%20%E4%BC%AF%E6%81%A9%E8%8C%85%E6%96%AF"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2026-12-30T19:30:00Z",
+      "start_time_bjt": "2026-12-31 03:30",
+      "date_bjt": "2026-12-31",
+      "time_bjt": "03:30"
+    },
+    {
+      "id": "fb-epl-2026-179",
+      "category": "football",
+      "sub_category": "epl",
+      "league": "英超",
+      "round": "第 18 轮",
+      "title": "纽卡斯尔联 vs 诺丁汉森林",
+      "home": {
+        "name": "纽卡斯尔联",
+        "en": "Newcastle"
+      },
+      "away": {
+        "name": "诺丁汉森林",
+        "en": "Nott'm Forest"
+      },
+      "venue": "St. James' Park",
+      "status": "upcoming",
+      "score": null,
+      "highlight": false,
+      "tags": [
+        "英超"
+      ],
+      "watch_links": [
+        {
+          "label": "咪咕视频（英超）",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "爱奇艺体育",
+          "url": "https://sports.iqiyi.com/search?key=%E7%BA%BD%E5%8D%A1%E6%96%AF%E5%B0%94%E8%81%94%20%E8%AF%BA%E4%B8%81%E6%B1%89%E6%A3%AE%E6%9E%97"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2026-12-30T19:30:00Z",
+      "start_time_bjt": "2026-12-31 03:30",
+      "date_bjt": "2026-12-31",
+      "time_bjt": "03:30"
+    },
+    {
+      "id": "fb-epl-2026-172",
+      "category": "football",
+      "sub_category": "epl",
+      "league": "英超",
+      "round": "第 18 轮",
+      "title": "考文垂 vs 布伦特福德",
+      "home": {
+        "name": "考文垂",
+        "en": "Coventry"
+      },
+      "away": {
+        "name": "布伦特福德",
+        "en": "Brentford"
+      },
+      "venue": "Coventry Building Society Arena",
+      "status": "upcoming",
+      "score": null,
+      "highlight": false,
+      "tags": [
+        "英超"
+      ],
+      "watch_links": [
+        {
+          "label": "咪咕视频（英超）",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "爱奇艺体育",
+          "url": "https://sports.iqiyi.com/search?key=%E8%80%83%E6%96%87%E5%9E%82%20%E5%B8%83%E4%BC%A6%E7%89%B9%E7%A6%8F%E5%BE%B7"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2026-12-30T19:30:00Z",
+      "start_time_bjt": "2026-12-31 03:30",
+      "date_bjt": "2026-12-31",
+      "time_bjt": "03:30"
+    },
+    {
+      "id": "fb-epl-2026-177",
+      "category": "football",
+      "sub_category": "epl",
+      "league": "英超",
+      "round": "第 18 轮",
+      "title": "伊普斯维奇 vs 切尔西",
+      "home": {
+        "name": "伊普斯维奇",
+        "en": "Ipswich"
+      },
+      "away": {
+        "name": "切尔西",
+        "en": "Chelsea"
+      },
+      "venue": "Portman Road",
+      "status": "upcoming",
+      "score": null,
+      "highlight": true,
+      "tags": [
+        "英超"
+      ],
+      "watch_links": [
+        {
+          "label": "咪咕视频（英超）",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "爱奇艺体育",
+          "url": "https://sports.iqiyi.com/search?key=%E4%BC%8A%E6%99%AE%E6%96%AF%E7%BB%B4%E5%A5%87%20%E5%88%87%E5%B0%94%E8%A5%BF"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2026-12-30T20:15:00Z",
+      "start_time_bjt": "2026-12-31 04:15",
+      "date_bjt": "2026-12-31",
+      "time_bjt": "04:15"
+    },
+    {
+      "id": "fb-epl-2026-171",
+      "category": "football",
+      "sub_category": "epl",
+      "league": "英超",
+      "round": "第 18 轮",
+      "title": "阿斯顿维拉 vs 利物浦",
+      "home": {
+        "name": "阿斯顿维拉",
+        "en": "Aston Villa"
+      },
+      "away": {
+        "name": "利物浦",
+        "en": "Liverpool"
+      },
+      "venue": "Villa Park",
+      "status": "upcoming",
+      "score": null,
+      "highlight": true,
+      "tags": [
+        "英超"
+      ],
+      "watch_links": [
+        {
+          "label": "咪咕视频（英超）",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "爱奇艺体育",
+          "url": "https://sports.iqiyi.com/search?key=%E9%98%BF%E6%96%AF%E9%A1%BF%E7%BB%B4%E6%8B%89%20%E5%88%A9%E7%89%A9%E6%B5%A6"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2026-12-30T20:15:00Z",
+      "start_time_bjt": "2026-12-31 04:15",
+      "date_bjt": "2026-12-31",
+      "time_bjt": "04:15"
+    },
+    {
+      "id": "fb-epl-2026-186",
+      "category": "football",
+      "sub_category": "epl",
+      "league": "英超",
+      "round": "第 19 轮",
+      "title": "利兹联 vs 埃弗顿",
+      "home": {
+        "name": "利兹联",
+        "en": "Leeds"
+      },
+      "away": {
+        "name": "埃弗顿",
+        "en": "Everton"
+      },
+      "venue": "Elland Road",
+      "status": "upcoming",
+      "score": null,
+      "highlight": false,
+      "tags": [
+        "英超"
+      ],
+      "watch_links": [
+        {
+          "label": "咪咕视频（英超）",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "爱奇艺体育",
+          "url": "https://sports.iqiyi.com/search?key=%E5%88%A9%E5%85%B9%E8%81%94%20%E5%9F%83%E5%BC%97%E9%A1%BF"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2027-01-01T20:00:00Z",
+      "start_time_bjt": "2027-01-02 04:00",
+      "date_bjt": "2027-01-02",
+      "time_bjt": "04:00"
+    },
+    {
+      "id": "fb-epl-2026-184",
+      "category": "football",
+      "sub_category": "epl",
+      "league": "英超",
+      "round": "第 19 轮",
+      "title": "布莱顿 vs 曼联",
+      "home": {
+        "name": "布莱顿",
+        "en": "Brighton"
+      },
+      "away": {
+        "name": "曼联",
+        "en": "Man Utd"
+      },
+      "venue": "American Express Stadium",
+      "status": "upcoming",
+      "score": null,
+      "highlight": true,
+      "tags": [
+        "英超"
+      ],
+      "watch_links": [
+        {
+          "label": "咪咕视频（英超）",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "爱奇艺体育",
+          "url": "https://sports.iqiyi.com/search?key=%E5%B8%83%E8%8E%B1%E9%A1%BF%20%E6%9B%BC%E8%81%94"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2027-01-02T12:30:00Z",
+      "start_time_bjt": "2027-01-02 20:30",
+      "date_bjt": "2027-01-02",
+      "time_bjt": "20:30"
+    },
+    {
+      "id": "fb-epl-2026-187",
+      "category": "football",
+      "sub_category": "epl",
+      "league": "英超",
+      "round": "第 19 轮",
+      "title": "利物浦 vs 考文垂",
+      "home": {
+        "name": "利物浦",
+        "en": "Liverpool"
+      },
+      "away": {
+        "name": "考文垂",
+        "en": "Coventry"
+      },
+      "venue": "Anfield",
+      "status": "upcoming",
+      "score": null,
+      "highlight": true,
+      "tags": [
+        "英超"
+      ],
+      "watch_links": [
+        {
+          "label": "咪咕视频（英超）",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "爱奇艺体育",
+          "url": "https://sports.iqiyi.com/search?key=%E5%88%A9%E7%89%A9%E6%B5%A6%20%E8%80%83%E6%96%87%E5%9E%82"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2027-01-02T15:00:00Z",
+      "start_time_bjt": "2027-01-02 23:00",
+      "date_bjt": "2027-01-02",
+      "time_bjt": "23:00"
+    },
+    {
+      "id": "fb-epl-2026-183",
+      "category": "football",
+      "sub_category": "epl",
+      "league": "英超",
+      "round": "第 19 轮",
+      "title": "布伦特福德 vs 水晶宫",
+      "home": {
+        "name": "布伦特福德",
+        "en": "Brentford"
+      },
+      "away": {
+        "name": "水晶宫",
+        "en": "Crystal Palace"
+      },
+      "venue": "Gtech Community Stadium",
+      "status": "upcoming",
+      "score": null,
+      "highlight": false,
+      "tags": [
+        "英超"
+      ],
+      "watch_links": [
+        {
+          "label": "咪咕视频（英超）",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "爱奇艺体育",
+          "url": "https://sports.iqiyi.com/search?key=%E5%B8%83%E4%BC%A6%E7%89%B9%E7%A6%8F%E5%BE%B7%20%E6%B0%B4%E6%99%B6%E5%AE%AB"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2027-01-02T15:00:00Z",
+      "start_time_bjt": "2027-01-02 23:00",
+      "date_bjt": "2027-01-02",
+      "time_bjt": "23:00"
+    },
+    {
+      "id": "fb-epl-2026-190",
+      "category": "football",
+      "sub_category": "epl",
+      "league": "英超",
+      "round": "第 19 轮",
+      "title": "桑德兰 vs Hull",
+      "home": {
+        "name": "桑德兰",
+        "en": "Sunderland"
+      },
+      "away": {
+        "name": "Hull",
+        "en": "Hull"
+      },
+      "venue": "Stadium of Light",
+      "status": "upcoming",
+      "score": null,
+      "highlight": false,
+      "tags": [
+        "英超"
+      ],
+      "watch_links": [
+        {
+          "label": "咪咕视频（英超）",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "爱奇艺体育",
+          "url": "https://sports.iqiyi.com/search?key=%E6%A1%91%E5%BE%B7%E5%85%B0%20Hull"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2027-01-02T15:00:00Z",
+      "start_time_bjt": "2027-01-02 23:00",
+      "date_bjt": "2027-01-02",
+      "time_bjt": "23:00"
+    },
+    {
+      "id": "fb-epl-2026-189",
+      "category": "football",
+      "sub_category": "epl",
+      "league": "英超",
+      "round": "第 19 轮",
+      "title": "诺丁汉森林 vs 富勒姆",
+      "home": {
+        "name": "诺丁汉森林",
+        "en": "Nott'm Forest"
+      },
+      "away": {
+        "name": "富勒姆",
+        "en": "Fulham"
+      },
+      "venue": "The City Ground",
+      "status": "upcoming",
+      "score": null,
+      "highlight": false,
+      "tags": [
+        "英超"
+      ],
+      "watch_links": [
+        {
+          "label": "咪咕视频（英超）",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "爱奇艺体育",
+          "url": "https://sports.iqiyi.com/search?key=%E8%AF%BA%E4%B8%81%E6%B1%89%E6%A3%AE%E6%9E%97%20%E5%AF%8C%E5%8B%92%E5%A7%86"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2027-01-02T15:00:00Z",
+      "start_time_bjt": "2027-01-02 23:00",
+      "date_bjt": "2027-01-02",
+      "time_bjt": "23:00"
+    },
+    {
+      "id": "fb-epl-2026-182",
+      "category": "football",
+      "sub_category": "epl",
+      "league": "英超",
+      "round": "第 19 轮",
+      "title": "阿森纳 vs 伊普斯维奇",
+      "home": {
+        "name": "阿森纳",
+        "en": "Arsenal"
+      },
+      "away": {
+        "name": "伊普斯维奇",
+        "en": "Ipswich"
+      },
+      "venue": "Emirates Stadium",
+      "status": "upcoming",
+      "score": null,
+      "highlight": true,
+      "tags": [
+        "英超"
+      ],
+      "watch_links": [
+        {
+          "label": "咪咕视频（英超）",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "爱奇艺体育",
+          "url": "https://sports.iqiyi.com/search?key=%E9%98%BF%E6%A3%AE%E7%BA%B3%20%E4%BC%8A%E6%99%AE%E6%96%AF%E7%BB%B4%E5%A5%87"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2027-01-02T15:00:00Z",
+      "start_time_bjt": "2027-01-02 23:00",
+      "date_bjt": "2027-01-02",
+      "time_bjt": "23:00"
+    },
+    {
+      "id": "fb-epl-2026-181",
+      "category": "football",
+      "sub_category": "epl",
+      "league": "英超",
+      "round": "第 19 轮",
+      "title": "伯恩茅斯 vs 阿斯顿维拉",
+      "home": {
+        "name": "伯恩茅斯",
+        "en": "Bournemouth"
+      },
+      "away": {
+        "name": "阿斯顿维拉",
+        "en": "Aston Villa"
+      },
+      "venue": "Vitality Stadium",
+      "status": "upcoming",
+      "score": null,
+      "highlight": false,
+      "tags": [
+        "英超"
+      ],
+      "watch_links": [
+        {
+          "label": "咪咕视频（英超）",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "爱奇艺体育",
+          "url": "https://sports.iqiyi.com/search?key=%E4%BC%AF%E6%81%A9%E8%8C%85%E6%96%AF%20%E9%98%BF%E6%96%AF%E9%A1%BF%E7%BB%B4%E6%8B%89"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2027-01-02T17:30:00Z",
+      "start_time_bjt": "2027-01-03 01:30",
+      "date_bjt": "2027-01-03",
+      "time_bjt": "01:30"
+    },
+    {
+      "id": "fb-laliga-2026-173",
+      "category": "football",
+      "sub_category": "laliga",
+      "league": "西甲 · 巴萨/皇马",
+      "round": "第 18 轮",
+      "title": "RCD Espanyol de Barcelona vs 巴塞罗那",
+      "home": {
+        "name": "RCD Espanyol de Barcelona",
+        "en": "RCD Espanyol de Barcelona"
+      },
+      "away": {
+        "name": "巴塞罗那",
+        "en": "FC Barcelona"
+      },
+      "venue": "RCDE Stadium",
+      "status": "upcoming",
+      "score": null,
+      "highlight": true,
+      "tags": [
+        "西甲 · 巴萨/皇马",
+        "巴萨"
+      ],
+      "watch_links": [
+        {
+          "label": "咪咕视频（西甲）",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "爱奇艺体育",
+          "url": "https://sports.iqiyi.com/search?key=RCD%20Espanyol%20de%20Barcelona%20%E5%B7%B4%E5%A1%9E%E7%BD%97%E9%82%A3"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2027-01-02T20:00:00Z",
+      "start_time_bjt": "2027-01-03 04:00",
+      "date_bjt": "2027-01-03",
+      "time_bjt": "04:00"
+    },
+    {
+      "id": "fb-epl-2026-185",
+      "category": "football",
+      "sub_category": "epl",
+      "league": "英超",
+      "round": "第 19 轮",
+      "title": "切尔西 vs 纽卡斯尔联",
+      "home": {
+        "name": "切尔西",
+        "en": "Chelsea"
+      },
+      "away": {
+        "name": "纽卡斯尔联",
+        "en": "Newcastle"
+      },
+      "venue": "Stamford Bridge",
+      "status": "upcoming",
+      "score": null,
+      "highlight": true,
+      "tags": [
+        "英超"
+      ],
+      "watch_links": [
+        {
+          "label": "咪咕视频（英超）",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "爱奇艺体育",
+          "url": "https://sports.iqiyi.com/search?key=%E5%88%87%E5%B0%94%E8%A5%BF%20%E7%BA%BD%E5%8D%A1%E6%96%AF%E5%B0%94%E8%81%94"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2027-01-03T14:00:00Z",
+      "start_time_bjt": "2027-01-03 22:00",
+      "date_bjt": "2027-01-03",
+      "time_bjt": "22:00"
+    },
+    {
+      "id": "fb-laliga-2026-178",
+      "category": "football",
+      "sub_category": "laliga",
+      "league": "西甲 · 巴萨/皇马",
+      "round": "第 18 轮",
+      "title": "皇家马德里 vs 赫塔费",
+      "home": {
+        "name": "皇家马德里",
+        "en": "Real Madrid"
+      },
+      "away": {
+        "name": "赫塔费",
+        "en": "Getafe CF"
+      },
+      "venue": "Bernabéu",
+      "status": "upcoming",
+      "score": null,
+      "highlight": true,
+      "tags": [
+        "西甲 · 巴萨/皇马",
+        "皇马"
+      ],
+      "watch_links": [
+        {
+          "label": "咪咕视频（西甲）",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "爱奇艺体育",
+          "url": "https://sports.iqiyi.com/search?key=%E7%9A%87%E5%AE%B6%E9%A9%AC%E5%BE%B7%E9%87%8C%20%E8%B5%AB%E5%A1%94%E8%B4%B9"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2027-01-03T15:15:00Z",
+      "start_time_bjt": "2027-01-03 23:15",
+      "date_bjt": "2027-01-03",
+      "time_bjt": "23:15"
+    },
+    {
+      "id": "fb-epl-2026-188",
+      "category": "football",
+      "sub_category": "epl",
+      "league": "英超",
+      "round": "第 19 轮",
+      "title": "曼城 vs 热刺",
+      "home": {
+        "name": "曼城",
+        "en": "Man City"
+      },
+      "away": {
+        "name": "热刺",
+        "en": "Spurs"
+      },
+      "venue": "Etihad Stadium",
+      "status": "upcoming",
+      "score": null,
+      "highlight": true,
+      "tags": [
+        "英超"
+      ],
+      "watch_links": [
+        {
+          "label": "咪咕视频（英超）",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "爱奇艺体育",
+          "url": "https://sports.iqiyi.com/search?key=%E6%9B%BC%E5%9F%8E%20%E7%83%AD%E5%88%BA"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2027-01-03T16:30:00Z",
+      "start_time_bjt": "2027-01-04 00:30",
+      "date_bjt": "2027-01-04",
+      "time_bjt": "00:30"
+    },
+    {
+      "id": "fb-epl-2026-194",
+      "category": "football",
+      "sub_category": "epl",
+      "league": "英超",
+      "round": "第 20 轮",
+      "title": "埃弗顿 vs 阿斯顿维拉",
+      "home": {
+        "name": "埃弗顿",
+        "en": "Everton"
+      },
+      "away": {
+        "name": "阿斯顿维拉",
+        "en": "Aston Villa"
+      },
+      "venue": "Hill Dickinson Stadium",
+      "status": "upcoming",
+      "score": null,
+      "highlight": false,
+      "tags": [
+        "英超"
+      ],
+      "watch_links": [
+        {
+          "label": "咪咕视频（英超）",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "爱奇艺体育",
+          "url": "https://sports.iqiyi.com/search?key=%E5%9F%83%E5%BC%97%E9%A1%BF%20%E9%98%BF%E6%96%AF%E9%A1%BF%E7%BB%B4%E6%8B%89"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2027-01-05T19:30:00Z",
+      "start_time_bjt": "2027-01-06 03:30",
+      "date_bjt": "2027-01-06",
+      "time_bjt": "03:30"
+    },
+    {
+      "id": "fb-epl-2026-192",
+      "category": "football",
+      "sub_category": "epl",
+      "league": "英超",
+      "round": "第 20 轮",
+      "title": "布莱顿 vs 伯恩茅斯",
+      "home": {
+        "name": "布莱顿",
+        "en": "Brighton"
+      },
+      "away": {
+        "name": "伯恩茅斯",
+        "en": "Bournemouth"
+      },
+      "venue": "American Express Stadium",
+      "status": "upcoming",
+      "score": null,
+      "highlight": false,
+      "tags": [
+        "英超"
+      ],
+      "watch_links": [
+        {
+          "label": "咪咕视频（英超）",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "爱奇艺体育",
+          "url": "https://sports.iqiyi.com/search?key=%E5%B8%83%E8%8E%B1%E9%A1%BF%20%E4%BC%AF%E6%81%A9%E8%8C%85%E6%96%AF"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2027-01-05T19:30:00Z",
+      "start_time_bjt": "2027-01-06 03:30",
+      "date_bjt": "2027-01-06",
+      "time_bjt": "03:30"
+    },
+    {
+      "id": "fb-epl-2026-199",
+      "category": "football",
+      "sub_category": "epl",
+      "league": "英超",
+      "round": "第 20 轮",
+      "title": "诺丁汉森林 vs Hull",
+      "home": {
+        "name": "诺丁汉森林",
+        "en": "Nott'm Forest"
+      },
+      "away": {
+        "name": "Hull",
+        "en": "Hull"
+      },
+      "venue": "The City Ground",
+      "status": "upcoming",
+      "score": null,
+      "highlight": false,
+      "tags": [
+        "英超"
+      ],
+      "watch_links": [
+        {
+          "label": "咪咕视频（英超）",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "爱奇艺体育",
+          "url": "https://sports.iqiyi.com/search?key=%E8%AF%BA%E4%B8%81%E6%B1%89%E6%A3%AE%E6%9E%97%20Hull"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2027-01-05T19:30:00Z",
+      "start_time_bjt": "2027-01-06 03:30",
+      "date_bjt": "2027-01-06",
+      "time_bjt": "03:30"
+    },
+    {
+      "id": "fb-epl-2026-191",
+      "category": "football",
+      "sub_category": "epl",
+      "league": "英超",
+      "round": "第 20 轮",
+      "title": "阿森纳 vs 布伦特福德",
+      "home": {
+        "name": "阿森纳",
+        "en": "Arsenal"
+      },
+      "away": {
+        "name": "布伦特福德",
+        "en": "Brentford"
+      },
+      "venue": "Emirates Stadium",
+      "status": "upcoming",
+      "score": null,
+      "highlight": true,
+      "tags": [
+        "英超"
+      ],
+      "watch_links": [
+        {
+          "label": "咪咕视频（英超）",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "爱奇艺体育",
+          "url": "https://sports.iqiyi.com/search?key=%E9%98%BF%E6%A3%AE%E7%BA%B3%20%E5%B8%83%E4%BC%A6%E7%89%B9%E7%A6%8F%E5%BE%B7"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2027-01-05T19:30:00Z",
+      "start_time_bjt": "2027-01-06 03:30",
+      "date_bjt": "2027-01-06",
+      "time_bjt": "03:30"
+    },
+    {
+      "id": "fb-epl-2026-200",
+      "category": "football",
+      "sub_category": "epl",
+      "league": "英超",
+      "round": "第 20 轮",
+      "title": "桑德兰 vs 利物浦",
+      "home": {
+        "name": "桑德兰",
+        "en": "Sunderland"
+      },
+      "away": {
+        "name": "利物浦",
+        "en": "Liverpool"
+      },
+      "venue": "Stadium of Light",
+      "status": "upcoming",
+      "score": null,
+      "highlight": true,
+      "tags": [
+        "英超"
+      ],
+      "watch_links": [
+        {
+          "label": "咪咕视频（英超）",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "爱奇艺体育",
+          "url": "https://sports.iqiyi.com/search?key=%E6%A1%91%E5%BE%B7%E5%85%B0%20%E5%88%A9%E7%89%A9%E6%B5%A6"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2027-01-05T20:15:00Z",
+      "start_time_bjt": "2027-01-06 04:15",
+      "date_bjt": "2027-01-06",
+      "time_bjt": "04:15"
+    },
+    {
+      "id": "fb-epl-2026-196",
+      "category": "football",
+      "sub_category": "epl",
+      "league": "英超",
+      "round": "第 20 轮",
+      "title": "伊普斯维奇 vs 考文垂",
+      "home": {
+        "name": "伊普斯维奇",
+        "en": "Ipswich"
+      },
+      "away": {
+        "name": "考文垂",
+        "en": "Coventry"
+      },
+      "venue": "Portman Road",
+      "status": "upcoming",
+      "score": null,
+      "highlight": false,
+      "tags": [
+        "英超"
+      ],
+      "watch_links": [
+        {
+          "label": "咪咕视频（英超）",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "爱奇艺体育",
+          "url": "https://sports.iqiyi.com/search?key=%E4%BC%8A%E6%99%AE%E6%96%AF%E7%BB%B4%E5%A5%87%20%E8%80%83%E6%96%87%E5%9E%82"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2027-01-06T19:30:00Z",
+      "start_time_bjt": "2027-01-07 03:30",
+      "date_bjt": "2027-01-07",
+      "time_bjt": "03:30"
+    },
+    {
+      "id": "fb-epl-2026-195",
+      "category": "football",
+      "sub_category": "epl",
+      "league": "英超",
+      "round": "第 20 轮",
+      "title": "富勒姆 vs 热刺",
+      "home": {
+        "name": "富勒姆",
+        "en": "Fulham"
+      },
+      "away": {
+        "name": "热刺",
+        "en": "Spurs"
+      },
+      "venue": "Craven Cottage",
+      "status": "upcoming",
+      "score": null,
+      "highlight": true,
+      "tags": [
+        "英超"
+      ],
+      "watch_links": [
+        {
+          "label": "咪咕视频（英超）",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "爱奇艺体育",
+          "url": "https://sports.iqiyi.com/search?key=%E5%AF%8C%E5%8B%92%E5%A7%86%20%E7%83%AD%E5%88%BA"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2027-01-06T19:30:00Z",
+      "start_time_bjt": "2027-01-07 03:30",
+      "date_bjt": "2027-01-07",
+      "time_bjt": "03:30"
+    },
+    {
+      "id": "fb-epl-2026-193",
+      "category": "football",
+      "sub_category": "epl",
+      "league": "英超",
+      "round": "第 20 轮",
+      "title": "水晶宫 vs 切尔西",
+      "home": {
+        "name": "水晶宫",
+        "en": "Crystal Palace"
+      },
+      "away": {
+        "name": "切尔西",
+        "en": "Chelsea"
+      },
+      "venue": "Selhurst Park",
+      "status": "upcoming",
+      "score": null,
+      "highlight": true,
+      "tags": [
+        "英超"
+      ],
+      "watch_links": [
+        {
+          "label": "咪咕视频（英超）",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "爱奇艺体育",
+          "url": "https://sports.iqiyi.com/search?key=%E6%B0%B4%E6%99%B6%E5%AE%AB%20%E5%88%87%E5%B0%94%E8%A5%BF"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2027-01-06T19:30:00Z",
+      "start_time_bjt": "2027-01-07 03:30",
+      "date_bjt": "2027-01-07",
+      "time_bjt": "03:30"
+    },
+    {
+      "id": "fb-epl-2026-197",
+      "category": "football",
+      "sub_category": "epl",
+      "league": "英超",
+      "round": "第 20 轮",
+      "title": "利兹联 vs 曼城",
+      "home": {
+        "name": "利兹联",
+        "en": "Leeds"
+      },
+      "away": {
+        "name": "曼城",
+        "en": "Man City"
+      },
+      "venue": "Elland Road",
+      "status": "upcoming",
+      "score": null,
+      "highlight": true,
+      "tags": [
+        "英超"
+      ],
+      "watch_links": [
+        {
+          "label": "咪咕视频（英超）",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "爱奇艺体育",
+          "url": "https://sports.iqiyi.com/search?key=%E5%88%A9%E5%85%B9%E8%81%94%20%E6%9B%BC%E5%9F%8E"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2027-01-06T20:15:00Z",
+      "start_time_bjt": "2027-01-07 04:15",
+      "date_bjt": "2027-01-07",
+      "time_bjt": "04:15"
+    },
+    {
+      "id": "fb-epl-2026-198",
+      "category": "football",
+      "sub_category": "epl",
+      "league": "英超",
+      "round": "第 20 轮",
+      "title": "曼联 vs 纽卡斯尔联",
+      "home": {
+        "name": "曼联",
+        "en": "Man Utd"
+      },
+      "away": {
+        "name": "纽卡斯尔联",
+        "en": "Newcastle"
+      },
+      "venue": "Old Trafford",
+      "status": "upcoming",
+      "score": null,
+      "highlight": true,
+      "tags": [
+        "英超"
+      ],
+      "watch_links": [
+        {
+          "label": "咪咕视频（英超）",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "爱奇艺体育",
+          "url": "https://sports.iqiyi.com/search?key=%E6%9B%BC%E8%81%94%20%E7%BA%BD%E5%8D%A1%E6%96%AF%E5%B0%94%E8%81%94"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2027-01-07T20:00:00Z",
+      "start_time_bjt": "2027-01-08 04:00",
+      "date_bjt": "2027-01-08",
+      "time_bjt": "04:00"
+    },
+    {
+      "id": "fb-laliga-2026-188",
+      "category": "football",
+      "sub_category": "laliga",
+      "league": "西甲 · 巴萨/皇马",
+      "round": "第 19 轮",
+      "title": "皇家马德里 vs 莱万特",
+      "home": {
+        "name": "皇家马德里",
+        "en": "Real Madrid"
+      },
+      "away": {
+        "name": "莱万特",
+        "en": "Levante UD"
+      },
+      "venue": "Bernabéu",
+      "status": "upcoming",
+      "score": null,
+      "highlight": true,
+      "tags": [
+        "西甲 · 巴萨/皇马",
+        "皇马"
+      ],
+      "watch_links": [
+        {
+          "label": "咪咕视频（西甲）",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "爱奇艺体育",
+          "url": "https://sports.iqiyi.com/search?key=%E7%9A%87%E5%AE%B6%E9%A9%AC%E5%BE%B7%E9%87%8C%20%E8%8E%B1%E4%B8%87%E7%89%B9"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2027-01-09T20:00:00Z",
+      "start_time_bjt": "2027-01-10 04:00",
+      "date_bjt": "2027-01-10",
+      "time_bjt": "04:00"
+    },
+    {
+      "id": "fb-laliga-2026-186",
+      "category": "football",
+      "sub_category": "laliga",
+      "league": "西甲 · 巴萨/皇马",
+      "round": "第 19 轮",
+      "title": "RCD Espanyol de Barcelona vs 皇家贝蒂斯",
+      "home": {
+        "name": "RCD Espanyol de Barcelona",
+        "en": "RCD Espanyol de Barcelona"
+      },
+      "away": {
+        "name": "皇家贝蒂斯",
+        "en": "Real Betis"
+      },
+      "venue": "RCDE Stadium",
+      "status": "upcoming",
+      "score": null,
+      "highlight": true,
+      "tags": [
+        "西甲 · 巴萨/皇马",
+        "巴萨"
+      ],
+      "watch_links": [
+        {
+          "label": "咪咕视频（西甲）",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "爱奇艺体育",
+          "url": "https://sports.iqiyi.com/search?key=RCD%20Espanyol%20de%20Barcelona%20%E7%9A%87%E5%AE%B6%E8%B4%9D%E8%92%82%E6%96%AF"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2027-01-10T15:15:00Z",
+      "start_time_bjt": "2027-01-10 23:15",
+      "date_bjt": "2027-01-10",
+      "time_bjt": "23:15"
+    },
+    {
+      "id": "fb-laliga-2026-187",
+      "category": "football",
+      "sub_category": "laliga",
+      "league": "西甲 · 巴萨/皇马",
+      "round": "第 19 轮",
+      "title": "奥萨苏纳 vs 巴塞罗那",
+      "home": {
+        "name": "奥萨苏纳",
+        "en": "CA Osasuna"
+      },
+      "away": {
+        "name": "巴塞罗那",
+        "en": "FC Barcelona"
+      },
+      "venue": "Estadio El Sadar",
+      "status": "upcoming",
+      "score": null,
+      "highlight": true,
+      "tags": [
+        "西甲 · 巴萨/皇马",
+        "巴萨"
+      ],
+      "watch_links": [
+        {
+          "label": "咪咕视频（西甲）",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "爱奇艺体育",
+          "url": "https://sports.iqiyi.com/search?key=%E5%A5%A5%E8%90%A8%E8%8B%8F%E7%BA%B3%20%E5%B7%B4%E5%A1%9E%E7%BD%97%E9%82%A3"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2027-01-10T20:00:00Z",
+      "start_time_bjt": "2027-01-11 04:00",
+      "date_bjt": "2027-01-11",
+      "time_bjt": "04:00"
+    },
+    {
+      "id": "bwf-tmt-6029",
+      "category": "badminton",
+      "sub_category": "bwf_tournament",
+      "league": "Continental Team Championships",
+      "round": "赛期 01/12 - 01/17（开赛后自动更新单场时间）",
+      "title": "亚洲羽毛球混合团体锦标赛（TSINGTAO Badminton Asia Mixed Team Championship 2027）",
+      "home": {
+        "name": "亚洲羽毛球混合团体锦标赛（TSINGTAO Badminton Asia Mixed Team Championship 2027）",
+        "en": "TSINGTAO Badminton Asia Mixed Team Championship 2027"
+      },
+      "away": {
+        "name": "具体对阵待开赛公布",
+        "en": "TBD"
+      },
+      "venue": "China",
+      "status": "upcoming",
+      "score": null,
+      "highlight": false,
+      "tags": [
+        "赛事预告",
+        "Continental Team Championships"
+      ],
+      "note": "开赛当日自动拉取各球场具体对阵与直播时间",
+      "watch_links": [
+        {
+          "label": "BWF TV 官方直播 (YouTube)",
+          "url": "https://www.youtube.com/@bwftv/streams"
+        },
+        {
+          "label": "优酷体育（羽毛球）",
+          "url": "https://sports.youku.com/"
+        },
+        {
+          "label": "央视频（羽毛球）",
+          "url": "https://www.yangshipin.cn/"
+        },
+        {
+          "label": "BWF 官方赛程页",
+          "url": "https://bwfbadminton.com/tournament/6029/tsingtao-badminton-asia-mixed-team-championship-2027"
+        }
+      ],
+      "source": "BWF Official",
+      "is_tournament_preview": true,
+      "start_time_utc": "2027-01-12T02:00:00Z",
+      "start_time_bjt": "2027-01-12 10:00",
+      "date_bjt": "2027-01-12",
+      "time_bjt": "10:00"
+    },
+    {
+      "id": "fb-laliga-2026-197",
+      "category": "football",
+      "sub_category": "laliga",
+      "league": "西甲 · 巴萨/皇马",
+      "round": "第 20 轮",
+      "title": "Málaga CF vs 皇家马德里",
+      "home": {
+        "name": "Málaga CF",
+        "en": "Málaga CF"
+      },
+      "away": {
+        "name": "皇家马德里",
+        "en": "Real Madrid"
+      },
+      "venue": "La Rosaleda",
+      "status": "upcoming",
+      "score": null,
+      "highlight": true,
+      "tags": [
+        "西甲 · 巴萨/皇马",
+        "皇马"
+      ],
+      "watch_links": [
+        {
+          "label": "咪咕视频（西甲）",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "爱奇艺体育",
+          "url": "https://sports.iqiyi.com/search?key=M%C3%A1laga%20CF%20%E7%9A%87%E5%AE%B6%E9%A9%AC%E5%BE%B7%E9%87%8C"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2027-01-17T00:00:00Z",
+      "start_time_bjt": "2027-01-17 08:00",
+      "date_bjt": "2027-01-17",
+      "time_bjt": "08:00"
+    },
+    {
+      "id": "fb-laliga-2026-194",
+      "category": "football",
+      "sub_category": "laliga",
+      "league": "西甲 · 巴萨/皇马",
+      "round": "第 20 轮",
+      "title": "巴塞罗那 vs 埃尔切",
+      "home": {
+        "name": "巴塞罗那",
+        "en": "FC Barcelona"
+      },
+      "away": {
+        "name": "埃尔切",
+        "en": "Elche CF"
+      },
+      "venue": "Spotify Camp Nou",
+      "status": "upcoming",
+      "score": null,
+      "highlight": true,
+      "tags": [
+        "西甲 · 巴萨/皇马",
+        "巴萨"
+      ],
+      "watch_links": [
+        {
+          "label": "咪咕视频（西甲）",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "爱奇艺体育",
+          "url": "https://sports.iqiyi.com/search?key=%E5%B7%B4%E5%A1%9E%E7%BD%97%E9%82%A3%20%E5%9F%83%E5%B0%94%E5%88%87"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2027-01-17T00:00:00Z",
+      "start_time_bjt": "2027-01-17 08:00",
+      "date_bjt": "2027-01-17",
+      "time_bjt": "08:00"
+    },
+    {
+      "id": "fb-laliga-2026-196",
+      "category": "football",
+      "sub_category": "laliga",
+      "league": "西甲 · 巴萨/皇马",
+      "round": "第 20 轮",
+      "title": "莱万特 vs RCD Espanyol de Barcelona",
+      "home": {
+        "name": "莱万特",
+        "en": "Levante UD"
+      },
+      "away": {
+        "name": "RCD Espanyol de Barcelona",
+        "en": "RCD Espanyol de Barcelona"
+      },
+      "venue": "Estadio Ciutat de València",
+      "status": "upcoming",
+      "score": null,
+      "highlight": true,
+      "tags": [
+        "西甲 · 巴萨/皇马",
+        "巴萨"
+      ],
+      "watch_links": [
+        {
+          "label": "咪咕视频（西甲）",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "爱奇艺体育",
+          "url": "https://sports.iqiyi.com/search?key=%E8%8E%B1%E4%B8%87%E7%89%B9%20RCD%20Espanyol%20de%20Barcelona"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2027-01-17T00:00:00Z",
+      "start_time_bjt": "2027-01-17 08:00",
+      "date_bjt": "2027-01-17",
+      "time_bjt": "08:00"
+    },
+    {
+      "id": "fb-ucl-2026-37",
+      "category": "football",
+      "sub_category": "ucl",
+      "league": "欧冠",
+      "round": "第 7 轮",
+      "title": "Bodø/Glimt vs Atleti",
+      "home": {
+        "name": "Bodø/Glimt",
+        "en": "Bodø/Glimt"
+      },
+      "away": {
+        "name": "Atleti",
+        "en": "Atleti"
+      },
+      "venue": "Aspmyra",
+      "status": "upcoming",
+      "score": null,
+      "highlight": true,
+      "tags": [
+        "欧冠"
+      ],
+      "watch_links": [
+        {
+          "label": "爱奇艺体育（欧冠）",
+          "url": "https://sports.iqiyi.com/"
+        },
+        {
+          "label": "咪咕视频",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "央视频",
+          "url": "https://www.yangshipin.cn/"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2027-01-19T17:45:00Z",
+      "start_time_bjt": "2027-01-20 01:45",
+      "date_bjt": "2027-01-20",
+      "time_bjt": "01:45"
+    },
+    {
+      "id": "fb-ucl-2026-38",
+      "category": "football",
+      "sub_category": "ucl",
+      "league": "欧冠",
+      "round": "第 7 轮",
+      "title": "加拉塔萨雷 vs 费耶诺德",
+      "home": {
+        "name": "加拉塔萨雷",
+        "en": "Galatasaray"
+      },
+      "away": {
+        "name": "费耶诺德",
+        "en": "Feyenoord"
+      },
+      "venue": "Ali Sami Yen Spor Kompleksi",
+      "status": "upcoming",
+      "score": null,
+      "highlight": true,
+      "tags": [
+        "欧冠"
+      ],
+      "watch_links": [
+        {
+          "label": "爱奇艺体育（欧冠）",
+          "url": "https://sports.iqiyi.com/"
+        },
+        {
+          "label": "咪咕视频",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "央视频",
+          "url": "https://www.yangshipin.cn/"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2027-01-19T17:45:00Z",
+      "start_time_bjt": "2027-01-20 01:45",
+      "date_bjt": "2027-01-20",
+      "time_bjt": "01:45"
+    },
+    {
+      "id": "fb-ucl-2026-45",
+      "category": "football",
+      "sub_category": "ucl",
+      "league": "欧冠",
+      "round": "第 7 轮",
+      "title": "AEK Athens vs Roma",
+      "home": {
+        "name": "AEK Athens",
+        "en": "AEK Athens"
+      },
+      "away": {
+        "name": "Roma",
+        "en": "Roma"
+      },
+      "venue": "AEK Arena",
+      "status": "upcoming",
+      "score": null,
+      "highlight": true,
+      "tags": [
+        "欧冠"
+      ],
+      "watch_links": [
+        {
+          "label": "爱奇艺体育（欧冠）",
+          "url": "https://sports.iqiyi.com/"
+        },
+        {
+          "label": "咪咕视频",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "央视频",
+          "url": "https://www.yangshipin.cn/"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2027-01-19T20:00:00Z",
+      "start_time_bjt": "2027-01-20 04:00",
+      "date_bjt": "2027-01-20",
+      "time_bjt": "04:00"
+    },
+    {
+      "id": "fb-ucl-2026-42",
+      "category": "football",
+      "sub_category": "ucl",
+      "league": "欧冠",
+      "round": "第 7 轮",
+      "title": "Porto vs 布拉格斯拉维亚",
+      "home": {
+        "name": "Porto",
+        "en": "Porto"
+      },
+      "away": {
+        "name": "布拉格斯拉维亚",
+        "en": "Slavia Praha"
+      },
+      "venue": "Estádio do Dragão",
+      "status": "upcoming",
+      "score": null,
+      "highlight": true,
+      "tags": [
+        "欧冠"
+      ],
+      "watch_links": [
+        {
+          "label": "爱奇艺体育（欧冠）",
+          "url": "https://sports.iqiyi.com/"
+        },
+        {
+          "label": "咪咕视频",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "央视频",
+          "url": "https://www.yangshipin.cn/"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2027-01-19T20:00:00Z",
+      "start_time_bjt": "2027-01-20 04:00",
+      "date_bjt": "2027-01-20",
+      "time_bjt": "04:00"
+    },
+    {
+      "id": "fb-ucl-2026-44",
+      "category": "football",
+      "sub_category": "ucl",
+      "league": "欧冠",
+      "round": "第 7 轮",
+      "title": "Stuttgart vs 布鲁日",
+      "home": {
+        "name": "Stuttgart",
+        "en": "Stuttgart"
+      },
+      "away": {
+        "name": "布鲁日",
+        "en": "Club Brugge"
+      },
+      "venue": "Arena Stuttgart",
+      "status": "upcoming",
+      "score": null,
+      "highlight": true,
+      "tags": [
+        "欧冠"
+      ],
+      "watch_links": [
+        {
+          "label": "爱奇艺体育（欧冠）",
+          "url": "https://sports.iqiyi.com/"
+        },
+        {
+          "label": "咪咕视频",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "央视频",
+          "url": "https://www.yangshipin.cn/"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2027-01-19T20:00:00Z",
+      "start_time_bjt": "2027-01-20 04:00",
+      "date_bjt": "2027-01-20",
+      "time_bjt": "04:00"
+    },
+    {
+      "id": "fb-ucl-2026-40",
+      "category": "football",
+      "sub_category": "ucl",
+      "league": "欧冠",
+      "round": "第 7 轮",
+      "title": "国际米兰 vs 利物浦",
+      "home": {
+        "name": "国际米兰",
+        "en": "Inter"
+      },
+      "away": {
+        "name": "利物浦",
+        "en": "Liverpool"
+      },
+      "venue": "Stadio San Siro",
+      "status": "upcoming",
+      "score": null,
+      "highlight": true,
+      "tags": [
+        "欧冠"
+      ],
+      "watch_links": [
+        {
+          "label": "爱奇艺体育（欧冠）",
+          "url": "https://sports.iqiyi.com/"
+        },
+        {
+          "label": "咪咕视频",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "央视频",
+          "url": "https://www.yangshipin.cn/"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2027-01-19T20:00:00Z",
+      "start_time_bjt": "2027-01-20 04:00",
+      "date_bjt": "2027-01-20",
+      "time_bjt": "04:00"
+    },
+    {
+      "id": "fb-ucl-2026-39",
+      "category": "football",
+      "sub_category": "ucl",
+      "league": "欧冠",
+      "round": "第 7 轮",
+      "title": "皇家马德里 vs LASK",
+      "home": {
+        "name": "皇家马德里",
+        "en": "Real Madrid"
+      },
+      "away": {
+        "name": "LASK",
+        "en": "LASK"
+      },
+      "venue": "Estadio Santiago Bernabéu",
+      "status": "upcoming",
+      "score": null,
+      "highlight": true,
+      "tags": [
+        "欧冠",
+        "皇马"
+      ],
+      "watch_links": [
+        {
+          "label": "爱奇艺体育（欧冠）",
+          "url": "https://sports.iqiyi.com/"
+        },
+        {
+          "label": "咪咕视频",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "央视频",
+          "url": "https://www.yangshipin.cn/"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2027-01-19T20:00:00Z",
+      "start_time_bjt": "2027-01-20 04:00",
+      "date_bjt": "2027-01-20",
+      "time_bjt": "04:00"
+    },
+    {
+      "id": "fb-ucl-2026-43",
+      "category": "football",
+      "sub_category": "ucl",
+      "league": "欧冠",
+      "round": "第 7 轮",
+      "title": "里尔 vs S. Bratislava",
+      "home": {
+        "name": "里尔",
+        "en": "Lille"
+      },
+      "away": {
+        "name": "S. Bratislava",
+        "en": "S. Bratislava"
+      },
+      "venue": "Stade Pierre Mauroy",
+      "status": "upcoming",
+      "score": null,
+      "highlight": true,
+      "tags": [
+        "欧冠"
+      ],
+      "watch_links": [
+        {
+          "label": "爱奇艺体育（欧冠）",
+          "url": "https://sports.iqiyi.com/"
+        },
+        {
+          "label": "咪咕视频",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "央视频",
+          "url": "https://www.yangshipin.cn/"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2027-01-19T20:00:00Z",
+      "start_time_bjt": "2027-01-20 04:00",
+      "date_bjt": "2027-01-20",
+      "time_bjt": "04:00"
+    },
+    {
+      "id": "fb-ucl-2026-41",
+      "category": "football",
+      "sub_category": "ucl",
+      "league": "欧冠",
+      "round": "第 7 轮",
+      "title": "阿斯顿维拉 vs B. Dortmund",
+      "home": {
+        "name": "阿斯顿维拉",
+        "en": "Aston Villa"
+      },
+      "away": {
+        "name": "B. Dortmund",
+        "en": "B. Dortmund"
+      },
+      "venue": "Villa Park",
+      "status": "upcoming",
+      "score": null,
+      "highlight": true,
+      "tags": [
+        "欧冠"
+      ],
+      "watch_links": [
+        {
+          "label": "爱奇艺体育（欧冠）",
+          "url": "https://sports.iqiyi.com/"
+        },
+        {
+          "label": "咪咕视频",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "央视频",
+          "url": "https://www.yangshipin.cn/"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2027-01-19T20:00:00Z",
+      "start_time_bjt": "2027-01-20 04:00",
+      "date_bjt": "2027-01-20",
+      "time_bjt": "04:00"
+    },
+    {
+      "id": "fb-ucl-2026-47",
+      "category": "football",
+      "sub_category": "ucl",
+      "league": "欧冠",
+      "round": "第 7 轮",
+      "title": "Sabah vs 那不勒斯",
+      "home": {
+        "name": "Sabah",
+        "en": "Sabah"
+      },
+      "away": {
+        "name": "那不勒斯",
+        "en": "Napoli"
+      },
+      "venue": "Baku Olympic Stadium",
+      "status": "upcoming",
+      "score": null,
+      "highlight": true,
+      "tags": [
+        "欧冠"
+      ],
+      "watch_links": [
+        {
+          "label": "爱奇艺体育（欧冠）",
+          "url": "https://sports.iqiyi.com/"
+        },
+        {
+          "label": "咪咕视频",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "央视频",
+          "url": "https://www.yangshipin.cn/"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2027-01-20T17:45:00Z",
+      "start_time_bjt": "2027-01-21 01:45",
+      "date_bjt": "2027-01-21",
+      "time_bjt": "01:45"
+    },
+    {
+      "id": "fb-ucl-2026-46",
+      "category": "football",
+      "sub_category": "ucl",
+      "league": "欧冠",
+      "round": "第 7 轮",
+      "title": "费内巴切 vs 比利亚雷亚尔",
+      "home": {
+        "name": "费内巴切",
+        "en": "Fenerbahçe"
+      },
+      "away": {
+        "name": "比利亚雷亚尔",
+        "en": "Villarreal"
+      },
+      "venue": "Fenerbahçe Sükrü Saracoglu Spor Kompleksi",
+      "status": "upcoming",
+      "score": null,
+      "highlight": true,
+      "tags": [
+        "欧冠"
+      ],
+      "watch_links": [
+        {
+          "label": "爱奇艺体育（欧冠）",
+          "url": "https://sports.iqiyi.com/"
+        },
+        {
+          "label": "咪咕视频",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "央视频",
+          "url": "https://www.yangshipin.cn/"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2027-01-20T17:45:00Z",
+      "start_time_bjt": "2027-01-21 01:45",
+      "date_bjt": "2027-01-21",
+      "time_bjt": "01:45"
+    },
+    {
+      "id": "fb-ucl-2026-52",
+      "category": "football",
+      "sub_category": "ucl",
+      "league": "欧冠",
+      "round": "第 7 轮",
+      "title": "Como vs Paris",
+      "home": {
+        "name": "Como",
+        "en": "Como"
+      },
+      "away": {
+        "name": "Paris",
+        "en": "Paris"
+      },
+      "venue": "Giuseppe Sinigaglia",
+      "status": "upcoming",
+      "score": null,
+      "highlight": true,
+      "tags": [
+        "欧冠"
+      ],
+      "watch_links": [
+        {
+          "label": "爱奇艺体育（欧冠）",
+          "url": "https://sports.iqiyi.com/"
+        },
+        {
+          "label": "咪咕视频",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "央视频",
+          "url": "https://www.yangshipin.cn/"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2027-01-20T20:00:00Z",
+      "start_time_bjt": "2027-01-21 04:00",
+      "date_bjt": "2027-01-21",
+      "time_bjt": "04:00"
+    },
+    {
+      "id": "fb-ucl-2026-51",
+      "category": "football",
+      "sub_category": "ucl",
+      "league": "欧冠",
+      "round": "第 7 轮",
+      "title": "Leipzig vs Shakhtar",
+      "home": {
+        "name": "Leipzig",
+        "en": "Leipzig"
+      },
+      "away": {
+        "name": "Shakhtar",
+        "en": "Shakhtar"
+      },
+      "venue": "RB Arena",
+      "status": "upcoming",
+      "score": null,
+      "highlight": true,
+      "tags": [
+        "欧冠"
+      ],
+      "watch_links": [
+        {
+          "label": "爱奇艺体育（欧冠）",
+          "url": "https://sports.iqiyi.com/"
+        },
+        {
+          "label": "咪咕视频",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "央视频",
+          "url": "https://www.yangshipin.cn/"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2027-01-20T20:00:00Z",
+      "start_time_bjt": "2027-01-21 04:00",
+      "date_bjt": "2027-01-21",
+      "time_bjt": "04:00"
+    },
+    {
+      "id": "fb-ucl-2026-53",
+      "category": "football",
+      "sub_category": "ucl",
+      "league": "欧冠",
+      "round": "第 7 轮",
+      "title": "Lens vs 曼城",
+      "home": {
+        "name": "Lens",
+        "en": "Lens"
+      },
+      "away": {
+        "name": "曼城",
+        "en": "Man City"
+      },
+      "venue": "Stade Bollaert-Delelis",
+      "status": "upcoming",
+      "score": null,
+      "highlight": true,
+      "tags": [
+        "欧冠"
+      ],
+      "watch_links": [
+        {
+          "label": "爱奇艺体育（欧冠）",
+          "url": "https://sports.iqiyi.com/"
+        },
+        {
+          "label": "咪咕视频",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "央视频",
+          "url": "https://www.yangshipin.cn/"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2027-01-20T20:00:00Z",
+      "start_time_bjt": "2027-01-21 04:00",
+      "date_bjt": "2027-01-21",
+      "time_bjt": "04:00"
+    },
+    {
+      "id": "fb-ucl-2026-54",
+      "category": "football",
+      "sub_category": "ucl",
+      "league": "欧冠",
+      "round": "第 7 轮",
+      "title": "Viking vs 埃因霍温",
+      "home": {
+        "name": "Viking",
+        "en": "Viking"
+      },
+      "away": {
+        "name": "埃因霍温",
+        "en": "PSV"
+      },
+      "venue": "Viking stadion",
+      "status": "upcoming",
+      "score": null,
+      "highlight": true,
+      "tags": [
+        "欧冠"
+      ],
+      "watch_links": [
+        {
+          "label": "爱奇艺体育（欧冠）",
+          "url": "https://sports.iqiyi.com/"
+        },
+        {
+          "label": "咪咕视频",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "央视频",
+          "url": "https://www.yangshipin.cn/"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2027-01-20T20:00:00Z",
+      "start_time_bjt": "2027-01-21 04:00",
+      "date_bjt": "2027-01-21",
+      "time_bjt": "04:00"
+    },
+    {
+      "id": "fb-ucl-2026-49",
+      "category": "football",
+      "sub_category": "ucl",
+      "league": "欧冠",
+      "round": "第 7 轮",
+      "title": "曼联 vs 拜仁慕尼黑",
+      "home": {
+        "name": "曼联",
+        "en": "Man Utd"
+      },
+      "away": {
+        "name": "拜仁慕尼黑",
+        "en": "Bayern München"
+      },
+      "venue": "Old Trafford",
+      "status": "upcoming",
+      "score": null,
+      "highlight": true,
+      "tags": [
+        "欧冠"
+      ],
+      "watch_links": [
+        {
+          "label": "爱奇艺体育（欧冠）",
+          "url": "https://sports.iqiyi.com/"
+        },
+        {
+          "label": "咪咕视频",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "央视频",
+          "url": "https://www.yangshipin.cn/"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2027-01-20T20:00:00Z",
+      "start_time_bjt": "2027-01-21 04:00",
+      "date_bjt": "2027-01-21",
+      "time_bjt": "04:00"
+    },
+    {
+      "id": "fb-ucl-2026-50",
+      "category": "football",
+      "sub_category": "ucl",
+      "league": "欧冠",
+      "round": "第 7 轮",
+      "title": "皇家贝蒂斯 vs 阿森纳",
+      "home": {
+        "name": "皇家贝蒂斯",
+        "en": "Real Betis"
+      },
+      "away": {
+        "name": "阿森纳",
+        "en": "Arsenal"
+      },
+      "venue": " La Cartuja de Sevilla",
+      "status": "upcoming",
+      "score": null,
+      "highlight": true,
+      "tags": [
+        "欧冠"
+      ],
+      "watch_links": [
+        {
+          "label": "爱奇艺体育（欧冠）",
+          "url": "https://sports.iqiyi.com/"
+        },
+        {
+          "label": "咪咕视频",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "央视频",
+          "url": "https://www.yangshipin.cn/"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2027-01-20T20:00:00Z",
+      "start_time_bjt": "2027-01-21 04:00",
+      "date_bjt": "2027-01-21",
+      "time_bjt": "04:00"
+    },
+    {
+      "id": "fb-ucl-2026-48",
+      "category": "football",
+      "sub_category": "ucl",
+      "league": "欧冠",
+      "round": "第 7 轮",
+      "title": "葡萄牙体育 vs 巴塞罗那",
+      "home": {
+        "name": "葡萄牙体育",
+        "en": "Sporting CP"
+      },
+      "away": {
+        "name": "巴塞罗那",
+        "en": "Barcelona"
+      },
+      "venue": "Estádio José Alvalade",
+      "status": "upcoming",
+      "score": null,
+      "highlight": true,
+      "tags": [
+        "欧冠",
+        "巴萨"
+      ],
+      "watch_links": [
+        {
+          "label": "爱奇艺体育（欧冠）",
+          "url": "https://sports.iqiyi.com/"
+        },
+        {
+          "label": "咪咕视频",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "央视频",
+          "url": "https://www.yangshipin.cn/"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2027-01-20T20:00:00Z",
+      "start_time_bjt": "2027-01-21 04:00",
+      "date_bjt": "2027-01-21",
+      "time_bjt": "04:00"
+    },
+    {
+      "id": "bwf-tmt-5945",
+      "category": "badminton",
+      "sub_category": "bwf_tournament",
+      "league": "BWF World Tour Super 1000",
+      "round": "赛期 01/21 - 01/31（开赛后自动更新单场时间）",
+      "title": "马来西亚羽毛球公开赛（PETRONAS Malaysia Open 2027）",
+      "home": {
+        "name": "马来西亚羽毛球公开赛（PETRONAS Malaysia Open 2027）",
+        "en": "PETRONAS Malaysia Open 2027"
+      },
+      "away": {
+        "name": "具体对阵待开赛公布",
+        "en": "TBD"
+      },
+      "venue": "Malaysia",
+      "status": "upcoming",
+      "score": null,
+      "highlight": true,
+      "tags": [
+        "赛事预告",
+        "BWF World Tour Super 1000"
+      ],
+      "note": "开赛当日自动拉取各球场具体对阵与直播时间",
+      "watch_links": [
+        {
+          "label": "BWF TV 官方直播 (YouTube)",
+          "url": "https://www.youtube.com/@bwftv/streams"
+        },
+        {
+          "label": "优酷体育（羽毛球）",
+          "url": "https://sports.youku.com/"
+        },
+        {
+          "label": "央视频（羽毛球）",
+          "url": "https://www.yangshipin.cn/"
+        },
+        {
+          "label": "BWF 官方赛程页",
+          "url": "https://bwfworldtour.bwfbadminton.com/tournament/5945/petronas-malaysia-open-2027/"
+        }
+      ],
+      "source": "BWF Official",
+      "is_tournament_preview": true,
+      "start_time_utc": "2027-01-21T02:00:00Z",
+      "start_time_bjt": "2027-01-21 10:00",
+      "date_bjt": "2027-01-21",
+      "time_bjt": "10:00"
+    },
+    {
+      "id": "fb-laliga-2026-205",
+      "category": "football",
+      "sub_category": "laliga",
+      "league": "西甲 · 巴萨/皇马",
+      "round": "第 21 轮",
+      "title": "RCD Espanyol de Barcelona vs 比利亚雷亚尔",
+      "home": {
+        "name": "RCD Espanyol de Barcelona",
+        "en": "RCD Espanyol de Barcelona"
+      },
+      "away": {
+        "name": "比利亚雷亚尔",
+        "en": "Villarreal CF"
+      },
+      "venue": "RCDE Stadium",
+      "status": "upcoming",
+      "score": null,
+      "highlight": true,
+      "tags": [
+        "西甲 · 巴萨/皇马",
+        "巴萨"
+      ],
+      "watch_links": [
+        {
+          "label": "咪咕视频（西甲）",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "爱奇艺体育",
+          "url": "https://sports.iqiyi.com/search?key=RCD%20Espanyol%20de%20Barcelona%20%E6%AF%94%E5%88%A9%E4%BA%9A%E9%9B%B7%E4%BA%9A%E5%B0%94"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2027-01-24T00:00:00Z",
+      "start_time_bjt": "2027-01-24 08:00",
+      "date_bjt": "2027-01-24",
+      "time_bjt": "08:00"
+    },
+    {
+      "id": "fb-laliga-2026-208",
+      "category": "football",
+      "sub_category": "laliga",
+      "league": "西甲 · 巴萨/皇马",
+      "round": "第 21 轮",
+      "title": "皇家马德里 vs 皇家贝蒂斯",
+      "home": {
+        "name": "皇家马德里",
+        "en": "Real Madrid"
+      },
+      "away": {
+        "name": "皇家贝蒂斯",
+        "en": "Real Betis"
+      },
+      "venue": "Bernabéu",
+      "status": "upcoming",
+      "score": null,
+      "highlight": true,
+      "tags": [
+        "西甲 · 巴萨/皇马",
+        "皇马"
+      ],
+      "watch_links": [
+        {
+          "label": "咪咕视频（西甲）",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "爱奇艺体育",
+          "url": "https://sports.iqiyi.com/search?key=%E7%9A%87%E5%AE%B6%E9%A9%AC%E5%BE%B7%E9%87%8C%20%E7%9A%87%E5%AE%B6%E8%B4%9D%E8%92%82%E6%96%AF"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2027-01-24T00:00:00Z",
+      "start_time_bjt": "2027-01-24 08:00",
+      "date_bjt": "2027-01-24",
+      "time_bjt": "08:00"
+    },
+    {
+      "id": "fb-laliga-2026-201",
+      "category": "football",
+      "sub_category": "laliga",
+      "league": "西甲 · 巴萨/皇马",
+      "round": "第 21 轮",
+      "title": "阿拉维斯 vs 巴塞罗那",
+      "home": {
+        "name": "阿拉维斯",
+        "en": "Deportivo Alavés"
+      },
+      "away": {
+        "name": "巴塞罗那",
+        "en": "FC Barcelona"
+      },
+      "venue": "Mendizorroza",
+      "status": "upcoming",
+      "score": null,
+      "highlight": true,
+      "tags": [
+        "西甲 · 巴萨/皇马",
+        "巴萨"
+      ],
+      "watch_links": [
+        {
+          "label": "咪咕视频（西甲）",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "爱奇艺体育",
+          "url": "https://sports.iqiyi.com/search?key=%E9%98%BF%E6%8B%89%E7%BB%B4%E6%96%AF%20%E5%B7%B4%E5%A1%9E%E7%BD%97%E9%82%A3"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2027-01-24T00:00:00Z",
+      "start_time_bjt": "2027-01-24 08:00",
+      "date_bjt": "2027-01-24",
+      "time_bjt": "08:00"
+    },
+    {
+      "id": "fb-ucl-2026-61",
+      "category": "football",
+      "sub_category": "ucl",
+      "league": "欧冠",
+      "round": "第 8 轮",
+      "title": "Atleti vs 费内巴切",
+      "home": {
+        "name": "Atleti",
+        "en": "Atleti"
+      },
+      "away": {
+        "name": "费内巴切",
+        "en": "Fenerbahçe"
+      },
+      "venue": "Estadio Metropolitano",
+      "status": "upcoming",
+      "score": null,
+      "highlight": true,
+      "tags": [
+        "欧冠"
+      ],
+      "watch_links": [
+        {
+          "label": "爱奇艺体育（欧冠）",
+          "url": "https://sports.iqiyi.com/"
+        },
+        {
+          "label": "咪咕视频",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "央视频",
+          "url": "https://www.yangshipin.cn/"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2027-01-27T20:00:00Z",
+      "start_time_bjt": "2027-01-28 04:00",
+      "date_bjt": "2027-01-28",
+      "time_bjt": "04:00"
+    },
+    {
+      "id": "fb-ucl-2026-62",
+      "category": "football",
+      "sub_category": "ucl",
+      "league": "欧冠",
+      "round": "第 8 轮",
+      "title": "B. Dortmund vs AEK Athens",
+      "home": {
+        "name": "B. Dortmund",
+        "en": "B. Dortmund"
+      },
+      "away": {
+        "name": "AEK Athens",
+        "en": "AEK Athens"
+      },
+      "venue": "BVB Stadion Dortmund",
+      "status": "upcoming",
+      "score": null,
+      "highlight": true,
+      "tags": [
+        "欧冠"
+      ],
+      "watch_links": [
+        {
+          "label": "爱奇艺体育（欧冠）",
+          "url": "https://sports.iqiyi.com/"
+        },
+        {
+          "label": "咪咕视频",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "央视频",
+          "url": "https://www.yangshipin.cn/"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2027-01-27T20:00:00Z",
+      "start_time_bjt": "2027-01-28 04:00",
+      "date_bjt": "2027-01-28",
+      "time_bjt": "04:00"
+    },
+    {
+      "id": "fb-ucl-2026-72",
+      "category": "football",
+      "sub_category": "ucl",
+      "league": "欧冠",
+      "round": "第 8 轮",
+      "title": "LASK vs Porto",
+      "home": {
+        "name": "LASK",
+        "en": "LASK"
+      },
+      "away": {
+        "name": "Porto",
+        "en": "Porto"
+      },
+      "venue": "Oberösterreich Arena",
+      "status": "upcoming",
+      "score": null,
+      "highlight": true,
+      "tags": [
+        "欧冠"
+      ],
+      "watch_links": [
+        {
+          "label": "爱奇艺体育（欧冠）",
+          "url": "https://sports.iqiyi.com/"
+        },
+        {
+          "label": "咪咕视频",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "央视频",
+          "url": "https://www.yangshipin.cn/"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2027-01-27T20:00:00Z",
+      "start_time_bjt": "2027-01-28 04:00",
+      "date_bjt": "2027-01-28",
+      "time_bjt": "04:00"
+    },
+    {
+      "id": "fb-ucl-2026-55",
+      "category": "football",
+      "sub_category": "ucl",
+      "league": "欧冠",
+      "round": "第 8 轮",
+      "title": "Paris vs 加拉塔萨雷",
+      "home": {
+        "name": "Paris",
+        "en": "Paris"
+      },
+      "away": {
+        "name": "加拉塔萨雷",
+        "en": "Galatasaray"
+      },
+      "venue": "Parc des Princes",
+      "status": "upcoming",
+      "score": null,
+      "highlight": true,
+      "tags": [
+        "欧冠"
+      ],
+      "watch_links": [
+        {
+          "label": "爱奇艺体育（欧冠）",
+          "url": "https://sports.iqiyi.com/"
+        },
+        {
+          "label": "咪咕视频",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "央视频",
+          "url": "https://www.yangshipin.cn/"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2027-01-27T20:00:00Z",
+      "start_time_bjt": "2027-01-28 04:00",
+      "date_bjt": "2027-01-28",
+      "time_bjt": "04:00"
+    },
+    {
+      "id": "fb-ucl-2026-63",
+      "category": "football",
+      "sub_category": "ucl",
+      "league": "欧冠",
+      "round": "第 8 轮",
+      "title": "Roma vs 里尔",
+      "home": {
+        "name": "Roma",
+        "en": "Roma"
+      },
+      "away": {
+        "name": "里尔",
+        "en": "Lille"
+      },
+      "venue": "Stadio Olimpico",
+      "status": "upcoming",
+      "score": null,
+      "highlight": true,
+      "tags": [
+        "欧冠"
+      ],
+      "watch_links": [
+        {
+          "label": "爱奇艺体育（欧冠）",
+          "url": "https://sports.iqiyi.com/"
+        },
+        {
+          "label": "咪咕视频",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "央视频",
+          "url": "https://www.yangshipin.cn/"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2027-01-27T20:00:00Z",
+      "start_time_bjt": "2027-01-28 04:00",
+      "date_bjt": "2027-01-28",
+      "time_bjt": "04:00"
+    },
+    {
+      "id": "fb-ucl-2026-71",
+      "category": "football",
+      "sub_category": "ucl",
+      "league": "欧冠",
+      "round": "第 8 轮",
+      "title": "S. Bratislava vs 国际米兰",
+      "home": {
+        "name": "S. Bratislava",
+        "en": "S. Bratislava"
+      },
+      "away": {
+        "name": "国际米兰",
+        "en": "Inter"
+      },
+      "venue": "Národný futbalový štadión ",
+      "status": "upcoming",
+      "score": null,
+      "highlight": true,
+      "tags": [
+        "欧冠"
+      ],
+      "watch_links": [
+        {
+          "label": "爱奇艺体育（欧冠）",
+          "url": "https://sports.iqiyi.com/"
+        },
+        {
+          "label": "咪咕视频",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "央视频",
+          "url": "https://www.yangshipin.cn/"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2027-01-27T20:00:00Z",
+      "start_time_bjt": "2027-01-28 04:00",
+      "date_bjt": "2027-01-28",
+      "time_bjt": "04:00"
+    },
+    {
+      "id": "fb-ucl-2026-69",
+      "category": "football",
+      "sub_category": "ucl",
+      "league": "欧冠",
+      "round": "第 8 轮",
+      "title": "Shakhtar vs 皇家马德里",
+      "home": {
+        "name": "Shakhtar",
+        "en": "Shakhtar"
+      },
+      "away": {
+        "name": "皇家马德里",
+        "en": "Real Madrid"
+      },
+      "venue": "Stamford Bridge",
+      "status": "upcoming",
+      "score": null,
+      "highlight": true,
+      "tags": [
+        "欧冠",
+        "皇马"
+      ],
+      "watch_links": [
+        {
+          "label": "爱奇艺体育（欧冠）",
+          "url": "https://sports.iqiyi.com/"
+        },
+        {
+          "label": "咪咕视频",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "央视频",
+          "url": "https://www.yangshipin.cn/"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2027-01-27T20:00:00Z",
+      "start_time_bjt": "2027-01-28 04:00",
+      "date_bjt": "2027-01-28",
+      "time_bjt": "04:00"
+    },
+    {
+      "id": "fb-ucl-2026-57",
+      "category": "football",
+      "sub_category": "ucl",
+      "league": "欧冠",
+      "round": "第 8 轮",
+      "title": "利物浦 vs Lens",
+      "home": {
+        "name": "利物浦",
+        "en": "Liverpool"
+      },
+      "away": {
+        "name": "Lens",
+        "en": "Lens"
+      },
+      "venue": "Anfield",
+      "status": "upcoming",
+      "score": null,
+      "highlight": true,
+      "tags": [
+        "欧冠"
+      ],
+      "watch_links": [
+        {
+          "label": "爱奇艺体育（欧冠）",
+          "url": "https://sports.iqiyi.com/"
+        },
+        {
+          "label": "咪咕视频",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "央视频",
+          "url": "https://www.yangshipin.cn/"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2027-01-27T20:00:00Z",
+      "start_time_bjt": "2027-01-28 04:00",
+      "date_bjt": "2027-01-28",
+      "time_bjt": "04:00"
+    },
+    {
+      "id": "fb-ucl-2026-65",
+      "category": "football",
+      "sub_category": "ucl",
+      "league": "欧冠",
+      "round": "第 8 轮",
+      "title": "埃因霍温 vs Stuttgart",
+      "home": {
+        "name": "埃因霍温",
+        "en": "PSV"
+      },
+      "away": {
+        "name": "Stuttgart",
+        "en": "Stuttgart"
+      },
+      "venue": "PSV Stadion",
+      "status": "upcoming",
+      "score": null,
+      "highlight": true,
+      "tags": [
+        "欧冠"
+      ],
+      "watch_links": [
+        {
+          "label": "爱奇艺体育（欧冠）",
+          "url": "https://sports.iqiyi.com/"
+        },
+        {
+          "label": "咪咕视频",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "央视频",
+          "url": "https://www.yangshipin.cn/"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2027-01-27T20:00:00Z",
+      "start_time_bjt": "2027-01-28 04:00",
+      "date_bjt": "2027-01-28",
+      "time_bjt": "04:00"
+    },
+    {
+      "id": "fb-ucl-2026-60",
+      "category": "football",
+      "sub_category": "ucl",
+      "league": "欧冠",
+      "round": "第 8 轮",
+      "title": "巴塞罗那 vs Como",
+      "home": {
+        "name": "巴塞罗那",
+        "en": "Barcelona"
+      },
+      "away": {
+        "name": "Como",
+        "en": "Como"
+      },
+      "venue": "Camp Nou",
+      "status": "upcoming",
+      "score": null,
+      "highlight": true,
+      "tags": [
+        "欧冠",
+        "巴萨"
+      ],
+      "watch_links": [
+        {
+          "label": "爱奇艺体育（欧冠）",
+          "url": "https://sports.iqiyi.com/"
+        },
+        {
+          "label": "咪咕视频",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "央视频",
+          "url": "https://www.yangshipin.cn/"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2027-01-27T20:00:00Z",
+      "start_time_bjt": "2027-01-28 04:00",
+      "date_bjt": "2027-01-28",
+      "time_bjt": "04:00"
+    },
+    {
+      "id": "fb-ucl-2026-70",
+      "category": "football",
+      "sub_category": "ucl",
+      "league": "欧冠",
+      "round": "第 8 轮",
+      "title": "布拉格斯拉维亚 vs 阿斯顿维拉",
+      "home": {
+        "name": "布拉格斯拉维亚",
+        "en": "Slavia Praha"
+      },
+      "away": {
+        "name": "阿斯顿维拉",
+        "en": "Aston Villa"
+      },
+      "venue": "Eden Arena",
+      "status": "upcoming",
+      "score": null,
+      "highlight": true,
+      "tags": [
+        "欧冠"
+      ],
+      "watch_links": [
+        {
+          "label": "爱奇艺体育（欧冠）",
+          "url": "https://sports.iqiyi.com/"
+        },
+        {
+          "label": "咪咕视频",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "央视频",
+          "url": "https://www.yangshipin.cn/"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2027-01-27T20:00:00Z",
+      "start_time_bjt": "2027-01-28 04:00",
+      "date_bjt": "2027-01-28",
+      "time_bjt": "04:00"
+    },
+    {
+      "id": "fb-ucl-2026-64",
+      "category": "football",
+      "sub_category": "ucl",
+      "league": "欧冠",
+      "round": "第 8 轮",
+      "title": "布鲁日 vs Bodø/Glimt",
+      "home": {
+        "name": "布鲁日",
+        "en": "Club Brugge"
+      },
+      "away": {
+        "name": "Bodø/Glimt",
+        "en": "Bodø/Glimt"
+      },
+      "venue": "Jan Breydelstadion",
+      "status": "upcoming",
+      "score": null,
+      "highlight": true,
+      "tags": [
+        "欧冠"
+      ],
+      "watch_links": [
+        {
+          "label": "爱奇艺体育（欧冠）",
+          "url": "https://sports.iqiyi.com/"
+        },
+        {
+          "label": "咪咕视频",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "央视频",
+          "url": "https://www.yangshipin.cn/"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2027-01-27T20:00:00Z",
+      "start_time_bjt": "2027-01-28 04:00",
+      "date_bjt": "2027-01-28",
+      "time_bjt": "04:00"
+    },
+    {
+      "id": "fb-ucl-2026-56",
+      "category": "football",
+      "sub_category": "ucl",
+      "league": "欧冠",
+      "round": "第 8 轮",
+      "title": "拜仁慕尼黑 vs 皇家贝蒂斯",
+      "home": {
+        "name": "拜仁慕尼黑",
+        "en": "Bayern München"
+      },
+      "away": {
+        "name": "皇家贝蒂斯",
+        "en": "Real Betis"
+      },
+      "venue": "Fußball Arena München",
+      "status": "upcoming",
+      "score": null,
+      "highlight": true,
+      "tags": [
+        "欧冠"
+      ],
+      "watch_links": [
+        {
+          "label": "爱奇艺体育（欧冠）",
+          "url": "https://sports.iqiyi.com/"
+        },
+        {
+          "label": "咪咕视频",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "央视频",
+          "url": "https://www.yangshipin.cn/"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2027-01-27T20:00:00Z",
+      "start_time_bjt": "2027-01-28 04:00",
+      "date_bjt": "2027-01-28",
+      "time_bjt": "04:00"
+    },
+    {
+      "id": "fb-ucl-2026-58",
+      "category": "football",
+      "sub_category": "ucl",
+      "league": "欧冠",
+      "round": "第 8 轮",
+      "title": "曼城 vs 葡萄牙体育",
+      "home": {
+        "name": "曼城",
+        "en": "Man City"
+      },
+      "away": {
+        "name": "葡萄牙体育",
+        "en": "Sporting CP"
+      },
+      "venue": "City of Manchester Stadium",
+      "status": "upcoming",
+      "score": null,
+      "highlight": true,
+      "tags": [
+        "欧冠"
+      ],
+      "watch_links": [
+        {
+          "label": "爱奇艺体育（欧冠）",
+          "url": "https://sports.iqiyi.com/"
+        },
+        {
+          "label": "咪咕视频",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "央视频",
+          "url": "https://www.yangshipin.cn/"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2027-01-27T20:00:00Z",
+      "start_time_bjt": "2027-01-28 04:00",
+      "date_bjt": "2027-01-28",
+      "time_bjt": "04:00"
+    },
+    {
+      "id": "fb-ucl-2026-68",
+      "category": "football",
+      "sub_category": "ucl",
+      "league": "欧冠",
+      "round": "第 8 轮",
+      "title": "比利亚雷亚尔 vs 曼联",
+      "home": {
+        "name": "比利亚雷亚尔",
+        "en": "Villarreal"
+      },
+      "away": {
+        "name": "曼联",
+        "en": "Man Utd"
+      },
+      "venue": "Estadio de la Cerámica",
+      "status": "upcoming",
+      "score": null,
+      "highlight": true,
+      "tags": [
+        "欧冠"
+      ],
+      "watch_links": [
+        {
+          "label": "爱奇艺体育（欧冠）",
+          "url": "https://sports.iqiyi.com/"
+        },
+        {
+          "label": "咪咕视频",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "央视频",
+          "url": "https://www.yangshipin.cn/"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2027-01-27T20:00:00Z",
+      "start_time_bjt": "2027-01-28 04:00",
+      "date_bjt": "2027-01-28",
+      "time_bjt": "04:00"
+    },
+    {
+      "id": "fb-ucl-2026-66",
+      "category": "football",
+      "sub_category": "ucl",
+      "league": "欧冠",
+      "round": "第 8 轮",
+      "title": "费耶诺德 vs Leipzig",
+      "home": {
+        "name": "费耶诺德",
+        "en": "Feyenoord"
+      },
+      "away": {
+        "name": "Leipzig",
+        "en": "Leipzig"
+      },
+      "venue": "Stadion Feijenoord 'De Kuip'",
+      "status": "upcoming",
+      "score": null,
+      "highlight": true,
+      "tags": [
+        "欧冠"
+      ],
+      "watch_links": [
+        {
+          "label": "爱奇艺体育（欧冠）",
+          "url": "https://sports.iqiyi.com/"
+        },
+        {
+          "label": "咪咕视频",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "央视频",
+          "url": "https://www.yangshipin.cn/"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2027-01-27T20:00:00Z",
+      "start_time_bjt": "2027-01-28 04:00",
+      "date_bjt": "2027-01-28",
+      "time_bjt": "04:00"
+    },
+    {
+      "id": "fb-ucl-2026-67",
+      "category": "football",
+      "sub_category": "ucl",
+      "league": "欧冠",
+      "round": "第 8 轮",
+      "title": "那不勒斯 vs Viking",
+      "home": {
+        "name": "那不勒斯",
+        "en": "Napoli"
+      },
+      "away": {
+        "name": "Viking",
+        "en": "Viking"
+      },
+      "venue": "Stadio Diego Armando Maradona",
+      "status": "upcoming",
+      "score": null,
+      "highlight": true,
+      "tags": [
+        "欧冠"
+      ],
+      "watch_links": [
+        {
+          "label": "爱奇艺体育（欧冠）",
+          "url": "https://sports.iqiyi.com/"
+        },
+        {
+          "label": "咪咕视频",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "央视频",
+          "url": "https://www.yangshipin.cn/"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2027-01-27T20:00:00Z",
+      "start_time_bjt": "2027-01-28 04:00",
+      "date_bjt": "2027-01-28",
+      "time_bjt": "04:00"
+    },
+    {
+      "id": "fb-ucl-2026-59",
+      "category": "football",
+      "sub_category": "ucl",
+      "league": "欧冠",
+      "round": "第 8 轮",
+      "title": "阿森纳 vs Sabah",
+      "home": {
+        "name": "阿森纳",
+        "en": "Arsenal"
+      },
+      "away": {
+        "name": "Sabah",
+        "en": "Sabah"
+      },
+      "venue": "Arsenal Stadium",
+      "status": "upcoming",
+      "score": null,
+      "highlight": true,
+      "tags": [
+        "欧冠"
+      ],
+      "watch_links": [
+        {
+          "label": "爱奇艺体育（欧冠）",
+          "url": "https://sports.iqiyi.com/"
+        },
+        {
+          "label": "咪咕视频",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "央视频",
+          "url": "https://www.yangshipin.cn/"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2027-01-27T20:00:00Z",
+      "start_time_bjt": "2027-01-28 04:00",
+      "date_bjt": "2027-01-28",
+      "time_bjt": "04:00"
+    },
+    {
+      "id": "fb-laliga-2026-218",
+      "category": "football",
+      "sub_category": "laliga",
+      "league": "西甲 · 巴萨/皇马",
+      "round": "第 22 轮",
+      "title": "巴列卡诺 vs 皇家马德里",
+      "home": {
+        "name": "巴列卡诺",
+        "en": "Rayo Vallecano"
+      },
+      "away": {
+        "name": "皇家马德里",
+        "en": "Real Madrid"
+      },
+      "venue": "Estadio de Vallecas",
+      "status": "upcoming",
+      "score": null,
+      "highlight": true,
+      "tags": [
+        "西甲 · 巴萨/皇马",
+        "皇马"
+      ],
+      "watch_links": [
+        {
+          "label": "咪咕视频（西甲）",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "爱奇艺体育",
+          "url": "https://sports.iqiyi.com/search?key=%E5%B7%B4%E5%88%97%E5%8D%A1%E8%AF%BA%20%E7%9A%87%E5%AE%B6%E9%A9%AC%E5%BE%B7%E9%87%8C"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2027-01-31T00:00:00Z",
+      "start_time_bjt": "2027-01-31 08:00",
+      "date_bjt": "2027-01-31",
+      "time_bjt": "08:00"
+    },
+    {
+      "id": "fb-laliga-2026-214",
+      "category": "football",
+      "sub_category": "laliga",
+      "league": "西甲 · 巴萨/皇马",
+      "round": "第 22 轮",
+      "title": "巴塞罗那 vs 瓦伦西亚",
+      "home": {
+        "name": "巴塞罗那",
+        "en": "FC Barcelona"
+      },
+      "away": {
+        "name": "瓦伦西亚",
+        "en": "Valencia CF"
+      },
+      "venue": "Spotify Camp Nou",
+      "status": "upcoming",
+      "score": null,
+      "highlight": true,
+      "tags": [
+        "西甲 · 巴萨/皇马",
+        "巴萨"
+      ],
+      "watch_links": [
+        {
+          "label": "咪咕视频（西甲）",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "爱奇艺体育",
+          "url": "https://sports.iqiyi.com/search?key=%E5%B7%B4%E5%A1%9E%E7%BD%97%E9%82%A3%20%E7%93%A6%E4%BC%A6%E8%A5%BF%E4%BA%9A"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2027-01-31T00:00:00Z",
+      "start_time_bjt": "2027-01-31 08:00",
+      "date_bjt": "2027-01-31",
+      "time_bjt": "08:00"
+    },
+    {
+      "id": "fb-laliga-2026-211",
+      "category": "football",
+      "sub_category": "laliga",
+      "league": "西甲 · 巴萨/皇马",
+      "round": "第 22 轮",
+      "title": "马德里竞技 vs RCD Espanyol de Barcelona",
+      "home": {
+        "name": "马德里竞技",
+        "en": "Atlético de Madrid"
+      },
+      "away": {
+        "name": "RCD Espanyol de Barcelona",
+        "en": "RCD Espanyol de Barcelona"
+      },
+      "venue": "Riyadh Air Metropolitano",
+      "status": "upcoming",
+      "score": null,
+      "highlight": true,
+      "tags": [
+        "西甲 · 巴萨/皇马",
+        "巴萨"
+      ],
+      "watch_links": [
+        {
+          "label": "咪咕视频（西甲）",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "爱奇艺体育",
+          "url": "https://sports.iqiyi.com/search?key=%E9%A9%AC%E5%BE%B7%E9%87%8C%E7%AB%9E%E6%8A%80%20RCD%20Espanyol%20de%20Barcelona"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2027-01-31T00:00:00Z",
+      "start_time_bjt": "2027-01-31 08:00",
+      "date_bjt": "2027-01-31",
+      "time_bjt": "08:00"
+    },
+    {
+      "id": "bwf-tmt-5947",
+      "category": "badminton",
+      "sub_category": "bwf_tournament",
+      "league": "BWF World Tour Super 750",
+      "round": "赛期 02/02 - 02/07（开赛后自动更新单场时间）",
+      "title": "印度羽毛球公开赛（YONEX India Open 2027）",
+      "home": {
+        "name": "印度羽毛球公开赛（YONEX India Open 2027）",
+        "en": "YONEX India Open 2027"
+      },
+      "away": {
+        "name": "具体对阵待开赛公布",
+        "en": "TBD"
+      },
+      "venue": "India",
+      "status": "upcoming",
+      "score": null,
+      "highlight": true,
+      "tags": [
+        "赛事预告",
+        "BWF World Tour Super 750"
+      ],
+      "note": "开赛当日自动拉取各球场具体对阵与直播时间",
+      "watch_links": [
+        {
+          "label": "BWF TV 官方直播 (YouTube)",
+          "url": "https://www.youtube.com/@bwftv/streams"
+        },
+        {
+          "label": "优酷体育（羽毛球）",
+          "url": "https://sports.youku.com/"
+        },
+        {
+          "label": "央视频（羽毛球）",
+          "url": "https://www.yangshipin.cn/"
+        },
+        {
+          "label": "BWF 官方赛程页",
+          "url": "https://bwfworldtour.bwfbadminton.com/tournament/5947/yonex-india-open-2027/"
+        }
+      ],
+      "source": "BWF Official",
+      "is_tournament_preview": true,
+      "start_time_utc": "2027-02-02T02:00:00Z",
+      "start_time_bjt": "2027-02-02 10:00",
+      "date_bjt": "2027-02-02",
+      "time_bjt": "10:00"
+    },
+    {
+      "id": "fb-laliga-2026-226",
+      "category": "football",
+      "sub_category": "laliga",
+      "league": "西甲 · 巴萨/皇马",
+      "round": "第 23 轮",
+      "title": "RCD Espanyol de Barcelona vs 巴列卡诺",
+      "home": {
+        "name": "RCD Espanyol de Barcelona",
+        "en": "RCD Espanyol de Barcelona"
+      },
+      "away": {
+        "name": "巴列卡诺",
+        "en": "Rayo Vallecano"
+      },
+      "venue": "RCDE Stadium",
+      "status": "upcoming",
+      "score": null,
+      "highlight": true,
+      "tags": [
+        "西甲 · 巴萨/皇马",
+        "巴萨"
+      ],
+      "watch_links": [
+        {
+          "label": "咪咕视频（西甲）",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "爱奇艺体育",
+          "url": "https://sports.iqiyi.com/search?key=RCD%20Espanyol%20de%20Barcelona%20%E5%B7%B4%E5%88%97%E5%8D%A1%E8%AF%BA"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2027-02-07T00:00:00Z",
+      "start_time_bjt": "2027-02-07 08:00",
+      "date_bjt": "2027-02-07",
+      "time_bjt": "08:00"
+    },
+    {
+      "id": "bwf-tmt-5944",
+      "category": "badminton",
+      "sub_category": "bwf_tournament",
+      "league": "BWF World Tour Super 500",
+      "round": "赛期 02/09 - 02/14（开赛后自动更新单场时间）",
+      "title": "印尼羽毛球大师赛（DAIHATSU Indonesia Masters 2027）",
+      "home": {
+        "name": "印尼羽毛球大师赛（DAIHATSU Indonesia Masters 2027）",
+        "en": "DAIHATSU Indonesia Masters 2027"
+      },
+      "away": {
+        "name": "具体对阵待开赛公布",
+        "en": "TBD"
+      },
+      "venue": "Indonesia",
+      "status": "upcoming",
+      "score": null,
+      "highlight": true,
+      "tags": [
+        "赛事预告",
+        "BWF World Tour Super 500"
+      ],
+      "note": "开赛当日自动拉取各球场具体对阵与直播时间",
+      "watch_links": [
+        {
+          "label": "BWF TV 官方直播 (YouTube)",
+          "url": "https://www.youtube.com/@bwftv/streams"
+        },
+        {
+          "label": "优酷体育（羽毛球）",
+          "url": "https://sports.youku.com/"
+        },
+        {
+          "label": "央视频（羽毛球）",
+          "url": "https://www.yangshipin.cn/"
+        },
+        {
+          "label": "BWF 官方赛程页",
+          "url": "https://bwfworldtour.bwfbadminton.com/tournament/5944/daihatsu-indonesia-masters-2027/"
+        }
+      ],
+      "source": "BWF Official",
+      "is_tournament_preview": true,
+      "start_time_utc": "2027-02-09T02:00:00Z",
+      "start_time_bjt": "2027-02-09 10:00",
+      "date_bjt": "2027-02-09",
+      "time_bjt": "10:00"
+    },
+    {
+      "id": "bwf-tmt-5993",
+      "category": "badminton",
+      "sub_category": "bwf_tournament",
+      "league": "BWF World Tour Super 300",
+      "round": "赛期 02/16 - 02/21（开赛后自动更新单场时间）",
+      "title": "泰国羽毛球大师赛（Thailand Masters 2027）",
+      "home": {
+        "name": "泰国羽毛球大师赛（Thailand Masters 2027）",
+        "en": "Thailand Masters 2027"
+      },
+      "away": {
+        "name": "具体对阵待开赛公布",
+        "en": "TBD"
+      },
+      "venue": "Thailand",
+      "status": "upcoming",
+      "score": null,
+      "highlight": true,
+      "tags": [
+        "赛事预告",
+        "BWF World Tour Super 300"
+      ],
+      "note": "开赛当日自动拉取各球场具体对阵与直播时间",
+      "watch_links": [
+        {
+          "label": "BWF TV 官方直播 (YouTube)",
+          "url": "https://www.youtube.com/@bwftv/streams"
+        },
+        {
+          "label": "优酷体育（羽毛球）",
+          "url": "https://sports.youku.com/"
+        },
+        {
+          "label": "央视频（羽毛球）",
+          "url": "https://www.yangshipin.cn/"
+        },
+        {
+          "label": "BWF 官方赛程页",
+          "url": "https://bwfworldtour.bwfbadminton.com/tournament/5993/thailand-masters-2027/"
+        }
+      ],
+      "source": "BWF Official",
+      "is_tournament_preview": true,
+      "start_time_utc": "2027-02-16T02:00:00Z",
+      "start_time_bjt": "2027-02-16 10:00",
+      "date_bjt": "2027-02-16",
+      "time_bjt": "10:00"
+    },
+    {
+      "id": "bwf-tmt-5971",
+      "category": "badminton",
+      "sub_category": "bwf_tournament",
+      "league": "BWF World Tour Super 500",
+      "round": "赛期 02/23 - 02/28（开赛后自动更新单场时间）",
+      "title": "德国羽毛球公开赛（YONEX German Open 2027）",
+      "home": {
+        "name": "德国羽毛球公开赛（YONEX German Open 2027）",
+        "en": "YONEX German Open 2027"
+      },
+      "away": {
+        "name": "具体对阵待开赛公布",
+        "en": "TBD"
+      },
+      "venue": "Germany",
+      "status": "upcoming",
+      "score": null,
+      "highlight": true,
+      "tags": [
+        "赛事预告",
+        "BWF World Tour Super 500"
+      ],
+      "note": "开赛当日自动拉取各球场具体对阵与直播时间",
+      "watch_links": [
+        {
+          "label": "BWF TV 官方直播 (YouTube)",
+          "url": "https://www.youtube.com/@bwftv/streams"
+        },
+        {
+          "label": "优酷体育（羽毛球）",
+          "url": "https://sports.youku.com/"
+        },
+        {
+          "label": "央视频（羽毛球）",
+          "url": "https://www.yangshipin.cn/"
+        },
+        {
+          "label": "BWF 官方赛程页",
+          "url": "https://bwfworldtour.bwfbadminton.com/tournament/5971/yonex-german-open-2027/"
+        }
+      ],
+      "source": "BWF Official",
+      "is_tournament_preview": true,
+      "start_time_utc": "2027-02-23T02:00:00Z",
+      "start_time_bjt": "2027-02-23 10:00",
+      "date_bjt": "2027-02-23",
+      "time_bjt": "10:00"
+    }
+  ]
+}

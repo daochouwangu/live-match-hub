@@ -1,0 +1,16 @@
+{
+  "name": "观赛时间表 · Live Match Hub",
+  "short_name": "观赛时间表",
+  "description": "足球（英超/欧冠/巴萨皇马）、羽毛球与 CS2 比赛直播时间聚合，按中国北京时间排序",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0b1120",
+  "theme_color": "#0f172a",
+  "icons": [
+    {
+      "src": "./assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
