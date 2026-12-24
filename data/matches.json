@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-24T17:19:01Z",
-  "updated_at_bjt": "2026-12-25 01:19:01",
+  "updated_at_utc": "2026-12-24T18:20:39Z",
+  "updated_at_bjt": "2026-12-25 02:20:39",
   "timezone": "Asia/Shanghai (UTC+8)",
   "counts": {
     "total": 98,
@@ -44,24 +44,24 @@
       ],
       "watch_links": [
         {
+          "label": "Twitch(EN)",
+          "url": "https://www.twitch.tv/vanfantv"
+        },
+        {
+          "label": "Kick(ES)",
+          "url": "https://kick.com/sv_theunknown"
+        },
+        {
+          "label": "Kick(UR)",
+          "url": "https://kick.com/mominpk"
+        },
+        {
           "label": "BO3.gg 赛事详情",
           "url": "https://bo3.gg/matches/lynn-vision-vs-dqzs-25-12-2026"
         },
         {
           "label": "B站 CS2 直播",
           "url": "https://live.bilibili.com/p/eden/area-tags?parentAreaId=2&areaId=89"
-        },
-        {
-          "label": "虎牙 CS2 直播",
-          "url": "https://www.huya.com/g/862"
-        },
-        {
-          "label": "斗鱼 CS2 直播",
-          "url": "https://www.douyu.com/g_CSGO"
-        },
-        {
-          "label": "HLTV 赛程",
-          "url": "https://www.hltv.org/matches"
         }
       ],
       "source": "BO3.gg",
