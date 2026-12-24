@@ -749,6 +749,32 @@ def fetch_badminton_bwf(now_utc: datetime) -> list[dict[str, Any]]:
     return matches
 
 
+# CS2 特别关注战队（即使是 B/C 级及以下赛事也保留并高亮显示）
+CS2_WATCHED_TEAM_PATTERNS = [
+    re.compile(r"tyloo", re.IGNORECASE),
+    re.compile(r"lynn\s*vision", re.IGNORECASE),
+    re.compile(r"\blvg\b", re.IGNORECASE),
+    re.compile(r"rare\s*atom", re.IGNORECASE),
+    re.compile(r"\bra\b", re.IGNORECASE),
+    re.compile(r"\bfaze\b|faze\s*clan", re.IGNORECASE),
+    re.compile(r"bc\.?\s*game|\bbcg\b", re.IGNORECASE),
+]
+
+
+def is_watched_cs2_team(name: str) -> bool:
+    s = (name or "").strip()
+    if not s:
+        return False
+    return any(p.search(s) for p in CS2_WATCHED_TEAM_PATTERNS)
+
+
+def should_keep_cs2_match(tier: str, team1: str, team2: str) -> bool:
+    """CS2 过滤规则：仅保留 S/A 级赛事，或包含 TYLOO / LVG / RA / FaZe / BCG 的任意级别比赛。"""
+    if is_watched_cs2_team(team1) or is_watched_cs2_team(team2):
+        return True
+    return (tier or "").strip().upper() in ("S", "A")
+
+
 def cs2_fallback_watch_links(team1: str, team2: str, tournament: str, slug: str | None = None) -> list[dict[str, str]]:
     q = urllib.parse.quote(f"CS2 {team1} {team2}")
     links: list[dict[str, str]] = []
@@ -783,25 +809,46 @@ def format_stream_label(raw_url: str, lang: str | None, official: bool) -> str:
 
 
 def fetch_cs2_bo3(now_utc: datetime) -> list[dict[str, Any]]:
-    url = (
-        "https://api.bo3.gg/api/v1/matches"
-        "?page[offset]=0&page[limit]=40"
-        "&sort=start_date"
-        "&filter[matches.status][in]=current,upcoming"
-        "&filter[matches.discipline_id][eq]=1"
-        "&with=teams,tournament,streams"
-    )
     bo3_headers = {"Origin": "https://bo3.gg", "Referer": "https://bo3.gg/"}
-    try:
-        log("抓取 CS2 赛程: BO3.gg")
-        data = http_get_json(url, bo3_headers)
-        time.sleep(REQUEST_DELAY_SEC)
-    except Exception as exc:
-        log(f"BO3.gg 获取失败: {exc}")
-        return []
+    query_urls = [
+        # 1. 优先单独拉取 S/A 级大赛（避免被低级别赛事挤出分页）
+        (
+            "BO3.gg S/A级",
+            "https://api.bo3.gg/api/v1/matches"
+            "?page[offset]=0&page[limit]=50"
+            "&sort=start_date"
+            "&filter[matches.status][in]=current,upcoming"
+            "&filter[matches.discipline_id][eq]=1"
+            "&filter[matches.tier][in]=s,a"
+            "&with=teams,tournament,streams",
+        ),
+        # 2. 拉取近期全部赛事以捕获关注战队（TYLOO/LVG/RA/FaZe/BCG）参加的 B/C 级赛事
+        (
+            "BO3.gg 全量扫描",
+            "https://api.bo3.gg/api/v1/matches"
+            "?page[offset]=0&page[limit]=100"
+            "&sort=start_date"
+            "&filter[matches.status][in]=current,upcoming"
+            "&filter[matches.discipline_id][eq]=1"
+            "&with=teams,tournament,streams",
+        ),
+    ]
+
+    raw_items_by_id: dict[Any, dict[str, Any]] = {}
+    for label, url in query_urls:
+        try:
+            log(f"抓取 CS2 赛程: {label}")
+            data = http_get_json(url, bo3_headers)
+            for item in data.get("results", []):
+                mid = item.get("id")
+                if mid is not None and mid not in raw_items_by_id:
+                    raw_items_by_id[mid] = item
+            time.sleep(REQUEST_DELAY_SEC)
+        except Exception as exc:
+            log(f"{label} 获取失败: {exc}")
 
     matches: list[dict[str, Any]] = []
-    for item in data.get("results", []):
+    for item in raw_items_by_id.values():
         start_raw = item.get("start_date")
         if not start_raw:
             continue
@@ -821,6 +868,11 @@ def fetch_cs2_bo3(now_utc: datetime) -> list[dict[str, Any]]:
         t2_name = (t2.get("name") or "TBD").strip()
         tmt_name = (tmt.get("name") or "CS2 Tournament").strip()
         tier = (item.get("tier") or "").upper()
+
+        if not should_keep_cs2_match(tier, t1_name, t2_name):
+            continue
+
+        watched = is_watched_cs2_team(t1_name) or is_watched_cs2_team(t2_name)
         bo_type = item.get("bo_type")
         bo_label = f"BO{bo_type}" if bo_type else "CS2"
         raw_status = (item.get("status") or "").lower()
@@ -855,6 +907,8 @@ def fetch_cs2_bo3(now_utc: datetime) -> list[dict[str, Any]]:
         tags = [bo_label]
         if tier:
             tags.append(f"{tier}级赛事")
+        if watched:
+            tags.append("关注战队")
 
         matches.append({
             "id": f"cs2-bo3-{item.get('id')}",
@@ -868,7 +922,7 @@ def fetch_cs2_bo3(now_utc: datetime) -> list[dict[str, Any]]:
             "venue": "线上/线下赛",
             "status": status,
             "score": score_str,
-            "highlight": tier in ("S", "A"),
+            "highlight": bool(tier in ("S", "A") or watched),
             "tier": tier or "C",
             "tags": tags,
             "watch_links": watch_links,
@@ -876,7 +930,7 @@ def fetch_cs2_bo3(now_utc: datetime) -> list[dict[str, Any]]:
             **format_times(dt_utc),
         })
 
-    log(f"  -> BO3.gg CS2 收录 {len(matches)} 场")
+    log(f"  -> BO3.gg CS2 过滤后收录 {len(matches)} 场")
     return matches
 
 
@@ -921,6 +975,9 @@ def fetch_cs2_pandascore(token: str, now_utc: datetime) -> list[dict[str, Any]]:
             bo = m.get("number_of_games")
             bo_label = f"BO{bo}" if bo else "CS2"
             tier = (m.get("tournament", {}).get("tier") or "").upper()
+            if not should_keep_cs2_match(tier, t1_name, t2_name):
+                continue
+            watched = is_watched_cs2_team(t1_name) or is_watched_cs2_team(t2_name)
 
             watch_links: list[dict[str, str]] = []
             seen: set[str] = set()
@@ -954,9 +1011,9 @@ def fetch_cs2_pandascore(token: str, now_utc: datetime) -> list[dict[str, Any]]:
                 "venue": "线上/线下赛",
                 "status": status,
                 "score": score_str,
-                "highlight": tier in ("S", "A"),
+                "highlight": bool(tier in ("S", "A") or watched),
                 "tier": tier or "B",
-                "tags": [bo_label] + ([f"{tier}级赛事"] if tier else []),
+                "tags": [bo_label] + ([f"{tier}级赛事"] if tier else []) + (["关注战队"] if watched else []),
                 "watch_links": watch_links,
                 "source": "PandaScore",
                 **format_times(dt_utc),
@@ -1024,9 +1081,13 @@ def main() -> int:
         cs2_matches.extend(fetch_cs2_pandascore(ps_token, now_utc))
     cs2_matches.extend(fetch_cs2_bo3(now_utc))
     if not cs2_matches:
-        cs2_matches = [m for m in prev_matches if m.get("category") == "cs2"]
+        cs2_matches = [
+            m for m in prev_matches
+            if m.get("category") == "cs2"
+            and should_keep_cs2_match(m.get("tier", ""), m.get("home", {}).get("name", ""), m.get("away", {}).get("name", ""))
+        ]
         if cs2_matches:
-            log("CS2 源暂不可用，沿用上次缓存")
+            log("CS2 源暂无符合条件的新赛程，沿用上次过滤后的缓存")
 
     all_matches = deduplicate_matches(football_matches + badminton_matches + cs2_matches)
 

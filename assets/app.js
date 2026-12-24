@@ -124,6 +124,26 @@
     };
   }
 
+  const CS2_WATCHED_TEAM_PATTERNS = [
+    /tyloo/i,
+    /lynn\s*vision/i,
+    /\blvg\b/i,
+    /rare\s*atom/i,
+    /\bra\b/i,
+    /\bfaze\b|faze\s*clan/i,
+    /bc\.?\s*game|\bbcg\b/i,
+  ];
+
+  function shouldShowCs2Match(match) {
+    if (match.category !== "cs2") return true;
+    const names = [match.home?.name, match.home?.en, match.away?.name, match.away?.en, match.title]
+      .filter(Boolean)
+      .join(" ");
+    if (CS2_WATCHED_TEAM_PATTERNS.some((re) => re.test(names))) return true;
+    const tier = String(match.tier || "").trim().toUpperCase();
+    return tier === "S" || tier === "A";
+  }
+
   function isBarcaOrRealMatch(match) {
     const text = `${match.title || ""} ${match.home?.en || ""} ${match.away?.en || ""} ${(match.tags || []).join(" ")}`.toLowerCase();
     return (
@@ -207,6 +227,7 @@
   function filterByRangeAndSearch(list, nowMs, todayBjt) {
     const q = state.search.trim().toLowerCase();
     return list.filter((m) => {
+      if (!shouldShowCs2Match(m)) return false;
       const effStatus = getEffectiveStatus(m, nowMs);
       const diff = dateDiffDays(m.date_bjt, todayBjt);
 
