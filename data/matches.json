@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-25T21:19:03Z",
-  "updated_at_bjt": "2026-12-26 05:19:03",
+  "updated_at_utc": "2026-12-25T22:18:58Z",
+  "updated_at_bjt": "2026-12-26 06:18:58",
   "timezone": "Asia/Shanghai (UTC+8)",
   "counts": {
     "total": 98,
@@ -44,24 +44,24 @@
       ],
       "watch_links": [
         {
+          "label": "官方 Twitch(EN)",
+          "url": "https://www.twitch.tv/trottah"
+        },
+        {
+          "label": "官方 Kick(EN)",
+          "url": "https://kick.com/analyticvictor"
+        },
+        {
+          "label": "Twitch(EN)",
+          "url": "https://www.twitch.tv/vanfantv"
+        },
+        {
           "label": "BO3.gg 赛事详情",
           "url": "https://bo3.gg/matches/lynn-vision-vs-morningstar-26-12-2026"
         },
         {
           "label": "B站 CS2 直播",
           "url": "https://live.bilibili.com/p/eden/area-tags?parentAreaId=2&areaId=89"
-        },
-        {
-          "label": "虎牙 CS2 直播",
-          "url": "https://www.huya.com/g/862"
-        },
-        {
-          "label": "斗鱼 CS2 直播",
-          "url": "https://www.douyu.com/g_CSGO"
-        },
-        {
-          "label": "HLTV 赛程",
-          "url": "https://www.hltv.org/matches"
         }
       ],
       "source": "BO3.gg",
