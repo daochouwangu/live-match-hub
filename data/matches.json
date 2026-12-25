@@ -1,13 +1,13 @@
 {
-  "updated_at_utc": "2026-12-25T02:23:01Z",
-  "updated_at_bjt": "2026-12-25 10:23:01",
+  "updated_at_utc": "2026-12-25T03:21:10Z",
+  "updated_at_bjt": "2026-12-25 11:21:10",
   "timezone": "Asia/Shanghai (UTC+8)",
   "counts": {
     "total": 98,
     "football": 91,
     "badminton": 6,
     "cs2": 1,
-    "live": 0
+    "live": 1
   },
   "sources": {
     "football": "FixtureDownload",
@@ -33,8 +33,8 @@
         "logo": "https://files.bo3.gg/uploads/team/9109/image/webp-8c741433669168de93bee78ce679b917.webp"
       },
       "venue": "线上/线下赛",
-      "status": "upcoming",
-      "score": null,
+      "status": "live",
+      "score": "0 - 0",
       "highlight": true,
       "tier": "C",
       "tags": [
