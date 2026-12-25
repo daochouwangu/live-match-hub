@@ -1,13 +1,13 @@
 {
-  "updated_at_utc": "2026-12-25T04:21:22Z",
-  "updated_at_bjt": "2026-12-25 12:21:22",
+  "updated_at_utc": "2026-12-25T05:19:17Z",
+  "updated_at_bjt": "2026-12-25 13:19:17",
   "timezone": "Asia/Shanghai (UTC+8)",
   "counts": {
     "total": 98,
     "football": 91,
     "badminton": 6,
     "cs2": 1,
-    "live": 1
+    "live": 0
   },
   "sources": {
     "football": "FixtureDownload",
@@ -16,25 +16,25 @@
   },
   "matches": [
     {
-      "id": "cs2-bo3-135913",
+      "id": "cs2-bo3-135915",
       "category": "cs2",
       "sub_category": "tier_c",
       "league": "VOID Masters 2026",
       "round": "BO3 · C级",
-      "title": "Lynn Vision vs DQZS",
+      "title": "Lynn Vision vs TBD",
       "home": {
         "name": "Lynn Vision",
         "en": "Lynn Vision",
         "logo": "https://files.bo3.gg/uploads/team/476/image/webp-dc07b6696fe9fa7c009eea7649fe1985.webp"
       },
       "away": {
-        "name": "DQZS",
-        "en": "DQZS",
-        "logo": "https://files.bo3.gg/uploads/team/9109/image/webp-8c741433669168de93bee78ce679b917.webp"
+        "name": "TBD",
+        "en": "TBD",
+        "logo": ""
       },
       "venue": "线上/线下赛",
-      "status": "live",
-      "score": "1 - 0",
+      "status": "upcoming",
+      "score": null,
       "highlight": true,
       "tier": "C",
       "tags": [
@@ -44,30 +44,30 @@
       ],
       "watch_links": [
         {
-          "label": "Twitch(EN)",
-          "url": "https://www.twitch.tv/vanfantv"
-        },
-        {
-          "label": "Kick(ES)",
-          "url": "https://kick.com/sv_theunknown"
-        },
-        {
-          "label": "Kick(UR)",
-          "url": "https://kick.com/mominpk"
-        },
-        {
           "label": "BO3.gg 赛事详情",
-          "url": "https://bo3.gg/matches/lynn-vision-vs-dqzs-25-12-2026"
+          "url": "https://bo3.gg/matches/lynn-vision-vs-4deb423efe-26-12-2026"
         },
         {
           "label": "B站 CS2 直播",
           "url": "https://live.bilibili.com/p/eden/area-tags?parentAreaId=2&areaId=89"
+        },
+        {
+          "label": "虎牙 CS2 直播",
+          "url": "https://www.huya.com/g/862"
+        },
+        {
+          "label": "斗鱼 CS2 直播",
+          "url": "https://www.douyu.com/g_CSGO"
+        },
+        {
+          "label": "HLTV 赛程",
+          "url": "https://www.hltv.org/matches"
         }
       ],
       "source": "BO3.gg",
-      "start_time_utc": "2026-12-25T03:00:00Z",
-      "start_time_bjt": "2026-12-25 11:00",
-      "date_bjt": "2026-12-25",
+      "start_time_utc": "2026-12-26T03:00:00Z",
+      "start_time_bjt": "2026-12-26 11:00",
+      "date_bjt": "2026-12-26",
       "time_bjt": "11:00"
     },
     {
