@@ -1,13 +1,13 @@
 {
-  "updated_at_utc": "2026-12-26T14:19:10Z",
-  "updated_at_bjt": "2026-12-26 22:19:10",
+  "updated_at_utc": "2026-12-26T15:19:03Z",
+  "updated_at_bjt": "2026-12-26 23:19:03",
   "timezone": "Asia/Shanghai (UTC+8)",
   "counts": {
-    "total": 99,
-    "football": 92,
+    "total": 104,
+    "football": 97,
     "badminton": 6,
     "cs2": 1,
-    "live": 2
+    "live": 5
   },
   "sources": {
     "football": "FixtureDownload",
@@ -88,7 +88,7 @@
         "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Leeds%20United.png"
       },
       "venue": "Villa Park",
-      "status": "live",
+      "status": "finished",
       "score": null,
       "highlight": false,
       "tags": [
@@ -128,7 +128,7 @@
         "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Brentford%20FC.png"
       },
       "venue": "Portman Road",
-      "status": "upcoming",
+      "status": "live",
       "score": null,
       "highlight": false,
       "tags": [
@@ -168,7 +168,7 @@
         "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Sunderland%20AFC.png"
       },
       "venue": "Hill Dickinson Stadium",
-      "status": "upcoming",
+      "status": "live",
       "score": null,
       "highlight": false,
       "tags": [
@@ -208,7 +208,7 @@
         "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Brighton%20%26%20Hove%20Albion.png"
       },
       "venue": "Craven Cottage",
-      "status": "upcoming",
+      "status": "live",
       "score": null,
       "highlight": false,
       "tags": [
@@ -248,7 +248,7 @@
         "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/AFC%20Bournemouth.png"
       },
       "venue": "Tottenham Hotspur Stadium",
-      "status": "upcoming",
+      "status": "live",
       "score": null,
       "highlight": true,
       "tags": [
@@ -1963,6 +1963,206 @@
       "start_time_bjt": "2027-01-16 20:30",
       "date_bjt": "2027-01-16",
       "time_bjt": "20:30"
+    },
+    {
+      "id": "fb-epl-2026-204",
+      "category": "football",
+      "sub_category": "epl",
+      "league": "英超",
+      "round": "第 21 轮",
+      "title": "切尔西 vs 桑德兰",
+      "home": {
+        "name": "切尔西",
+        "en": "Chelsea",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/history/2021-22/England%20-%20Premier%20League/Chelsea.png"
+      },
+      "away": {
+        "name": "桑德兰",
+        "en": "Sunderland",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Sunderland%20AFC.png"
+      },
+      "venue": "Stamford Bridge",
+      "status": "upcoming",
+      "score": null,
+      "highlight": true,
+      "tags": [
+        "英超"
+      ],
+      "watch_links": [
+        {
+          "label": "咪咕视频（英超）",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "爱奇艺体育",
+          "url": "https://sports.iqiyi.com/search?key=%E5%88%87%E5%B0%94%E8%A5%BF%20%E6%A1%91%E5%BE%B7%E5%85%B0"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2027-01-16T15:00:00Z",
+      "start_time_bjt": "2027-01-16 23:00",
+      "date_bjt": "2027-01-16",
+      "time_bjt": "23:00"
+    },
+    {
+      "id": "fb-epl-2026-207",
+      "category": "football",
+      "sub_category": "epl",
+      "league": "英超",
+      "round": "第 21 轮",
+      "title": "利物浦 vs 水晶宫",
+      "home": {
+        "name": "利物浦",
+        "en": "Liverpool",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Liverpool%20FC.png"
+      },
+      "away": {
+        "name": "水晶宫",
+        "en": "Crystal Palace",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Crystal%20Palace.png"
+      },
+      "venue": "Anfield",
+      "status": "upcoming",
+      "score": null,
+      "highlight": true,
+      "tags": [
+        "英超"
+      ],
+      "watch_links": [
+        {
+          "label": "咪咕视频（英超）",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "爱奇艺体育",
+          "url": "https://sports.iqiyi.com/search?key=%E5%88%A9%E7%89%A9%E6%B5%A6%20%E6%B0%B4%E6%99%B6%E5%AE%AB"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2027-01-16T15:00:00Z",
+      "start_time_bjt": "2027-01-16 23:00",
+      "date_bjt": "2027-01-16",
+      "time_bjt": "23:00"
+    },
+    {
+      "id": "fb-epl-2026-208",
+      "category": "football",
+      "sub_category": "epl",
+      "league": "英超",
+      "round": "第 21 轮",
+      "title": "曼城 vs 诺丁汉森林",
+      "home": {
+        "name": "曼城",
+        "en": "Man City",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Manchester%20City.png"
+      },
+      "away": {
+        "name": "诺丁汉森林",
+        "en": "Nott'm Forest",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Nottingham%20Forest.png"
+      },
+      "venue": "Etihad Stadium",
+      "status": "upcoming",
+      "score": null,
+      "highlight": true,
+      "tags": [
+        "英超"
+      ],
+      "watch_links": [
+        {
+          "label": "咪咕视频（英超）",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "爱奇艺体育",
+          "url": "https://sports.iqiyi.com/search?key=%E6%9B%BC%E5%9F%8E%20%E8%AF%BA%E4%B8%81%E6%B1%89%E6%A3%AE%E6%9E%97"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2027-01-16T15:00:00Z",
+      "start_time_bjt": "2027-01-16 23:00",
+      "date_bjt": "2027-01-16",
+      "time_bjt": "23:00"
+    },
+    {
+      "id": "fb-epl-2026-209",
+      "category": "football",
+      "sub_category": "epl",
+      "league": "英超",
+      "round": "第 21 轮",
+      "title": "纽卡斯尔联 vs 富勒姆",
+      "home": {
+        "name": "纽卡斯尔联",
+        "en": "Newcastle",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Newcastle%20United.png"
+      },
+      "away": {
+        "name": "富勒姆",
+        "en": "Fulham",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Fulham%20FC.png"
+      },
+      "venue": "St. James' Park",
+      "status": "upcoming",
+      "score": null,
+      "highlight": false,
+      "tags": [
+        "英超"
+      ],
+      "watch_links": [
+        {
+          "label": "咪咕视频（英超）",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "爱奇艺体育",
+          "url": "https://sports.iqiyi.com/search?key=%E7%BA%BD%E5%8D%A1%E6%96%AF%E5%B0%94%E8%81%94%20%E5%AF%8C%E5%8B%92%E5%A7%86"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2027-01-16T15:00:00Z",
+      "start_time_bjt": "2027-01-16 23:00",
+      "date_bjt": "2027-01-16",
+      "time_bjt": "23:00"
+    },
+    {
+      "id": "fb-epl-2026-206",
+      "category": "football",
+      "sub_category": "epl",
+      "league": "英超",
+      "round": "第 21 轮",
+      "title": "赫尔城 vs 阿森纳",
+      "home": {
+        "name": "赫尔城",
+        "en": "Hull",
+        "logo": "https://crests.football-data.org/322.png"
+      },
+      "away": {
+        "name": "阿森纳",
+        "en": "Arsenal",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/history/2021-22/England%20-%20Premier%20League/Arsenal.png"
+      },
+      "venue": "MKM Stadium",
+      "status": "upcoming",
+      "score": null,
+      "highlight": true,
+      "tags": [
+        "英超"
+      ],
+      "watch_links": [
+        {
+          "label": "咪咕视频（英超）",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "爱奇艺体育",
+          "url": "https://sports.iqiyi.com/search?key=%E8%B5%AB%E5%B0%94%E5%9F%8E%20%E9%98%BF%E6%A3%AE%E7%BA%B3"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2027-01-16T15:00:00Z",
+      "start_time_bjt": "2027-01-16 23:00",
+      "date_bjt": "2027-01-16",
+      "time_bjt": "23:00"
     },
     {
       "id": "fb-laliga-2026-194",
