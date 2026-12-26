@@ -1,13 +1,13 @@
 {
-  "updated_at_utc": "2026-12-26T17:19:28Z",
-  "updated_at_bjt": "2026-12-27 01:19:28",
+  "updated_at_utc": "2026-12-26T18:19:19Z",
+  "updated_at_bjt": "2026-12-27 02:19:19",
   "timezone": "Asia/Shanghai (UTC+8)",
   "counts": {
-    "total": 104,
-    "football": 97,
+    "total": 105,
+    "football": 98,
     "badminton": 6,
     "cs2": 1,
-    "live": 1
+    "live": 2
   },
   "sources": {
     "football": "FixtureDownload",
@@ -288,7 +288,7 @@
         "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Liverpool%20FC.png"
       },
       "venue": "MKM Stadium",
-      "status": "upcoming",
+      "status": "live",
       "score": null,
       "highlight": true,
       "tags": [
@@ -2163,6 +2163,46 @@
       "start_time_bjt": "2027-01-16 23:00",
       "date_bjt": "2027-01-16",
       "time_bjt": "23:00"
+    },
+    {
+      "id": "fb-epl-2026-202",
+      "category": "football",
+      "sub_category": "epl",
+      "league": "英超",
+      "round": "第 21 轮",
+      "title": "阿斯顿维拉 vs 曼联",
+      "home": {
+        "name": "阿斯顿维拉",
+        "en": "Aston Villa",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Aston%20Villa.png"
+      },
+      "away": {
+        "name": "曼联",
+        "en": "Man Utd",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Manchester%20United.png"
+      },
+      "venue": "Villa Park",
+      "status": "upcoming",
+      "score": null,
+      "highlight": true,
+      "tags": [
+        "英超"
+      ],
+      "watch_links": [
+        {
+          "label": "咪咕视频（英超）",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "爱奇艺体育",
+          "url": "https://sports.iqiyi.com/search?key=%E9%98%BF%E6%96%AF%E9%A1%BF%E7%BB%B4%E6%8B%89%20%E6%9B%BC%E8%81%94"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2027-01-16T17:30:00Z",
+      "start_time_bjt": "2027-01-17 01:30",
+      "date_bjt": "2027-01-17",
+      "time_bjt": "01:30"
     },
     {
       "id": "fb-laliga-2026-194",
