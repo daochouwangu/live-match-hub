@@ -1,13 +1,13 @@
 {
-  "updated_at_utc": "2026-12-26T12:21:46Z",
-  "updated_at_bjt": "2026-12-26 20:21:46",
+  "updated_at_utc": "2026-12-26T13:19:00Z",
+  "updated_at_bjt": "2026-12-26 21:19:00",
   "timezone": "Asia/Shanghai (UTC+8)",
   "counts": {
-    "total": 98,
-    "football": 91,
+    "total": 99,
+    "football": 92,
     "badminton": 6,
     "cs2": 1,
-    "live": 1
+    "live": 2
   },
   "sources": {
     "football": "FixtureDownload",
@@ -88,7 +88,7 @@
         "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Leeds%20United.png"
       },
       "venue": "Villa Park",
-      "status": "upcoming",
+      "status": "live",
       "score": null,
       "highlight": false,
       "tags": [
@@ -1923,6 +1923,46 @@
       "start_time_bjt": "2027-01-12 10:00",
       "date_bjt": "2027-01-12",
       "time_bjt": "10:00"
+    },
+    {
+      "id": "fb-epl-2026-205",
+      "category": "football",
+      "sub_category": "epl",
+      "league": "英超",
+      "round": "第 21 轮",
+      "title": "考文垂 vs 埃弗顿",
+      "home": {
+        "name": "考文垂",
+        "en": "Coventry",
+        "logo": "https://crests.football-data.org/1076.png"
+      },
+      "away": {
+        "name": "埃弗顿",
+        "en": "Everton",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Everton%20FC.png"
+      },
+      "venue": "Coventry Building Society Arena",
+      "status": "upcoming",
+      "score": null,
+      "highlight": false,
+      "tags": [
+        "英超"
+      ],
+      "watch_links": [
+        {
+          "label": "咪咕视频（英超）",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "爱奇艺体育",
+          "url": "https://sports.iqiyi.com/search?key=%E8%80%83%E6%96%87%E5%9E%82%20%E5%9F%83%E5%BC%97%E9%A1%BF"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2027-01-16T12:30:00Z",
+      "start_time_bjt": "2027-01-16 20:30",
+      "date_bjt": "2027-01-16",
+      "time_bjt": "20:30"
     },
     {
       "id": "fb-laliga-2026-194",
