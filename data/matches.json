@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-27T18:19:56Z",
-  "updated_at_bjt": "2026-12-28 02:19:56",
+  "updated_at_utc": "2026-12-27T19:19:17Z",
+  "updated_at_bjt": "2026-12-28 03:19:17",
   "timezone": "Asia/Shanghai (UTC+8)",
   "counts": {
     "total": 107,
@@ -353,7 +353,7 @@
         "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Nottingham%20Forest.png"
       },
       "venue": "Old Trafford",
-      "status": "live",
+      "status": "finished",
       "score": null,
       "highlight": true,
       "tags": [
@@ -393,7 +393,7 @@
         "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/history/2021-22/England%20-%20Premier%20League/Arsenal.png"
       },
       "venue": "Selhurst Park",
-      "status": "upcoming",
+      "status": "live",
       "score": null,
       "highlight": true,
       "tags": [
