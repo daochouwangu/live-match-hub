@@ -1,13 +1,13 @@
 {
-  "updated_at_utc": "2026-12-27T20:19:17Z",
-  "updated_at_bjt": "2026-12-28 04:19:17",
+  "updated_at_utc": "2026-12-27T21:19:08Z",
+  "updated_at_bjt": "2026-12-28 05:19:08",
   "timezone": "Asia/Shanghai (UTC+8)",
   "counts": {
-    "total": 107,
+    "total": 108,
     "football": 100,
     "badminton": 6,
-    "cs2": 1,
-    "live": 1
+    "cs2": 2,
+    "live": 0
   },
   "sources": {
     "football": "FixtureDownload",
@@ -393,7 +393,7 @@
         "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/history/2021-22/England%20-%20Premier%20League/Arsenal.png"
       },
       "venue": "Selhurst Park",
-      "status": "live",
+      "status": "finished",
       "score": null,
       "highlight": true,
       "tags": [
@@ -444,24 +444,24 @@
       ],
       "watch_links": [
         {
+          "label": "官方 Twitch(EN)",
+          "url": "https://www.twitch.tv/trottah"
+        },
+        {
+          "label": "Kick(EN)",
+          "url": "https://kick.com/trottah"
+        },
+        {
+          "label": "Twitch(EN)",
+          "url": "https://www.twitch.tv/vanfantv"
+        },
+        {
           "label": "BO3.gg 赛事详情",
           "url": "https://bo3.gg/matches/lynn-vision-vs-wept-xyloid-melancholy-28-12-2026"
         },
         {
           "label": "B站 CS2 直播",
           "url": "https://live.bilibili.com/p/eden/area-tags?parentAreaId=2&areaId=89"
-        },
-        {
-          "label": "虎牙 CS2 直播",
-          "url": "https://www.huya.com/g/862"
-        },
-        {
-          "label": "斗鱼 CS2 直播",
-          "url": "https://www.douyu.com/g_CSGO"
-        },
-        {
-          "label": "HLTV 赛程",
-          "url": "https://www.hltv.org/matches"
         }
       ],
       "source": "BO3.gg",
@@ -909,6 +909,61 @@
       "start_time_bjt": "2027-01-02 04:00",
       "date_bjt": "2027-01-02",
       "time_bjt": "04:00"
+    },
+    {
+      "id": "cs2-bo3-136661",
+      "category": "cs2",
+      "sub_category": "tier_b",
+      "league": "ACL Challenger 2027 Season 1",
+      "round": "BO3 · B级",
+      "title": "TYLOO vs TBD",
+      "home": {
+        "name": "TYLOO",
+        "en": "TYLOO",
+        "logo": "https://files.bo3.gg/uploads/team/757/image/17873415da0f03df35299283b43408d7.png"
+      },
+      "away": {
+        "name": "TBD",
+        "en": "TBD",
+        "logo": ""
+      },
+      "venue": "线上/线下赛",
+      "status": "upcoming",
+      "score": null,
+      "highlight": true,
+      "tier": "B",
+      "tags": [
+        "BO3",
+        "B级赛事",
+        "关注战队"
+      ],
+      "watch_links": [
+        {
+          "label": "BO3.gg 赛事详情",
+          "url": "https://bo3.gg/matches/tyloo-cs-go-vs-f554bc2f42-02-01-2027"
+        },
+        {
+          "label": "B站 CS2 直播",
+          "url": "https://live.bilibili.com/p/eden/area-tags?parentAreaId=2&areaId=89"
+        },
+        {
+          "label": "虎牙 CS2 直播",
+          "url": "https://www.huya.com/g/862"
+        },
+        {
+          "label": "斗鱼 CS2 直播",
+          "url": "https://www.douyu.com/g_CSGO"
+        },
+        {
+          "label": "HLTV 赛程",
+          "url": "https://www.hltv.org/matches"
+        }
+      ],
+      "source": "BO3.gg",
+      "start_time_utc": "2027-01-02T09:00:00Z",
+      "start_time_bjt": "2027-01-02 17:00",
+      "date_bjt": "2027-01-02",
+      "time_bjt": "17:00"
     },
     {
       "id": "fb-epl-2026-184",
