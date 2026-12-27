@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-27T06:24:42Z",
-  "updated_at_bjt": "2026-12-27 14:24:42",
+  "updated_at_utc": "2026-12-27T07:19:41Z",
+  "updated_at_bjt": "2026-12-27 15:19:41",
   "timezone": "Asia/Shanghai (UTC+8)",
   "counts": {
     "total": 105,
@@ -89,7 +89,7 @@
       },
       "venue": "Villa Park",
       "status": "finished",
-      "score": null,
+      "score": "2 - 0",
       "highlight": false,
       "tags": [
         "英超"
@@ -129,7 +129,7 @@
       },
       "venue": "Portman Road",
       "status": "finished",
-      "score": null,
+      "score": "0 - 0",
       "highlight": false,
       "tags": [
         "英超"
@@ -169,7 +169,7 @@
       },
       "venue": "Hill Dickinson Stadium",
       "status": "finished",
-      "score": null,
+      "score": "0 - 2",
       "highlight": false,
       "tags": [
         "英超"
@@ -209,7 +209,7 @@
       },
       "venue": "Craven Cottage",
       "status": "finished",
-      "score": null,
+      "score": "0 - 4",
       "highlight": false,
       "tags": [
         "英超"
@@ -249,7 +249,7 @@
       },
       "venue": "Tottenham Hotspur Stadium",
       "status": "finished",
-      "score": null,
+      "score": "1 - 0",
       "highlight": true,
       "tags": [
         "英超"
@@ -289,7 +289,7 @@
       },
       "venue": "MKM Stadium",
       "status": "finished",
-      "score": null,
+      "score": "1 - 1",
       "highlight": true,
       "tags": [
         "英超"
@@ -329,7 +329,7 @@
       },
       "venue": "St. James' Park",
       "status": "finished",
-      "score": null,
+      "score": "1 - 2",
       "highlight": true,
       "tags": [
         "英超"
