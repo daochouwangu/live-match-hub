@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-27T12:21:54Z",
-  "updated_at_bjt": "2026-12-27 20:21:54",
+  "updated_at_utc": "2026-12-27T13:19:25Z",
+  "updated_at_bjt": "2026-12-27 21:19:25",
   "timezone": "Asia/Shanghai (UTC+8)",
   "counts": {
     "total": 105,
@@ -465,10 +465,10 @@
         }
       ],
       "source": "BO3.gg",
-      "start_time_utc": "2026-12-28T03:00:00Z",
-      "start_time_bjt": "2026-12-28 11:00",
+      "start_time_utc": "2026-12-28T05:00:00Z",
+      "start_time_bjt": "2026-12-28 13:00",
       "date_bjt": "2026-12-28",
-      "time_bjt": "11:00"
+      "time_bjt": "13:00"
     },
     {
       "id": "fb-epl-2026-180",
