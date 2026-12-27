@@ -1,13 +1,13 @@
 {
-  "updated_at_utc": "2026-12-27T16:19:16Z",
-  "updated_at_bjt": "2026-12-28 00:19:16",
+  "updated_at_utc": "2026-12-27T17:19:14Z",
+  "updated_at_bjt": "2026-12-28 01:19:14",
   "timezone": "Asia/Shanghai (UTC+8)",
   "counts": {
-    "total": 106,
-    "football": 99,
+    "total": 107,
+    "football": 100,
     "badminton": 6,
     "cs2": 1,
-    "live": 0
+    "live": 1
   },
   "sources": {
     "football": "FixtureDownload",
@@ -353,7 +353,7 @@
         "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Nottingham%20Forest.png"
       },
       "venue": "Old Trafford",
-      "status": "upcoming",
+      "status": "live",
       "score": null,
       "highlight": true,
       "tags": [
@@ -2366,6 +2366,46 @@
       "start_time_bjt": "2027-01-17 22:00",
       "date_bjt": "2027-01-17",
       "time_bjt": "22:00"
+    },
+    {
+      "id": "fb-epl-2026-210",
+      "category": "football",
+      "sub_category": "epl",
+      "league": "英超",
+      "round": "第 21 轮",
+      "title": "热刺 vs 利兹联",
+      "home": {
+        "name": "热刺",
+        "en": "Spurs",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Tottenham%20Hotspur.png"
+      },
+      "away": {
+        "name": "利兹联",
+        "en": "Leeds",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Leeds%20United.png"
+      },
+      "venue": "Tottenham Hotspur Stadium",
+      "status": "upcoming",
+      "score": null,
+      "highlight": true,
+      "tags": [
+        "英超"
+      ],
+      "watch_links": [
+        {
+          "label": "咪咕视频（英超）",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "爱奇艺体育",
+          "url": "https://sports.iqiyi.com/search?key=%E7%83%AD%E5%88%BA%20%E5%88%A9%E5%85%B9%E8%81%94"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2027-01-17T16:30:00Z",
+      "start_time_bjt": "2027-01-18 00:30",
+      "date_bjt": "2027-01-18",
+      "time_bjt": "00:30"
     },
     {
       "id": "fb-ucl-2026-38",
