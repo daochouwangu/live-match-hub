@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-28T01:20:16Z",
-  "updated_at_bjt": "2026-12-28 09:20:16",
+  "updated_at_utc": "2026-12-28T02:24:19Z",
+  "updated_at_bjt": "2026-12-28 10:24:19",
   "timezone": "Asia/Shanghai (UTC+8)",
   "counts": {
     "total": 108,
@@ -314,7 +314,7 @@
       },
       "venue": "Coventry Building Society Arena",
       "status": "finished",
-      "score": null,
+      "score": "1 - 3",
       "highlight": true,
       "tags": [
         "英超"
@@ -354,7 +354,7 @@
       },
       "venue": "Old Trafford",
       "status": "finished",
-      "score": null,
+      "score": "2 - 0",
       "highlight": true,
       "tags": [
         "英超"
@@ -394,7 +394,7 @@
       },
       "venue": "Selhurst Park",
       "status": "finished",
-      "score": null,
+      "score": "1 - 1",
       "highlight": true,
       "tags": [
         "英超"
