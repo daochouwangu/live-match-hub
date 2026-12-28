@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2026-12-28T15:19:20Z",
-  "updated_at_bjt": "2026-12-28 23:19:20",
+  "updated_at_utc": "2026-12-28T16:20:34Z",
+  "updated_at_bjt": "2026-12-29 00:20:34",
   "timezone": "Asia/Shanghai (UTC+8)",
   "counts": {
-    "total": 103,
+    "total": 104,
     "football": 95,
-    "badminton": 6,
+    "badminton": 7,
     "cs2": 2,
     "live": 0
   },
@@ -4380,6 +4380,55 @@
       "start_time_utc": "2027-02-23T02:00:00Z",
       "start_time_bjt": "2027-02-23 10:00",
       "date_bjt": "2027-02-23",
+      "time_bjt": "10:00"
+    },
+    {
+      "id": "bwf-tmt-5966",
+      "category": "badminton",
+      "sub_category": "bwf_tournament",
+      "league": "BWF World Tour Super 1000",
+      "round": "赛期 03/04 - 03/14（开赛后自动更新单场时间）",
+      "title": "全英羽毛球公开赛（All England Open Badminton Championships 2027）",
+      "home": {
+        "name": "全英羽毛球公开赛（All England Open Badminton Championships 2027）",
+        "en": "All England Open Badminton Championships 2027"
+      },
+      "away": {
+        "name": "具体对阵待开赛公布",
+        "en": "TBD"
+      },
+      "venue": "England",
+      "status": "upcoming",
+      "score": null,
+      "highlight": true,
+      "tags": [
+        "赛事预告",
+        "BWF World Tour Super 1000"
+      ],
+      "note": "开赛当日自动拉取各球场具体对阵与直播时间",
+      "watch_links": [
+        {
+          "label": "BWF TV 官方直播 (YouTube)",
+          "url": "https://www.youtube.com/@bwftv/streams"
+        },
+        {
+          "label": "优酷体育（羽毛球）",
+          "url": "https://sports.youku.com/"
+        },
+        {
+          "label": "央视频（羽毛球）",
+          "url": "https://www.yangshipin.cn/"
+        },
+        {
+          "label": "BWF 官方赛程页",
+          "url": "https://bwfworldtour.bwfbadminton.com/tournament/5966/all-england-open-badminton-championships-2027/"
+        }
+      ],
+      "source": "BWF Official",
+      "is_tournament_preview": true,
+      "start_time_utc": "2027-03-04T02:00:00Z",
+      "start_time_bjt": "2027-03-04 10:00",
+      "date_bjt": "2027-03-04",
       "time_bjt": "10:00"
     }
   ]
