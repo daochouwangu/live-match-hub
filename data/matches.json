@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-28T05:21:23Z",
-  "updated_at_bjt": "2026-12-28 13:21:23",
+  "updated_at_utc": "2026-12-28T06:35:22Z",
+  "updated_at_bjt": "2026-12-28 14:35:22",
   "timezone": "Asia/Shanghai (UTC+8)",
   "counts": {
     "total": 108,
@@ -434,7 +434,7 @@
       },
       "venue": "线上/线下赛",
       "status": "live",
-      "score": "0 - 0",
+      "score": "1 - 0",
       "highlight": true,
       "tier": "C",
       "tags": [
@@ -465,10 +465,10 @@
         }
       ],
       "source": "BO3.gg",
-      "start_time_utc": "2026-12-28T05:15:00Z",
-      "start_time_bjt": "2026-12-28 13:15",
+      "start_time_utc": "2026-12-28T05:30:00Z",
+      "start_time_bjt": "2026-12-28 13:30",
       "date_bjt": "2026-12-28",
-      "time_bjt": "13:15"
+      "time_bjt": "13:30"
     },
     {
       "id": "fb-epl-2026-180",
