@@ -1,14 +1,14 @@
 {
-  "updated_at_utc": "2026-12-29T15:20:01Z",
-  "updated_at_bjt": "2026-12-29 23:20:01",
+  "updated_at_utc": "2026-12-29T16:20:15Z",
+  "updated_at_bjt": "2026-12-30 00:20:15",
   "timezone": "Asia/Shanghai (UTC+8)",
   "counts": {
-    "total": 255,
+    "total": 253,
     "football": 241,
     "badminton": 7,
-    "cs2": 7,
+    "cs2": 5,
     "live": 0,
-    "teams": 183
+    "teams": 181
   },
   "sources": {
     "football": "FixtureDownload",
@@ -2614,32 +2614,6 @@
       "logo": "https://files.bo3.gg/uploads/team/200/image/webp-c0636f3fb514c6b3c7dd6a0ddf63be63.webp"
     },
     {
-      "key": "cs2:tao toma",
-      "category": "cs2",
-      "sub_category": "cs2",
-      "league": "CS2",
-      "leagues": [
-        "CS2"
-      ],
-      "name": "tao toma",
-      "en": "tao toma",
-      "aliases": [],
-      "logo": ""
-    },
-    {
-      "key": "cs2:telas",
-      "category": "cs2",
-      "sub_category": "cs2",
-      "league": "CS2",
-      "leagues": [
-        "CS2"
-      ],
-      "name": "Telas",
-      "en": "Telas",
-      "aliases": [],
-      "logo": ""
-    },
-    {
       "key": "cs2:wxm",
       "category": "cs2",
       "sub_category": "cs2",
@@ -4354,120 +4328,6 @@
       "start_time_bjt": "2027-01-03 04:00",
       "date_bjt": "2027-01-03",
       "time_bjt": "04:00"
-    },
-    {
-      "id": "cs2-bo3-136677",
-      "category": "cs2",
-      "sub_category": "tier_b",
-      "league": "RES Showdown 5: South America",
-      "round": "BO3 · B级",
-      "title": "Imperial vs Telas",
-      "home": {
-        "key": "cs2:imperial",
-        "name": "Imperial",
-        "en": "Imperial",
-        "logo": "https://files.bo3.gg/uploads/team/1430/image/webp-c1f2d155d75d6d7f397fb61abb1ce1ad.webp"
-      },
-      "away": {
-        "key": "cs2:telas",
-        "name": "Telas",
-        "en": "Telas",
-        "logo": ""
-      },
-      "venue": "线上/线下赛",
-      "status": "upcoming",
-      "score": null,
-      "highlight": true,
-      "tier": "B",
-      "tags": [
-        "BO3",
-        "B级赛事",
-        "关注战队"
-      ],
-      "watch_links": [
-        {
-          "label": "官方 Kick(EN)",
-          "url": "https://kick.com/rlgcs"
-        },
-        {
-          "label": "BO3.gg 赛事详情",
-          "url": "https://bo3.gg/matches/imperial-vs-telas-02-01-2027"
-        },
-        {
-          "label": "B站 CS2 直播",
-          "url": "https://live.bilibili.com/p/eden/area-tags?parentAreaId=2&areaId=89"
-        },
-        {
-          "label": "虎牙 CS2 直播",
-          "url": "https://www.huya.com/g/862"
-        },
-        {
-          "label": "斗鱼 CS2 直播",
-          "url": "https://www.douyu.com/g_CSGO"
-        }
-      ],
-      "source": "BO3.gg",
-      "start_time_utc": "2027-01-02T21:00:00Z",
-      "start_time_bjt": "2027-01-03 05:00",
-      "date_bjt": "2027-01-03",
-      "time_bjt": "05:00"
-    },
-    {
-      "id": "cs2-bo3-136678",
-      "category": "cs2",
-      "sub_category": "tier_b",
-      "league": "RES Showdown 5: South America",
-      "round": "BO3 · B级",
-      "title": "paiN vs tao toma",
-      "home": {
-        "key": "cs2:pain",
-        "name": "paiN",
-        "en": "paiN",
-        "logo": "https://files.bo3.gg/uploads/team/637/image/bbca8149e4329579128f8ace16cc729c.png"
-      },
-      "away": {
-        "key": "cs2:tao toma",
-        "name": "tao toma",
-        "en": "tao toma",
-        "logo": ""
-      },
-      "venue": "线上/线下赛",
-      "status": "upcoming",
-      "score": null,
-      "highlight": true,
-      "tier": "B",
-      "tags": [
-        "BO3",
-        "B级赛事",
-        "关注战队"
-      ],
-      "watch_links": [
-        {
-          "label": "官方 Kick(EN)",
-          "url": "https://kick.com/rlgcs"
-        },
-        {
-          "label": "BO3.gg 赛事详情",
-          "url": "https://bo3.gg/matches/pain-gaming-vs-tao-toma-03-01-2027"
-        },
-        {
-          "label": "B站 CS2 直播",
-          "url": "https://live.bilibili.com/p/eden/area-tags?parentAreaId=2&areaId=89"
-        },
-        {
-          "label": "虎牙 CS2 直播",
-          "url": "https://www.huya.com/g/862"
-        },
-        {
-          "label": "斗鱼 CS2 直播",
-          "url": "https://www.douyu.com/g_CSGO"
-        }
-      ],
-      "source": "BO3.gg",
-      "start_time_utc": "2027-01-03T00:00:00Z",
-      "start_time_bjt": "2027-01-03 08:00",
-      "date_bjt": "2027-01-03",
-      "time_bjt": "08:00"
     },
     {
       "id": "fb-seriea-2026-165",
