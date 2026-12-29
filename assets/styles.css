@@ -274,6 +274,378 @@ body {
   font-size: 0.8rem;
   color: var(--text-muted);
   margin-right: 4px;
+  white-space: nowrap;
+}
+
+/* 关注球队快捷栏 */
+.followed-teams-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 7px;
+  padding-top: 2px;
+}
+
+.followed-teams-list {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.followed-empty-hint {
+  font-size: 0.78rem;
+  color: var(--text-subtle);
+}
+
+.followed-team-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 3px 6px 3px 7px;
+  border-radius: 999px;
+  border: 1px solid color-mix(in srgb, var(--fav) 40%, var(--border));
+  background: color-mix(in srgb, var(--fav) 10%, var(--surface-2));
+  color: var(--text);
+  font-size: 0.78rem;
+  transition: all 0.15s;
+}
+
+.followed-team-chip.active {
+  border-color: var(--fav);
+  background: color-mix(in srgb, var(--fav) 24%, var(--surface-2));
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--fav) 40%, transparent);
+}
+
+.followed-team-select {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  background: none;
+  border: none;
+  color: inherit;
+  font-size: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 0;
+}
+
+.followed-team-chip .team-logo-wrap,
+.followed-team-chip .team-badge {
+  width: 18px;
+  height: 18px;
+  border-radius: 4px;
+  font-size: 0.58rem;
+}
+
+.followed-team-chip .team-logo {
+  width: 14px;
+  height: 14px;
+}
+
+.followed-team-remove {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  border: none;
+  background: transparent;
+  color: var(--text-muted);
+  cursor: pointer;
+  font-size: 0.72rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.15s, color 0.15s;
+}
+
+.followed-team-remove:hover {
+  background: rgba(239, 68, 68, 0.2);
+  color: var(--live);
+}
+
+.add-team-btn {
+  border: 1px dashed color-mix(in srgb, var(--accent) 55%, var(--border));
+  background: color-mix(in srgb, var(--accent) 10%, transparent);
+  color: var(--accent);
+  padding: 4px 11px;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.15s;
+  white-space: nowrap;
+}
+
+.add-team-btn:hover {
+  background: color-mix(in srgb, var(--accent) 20%, transparent);
+  border-style: solid;
+}
+
+/* 搜索框实时匹配球队建议条 */
+.search-team-suggestions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: var(--surface-2);
+  border: 1px solid color-mix(in srgb, var(--accent) 30%, var(--border));
+}
+
+.search-team-suggestions.hidden {
+  display: none;
+}
+
+.suggestion-label {
+  font-size: 0.76rem;
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+.suggestion-team-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 4px 6px 4px 8px;
+  border-radius: 10px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  font-size: 0.8rem;
+}
+
+.suggestion-team-main {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: none;
+  border: none;
+  color: var(--text);
+  cursor: pointer;
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 0;
+}
+
+.suggestion-team-main:hover {
+  color: var(--accent);
+}
+
+.suggestion-team-meta {
+  font-size: 0.71rem;
+  color: var(--text-subtle);
+  font-weight: 400;
+}
+
+.team-follow-btn {
+  border: 1px solid var(--border);
+  background: var(--surface-2);
+  color: var(--text-muted);
+  border-radius: 7px;
+  padding: 3px 9px;
+  font-size: 0.74rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.15s;
+  white-space: nowrap;
+}
+
+.team-follow-btn:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.team-follow-btn.following {
+  color: var(--fav);
+  border-color: color-mix(in srgb, var(--fav) 55%, transparent);
+  background: rgba(234, 179, 8, 0.14);
+}
+
+/* 比赛卡片中的可点击球队样式 */
+.team-inline.team-actionable {
+  cursor: pointer;
+  padding: 2px 6px;
+  margin: -2px -6px;
+  border-radius: 8px;
+  transition: background 0.15s, color 0.15s;
+}
+
+.team-inline.team-actionable:hover {
+  background: color-mix(in srgb, var(--accent) 14%, transparent);
+  color: var(--accent);
+}
+
+.team-inline.is-followed {
+  color: var(--fav);
+}
+
+.team-inline-star {
+  font-size: 0.78rem;
+  color: var(--fav);
+}
+
+.followed-match-badge {
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 1px 7px;
+  border-radius: 6px;
+  background: rgba(234, 179, 8, 0.15);
+  color: var(--fav);
+}
+
+.active-team-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 14px;
+  border-radius: 12px;
+  background: color-mix(in srgb, var(--accent) 12%, var(--surface));
+  border: 1px solid color-mix(in srgb, var(--accent) 35%, var(--border));
+  margin-bottom: 12px;
+  font-size: 0.85rem;
+}
+
+.active-team-banner-left {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.active-team-banner-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* 球队搜索弹窗 */
+.modal-card.modal-card-wide {
+  max-width: 720px;
+  max-height: 85vh;
+}
+
+.team-modal-search-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.team-modal-search-row input {
+  flex: 1;
+  min-width: 0;
+  padding: 9px 12px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: var(--surface-2);
+  color: var(--text);
+  font-size: 0.88rem;
+  outline: none;
+}
+
+.team-modal-search-row input:focus {
+  border-color: var(--accent);
+}
+
+.team-modal-count {
+  font-size: 0.8rem;
+  color: var(--fav);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.team-league-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.team-modal-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 8px;
+  overflow-y: auto;
+  max-height: 52vh;
+  padding-right: 4px;
+}
+
+.team-picker-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 9px 10px;
+  border-radius: 11px;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  transition: border-color 0.15s, background 0.15s;
+}
+
+.team-picker-card:hover {
+  border-color: color-mix(in srgb, var(--accent) 45%, var(--border));
+  background: var(--surface-hover);
+}
+
+.team-picker-card.following {
+  border-color: color-mix(in srgb, var(--fav) 45%, var(--border));
+  background: color-mix(in srgb, var(--fav) 7%, var(--surface-2));
+}
+
+.team-picker-info {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+  cursor: pointer;
+  flex: 1;
+}
+
+.team-picker-text {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.team-picker-name {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.team-picker-sub {
+  font-size: 0.72rem;
+  color: var(--text-muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.team-pop-header {
+  padding: 6px 10px;
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 3px;
+}
+
+.empty-cta-btn {
+  margin-top: 12px;
+  padding: 7px 14px;
+  border-radius: 999px;
+  border: 1px solid var(--accent);
+  background: color-mix(in srgb, var(--accent) 16%, transparent);
+  color: var(--accent);
+  font-size: 0.84rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.empty-cta-btn:hover {
+  background: color-mix(in srgb, var(--accent) 26%, transparent);
 }
 
 .toolbar-row {
@@ -342,7 +714,7 @@ body {
 }
 
 .search-box input {
-  width: 240px;
+  width: 280px;
   max-width: 100%;
   padding: 7px 12px;
   border-radius: 10px;
@@ -990,5 +1362,14 @@ body {
   .watch-links {
     justify-content: flex-start;
     max-width: none;
+  }
+
+  .team-modal-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .active-team-banner {
+    flex-direction: column;
+    align-items: flex-start;
   }
 }

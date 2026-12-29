@@ -4,11 +4,11 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>观赛时间表 · 足球 / 羽毛球 / CS2（北京时间）</title>
-  <meta name="description" content="聚合英超、欧冠、巴萨皇马、BWF羽毛球与CS2职业赛事直播时间，按中国北京时间顺序显示。" />
+  <meta name="description" content="聚合足球五大联赛（英超/西甲/意甲/德甲/法甲）、欧冠、BWF羽毛球与CS2职业赛事直播时间，支持按球队搜索与关注，按中国北京时间顺序显示。" />
   <meta name="theme-color" content="#0f172a" />
   <link rel="icon" href="./assets/icon.svg" type="image/svg+xml" />
   <link rel="manifest" href="./manifest.json" />
-  <link rel="stylesheet" href="./assets/styles.css" />
+  <link rel="stylesheet" href="./assets/styles.css?v=20261229" />
 </head>
 <body>
   <header class="topbar">
@@ -63,13 +63,25 @@
         </button>
       </div>
 
-      <!-- 足球子分类快捷标签 -->
+      <!-- 足球子分类快捷标签（五大联赛 + 欧冠） -->
       <div class="subfilter-row" id="football-subfilters">
-        <span class="subfilter-label">足球细分：</span>
+        <span class="subfilter-label">足球联赛：</span>
         <button class="chip active" data-sub="all" type="button">全部足球</button>
         <button class="chip" data-sub="epl" type="button">英超</button>
+        <button class="chip" data-sub="laliga" type="button">西甲</button>
+        <button class="chip" data-sub="seriea" type="button">意甲</button>
+        <button class="chip" data-sub="bundesliga" type="button">德甲</button>
+        <button class="chip" data-sub="ligue1" type="button">法甲</button>
         <button class="chip" data-sub="ucl" type="button">欧冠</button>
-        <button class="chip" data-sub="barca_real" type="button">巴萨 &amp; 皇马</button>
+      </div>
+
+      <!-- 关注球队快捷栏 -->
+      <div class="followed-teams-row" id="followed-teams-row">
+        <span class="subfilter-label">关注球队：</span>
+        <div class="followed-teams-list" id="followed-teams-list"></div>
+        <button id="open-team-modal-btn" class="add-team-btn" type="button">
+          ＋ 搜索并关注球队
+        </button>
       </div>
 
       <!-- 时间范围、焦点赛与搜索 -->
@@ -91,12 +103,15 @@
             <input
               type="search"
               id="search-input"
-              placeholder="搜球队 / 选手 / 赛事（如 英超、巴萨、Lynn）"
+              placeholder="搜球队 / 选手 / 赛事（如 阿森纳、皇马、拜仁）"
               autocomplete="off"
             />
           </div>
         </div>
       </div>
+
+      <!-- 搜索时即时匹配的球队快速关注条 -->
+      <div id="search-team-suggestions" class="search-team-suggestions hidden" aria-label="匹配球队"></div>
     </section>
 
     <!-- 数据元信息条 -->
@@ -181,6 +196,50 @@
     </button>
   </div>
 
-  <script src="./assets/app.js"></script>
+  <!-- 搜索并关注球队弹窗 -->
+  <div id="team-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="team-modal-title">
+    <div class="modal-card modal-card-wide">
+      <div class="modal-header">
+        <div>
+          <h2 id="team-modal-title">⭐ 搜索并关注球队</h2>
+          <p class="modal-desc">支持中英文队名与常见绰号（如 巴萨、皇马、枪手、国米、拜仁、大巴黎），关注后联赛与欧冠赛程自动汇入「⭐ 关注」。</p>
+        </div>
+        <button id="team-modal-close-btn" class="icon-btn" type="button" aria-label="关闭">✕</button>
+      </div>
+
+      <div class="team-modal-search-row">
+        <input
+          type="search"
+          id="team-modal-search"
+          placeholder="搜中文名、英文名或简称（如 皇马 / Arsenal / Bayern）"
+          autocomplete="off"
+        />
+        <span class="team-modal-count" id="team-modal-followed-count">已关注 0 支</span>
+      </div>
+
+      <div class="team-league-tabs" id="team-league-tabs" role="group" aria-label="按联赛筛选球队">
+        <button class="chip active" data-league="all" type="button">全部球队</button>
+        <button class="chip" data-league="followed" type="button">⭐ 已关注</button>
+        <button class="chip" data-league="epl" type="button">英超</button>
+        <button class="chip" data-league="laliga" type="button">西甲</button>
+        <button class="chip" data-league="seriea" type="button">意甲</button>
+        <button class="chip" data-league="bundesliga" type="button">德甲</button>
+        <button class="chip" data-league="ligue1" type="button">法甲</button>
+        <button class="chip" data-league="ucl" type="button">欧冠</button>
+        <button class="chip" data-league="cs2" type="button">CS2</button>
+      </div>
+
+      <div id="team-modal-grid" class="team-modal-grid"></div>
+    </div>
+  </div>
+
+  <!-- 比赛卡片点击球队快捷操作浮层 -->
+  <div id="team-action-popover" class="cal-popover hidden" role="menu">
+    <div id="team-pop-title" class="team-pop-header"></div>
+    <button id="team-pop-follow-btn" class="cal-pop-item" type="button" role="menuitem"></button>
+    <button id="team-pop-filter-btn" class="cal-pop-item" type="button" role="menuitem"></button>
+  </div>
+
+  <script src="./assets/app.js?v=20261229"></script>
 </body>
 </html>

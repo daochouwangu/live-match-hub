@@ -2,8 +2,8 @@
 """
 Live Match Hub - 多项目比赛直播赛程采集脚本
 纯 Python 3 标准库实现（零第三方依赖），聚合以下比赛赛程并统一输出 UTC 与中国北京时间（UTC+8）：
-  1. 足球：英超（主力）、欧冠、西甲（巴萨 & 皇马）
-     - 默认免费免 Key 源：FixtureDownload 公开赛程 JSON + ESPN 公开赛程（若可直连则自动增强实时状态）
+  1. 足球：五大联赛（英超、西甲、意甲、德甲、法甲）+ 欧冠
+     - 默认免费免 Key 源：FixtureDownload 公开赛程 JSON
      - 可选免费官方 API 源：FOOTBALL_DATA_API_KEY (football-data.org v4)
   2. 羽毛球：BWF 世界羽联公开赛事日历与每日具体场次时间
      - 默认免费免 Key 源：BWF 官方 extranet JSON API（低频限速抓取，保护目标服务）
@@ -49,9 +49,9 @@ DEFAULT_HEADERS = {
     "Accept-Language": "zh-CN,zh;q=0.9,en;q=0.8",
 }
 
-# 常见足球球队中文名映射（英超 + 西甲巴萨/皇马 + 欧冠主要豪门）
+# 常见足球球队中文名映射（五大联赛全覆盖 + 欧冠参赛队）
 FOOTBALL_TEAM_ZH: dict[str, str] = {
-    # 英超
+    # 英超 (Premier League)
     "Arsenal": "阿森纳",
     "Aston Villa": "阿斯顿维拉",
     "AFC Bournemouth": "伯恩茅斯",
@@ -102,7 +102,7 @@ FOOTBALL_TEAM_ZH: dict[str, str] = {
     "West Ham United": "西汉姆联",
     "Wolves": "狼队",
     "Wolverhampton Wanderers": "狼队",
-    # 西甲重点及巴萨皇马常见对手
+    # 西甲 (La Liga)
     "FC Barcelona": "巴塞罗那",
     "Barcelona": "巴塞罗那",
     "Real Madrid": "皇家马德里",
@@ -128,7 +128,9 @@ FOOTBALL_TEAM_ZH: dict[str, str] = {
     "Getafe CF": "赫塔费",
     "CA Osasuna": "奥萨苏纳",
     "Osasuna": "奥萨苏纳",
+    "Celta": "塞尔塔",
     "RC Celta": "塞尔塔",
+    "RC Celta de Vigo": "塞尔塔",
     "Celta Vigo": "塞尔塔",
     "Rayo Vallecano": "巴列卡诺",
     "RCD Mallorca": "马略卡",
@@ -139,14 +141,77 @@ FOOTBALL_TEAM_ZH: dict[str, str] = {
     "Deportivo Alavés": "阿拉维斯",
     "Alavés": "阿拉维斯",
     "UD Las Palmas": "拉斯帕尔马斯",
+    "Las Palmas": "拉斯帕尔马斯",
     "Real Valladolid": "巴拉多利德",
+    "Real Valladolid CF": "巴拉多利德",
     "CD Leganés": "莱加内斯",
+    "Leganés": "莱加内斯",
     "Levante UD": "莱万特",
+    "Levante": "莱万特",
     "Elche CF": "埃尔切",
+    "Elche": "埃尔切",
     "Málaga CF": "马拉加",
     "Málaga": "马拉加",
+    "R. Racing Club": "桑坦德竞技",
+    "Racing Santander": "桑坦德竞技",
+    "RC Deportivo": "拉科鲁尼亚",
+    "Deportivo La Coruña": "拉科鲁尼亚",
     "Real Oviedo": "奥维耶多",
-    # 欧冠常见豪门及参赛队
+    "Granada CF": "格拉纳达",
+    "Cádiz CF": "加的斯",
+    "UD Almería": "阿尔梅里亚",
+    # 意甲 (Serie A)
+    "Internazionale": "国际米兰",
+    "Inter": "国际米兰",
+    "Inter Milan": "国际米兰",
+    "FC Internazionale Milano": "国际米兰",
+    "AC Milan": "AC米兰",
+    "Milan": "AC米兰",
+    "Juventus": "尤文图斯",
+    "Juventus FC": "尤文图斯",
+    "Atalanta": "亚特兰大",
+    "Atalanta BC": "亚特兰大",
+    "Napoli": "那不勒斯",
+    "SSC Napoli": "那不勒斯",
+    "AS Roma": "罗马",
+    "Roma": "罗马",
+    "Lazio": "拉齐奥",
+    "SS Lazio": "拉齐奥",
+    "Fiorentina": "佛罗伦萨",
+    "ACF Fiorentina": "佛罗伦萨",
+    "Bologna": "博洛尼亚",
+    "Bologna FC 1909": "博洛尼亚",
+    "Torino": "都灵",
+    "Torino FC": "都灵",
+    "Udinese": "乌迪内斯",
+    "Udinese Calcio": "乌迪内斯",
+    "Genoa": "热那亚",
+    "Genoa CFC": "热那亚",
+    "Cagliari": "卡利亚里",
+    "Cagliari Calcio": "卡利亚里",
+    "Parma": "帕尔马",
+    "Parma Calcio 1913": "帕尔马",
+    "Como": "科莫",
+    "Como 1907": "科莫",
+    "Lecce": "莱切",
+    "US Lecce": "莱切",
+    "Monza": "蒙扎",
+    "AC Monza": "蒙扎",
+    "Sassuolo": "萨索洛",
+    "US Sassuolo Calcio": "萨索洛",
+    "Venezia": "威尼斯",
+    "Venezia FC": "威尼斯",
+    "Frosinone": "弗罗西诺内",
+    "Frosinone Calcio": "弗罗西诺内",
+    "Empoli": "恩波利",
+    "Empoli FC": "恩波利",
+    "Hellas Verona": "维罗纳",
+    "Verona": "维罗纳",
+    "Cremonese": "克雷莫纳",
+    "Pisa": "比萨",
+    "Salernitana": "萨勒尼塔纳",
+    "Spezia": "斯佩齐亚",
+    # 德甲 (Bundesliga)
     "Bayern München": "拜仁慕尼黑",
     "Bayern Munich": "拜仁慕尼黑",
     "FC Bayern München": "拜仁慕尼黑",
@@ -159,6 +224,47 @@ FOOTBALL_TEAM_ZH: dict[str, str] = {
     "VfB Stuttgart": "斯图加特",
     "Stuttgart": "斯图加特",
     "Eintracht Frankfurt": "法兰克福",
+    "Frankfurt": "法兰克福",
+    "Sport-Club Freiburg": "弗赖堡",
+    "SC Freiburg": "弗赖堡",
+    "Freiburg": "弗赖堡",
+    "TSG Hoffenheim": "霍芬海姆",
+    "TSG 1899 Hoffenheim": "霍芬海姆",
+    "Hoffenheim": "霍芬海姆",
+    "SV Werder Bremen": "云达不莱梅",
+    "Werder Bremen": "云达不莱梅",
+    "Bremen": "云达不莱梅",
+    "Borussia Mönchengladbach": "门兴格拉德巴赫",
+    "Mönchengladbach": "门兴格拉德巴赫",
+    "1. FC Union Berlin": "柏林联合",
+    "Union Berlin": "柏林联合",
+    "1. FSV Mainz 05": "美因茨",
+    "FSV Mainz 05": "美因茨",
+    "Mainz 05": "美因茨",
+    "Mainz": "美因茨",
+    "FC Augsburg": "奥格斯堡",
+    "Augsburg": "奥格斯堡",
+    "1. FC Köln": "科隆",
+    "FC Köln": "科隆",
+    "Köln": "科隆",
+    "FC Schalke 04": "沙尔克04",
+    "Schalke 04": "沙尔克04",
+    "Hamburger SV": "汉堡",
+    "HSV": "汉堡",
+    "SC Paderborn 07": "帕德博恩",
+    "Paderborn": "帕德博恩",
+    "SV Elversberg": "埃尔弗斯贝格",
+    "Elversberg": "埃尔弗斯贝格",
+    "VfL Wolfsburg": "沃尔夫斯堡",
+    "Wolfsburg": "沃尔夫斯堡",
+    "VfL Bochum": "波鸿",
+    "VfL Bochum 1848": "波鸿",
+    "FC St. Pauli": "圣保利",
+    "1. FC Heidenheim 1846": "海登海姆",
+    "Heidenheim": "海登海姆",
+    "Holstein Kiel": "基尔",
+    "Hertha BSC": "柏林赫塔",
+    # 法甲 (Ligue 1)
     "Paris Saint-Germain": "巴黎圣日耳曼",
     "Paris": "巴黎圣日耳曼",
     "PSG": "巴黎圣日耳曼",
@@ -166,24 +272,46 @@ FOOTBALL_TEAM_ZH: dict[str, str] = {
     "Monaco": "摩纳哥",
     "Lille": "里尔",
     "LOSC Lille": "里尔",
+    "LOSC": "里尔",
     "Lens": "朗斯",
     "RC Lens": "朗斯",
     "Marseille": "马赛",
     "Olympique de Marseille": "马赛",
-    "Inter": "国际米兰",
-    "Inter Milan": "国际米兰",
-    "FC Internazionale Milano": "国际米兰",
-    "AC Milan": "AC米兰",
-    "Milan": "AC米兰",
-    "Juventus": "尤文图斯",
-    "Atalanta": "亚特兰大",
-    "Napoli": "那不勒斯",
-    "SSC Napoli": "那不勒斯",
-    "Bologna": "博洛尼亚",
-    "AS Roma": "罗马",
-    "Roma": "罗马",
-    "Como": "科莫",
-    "Como 1907": "科莫",
+    "Olympique Lyonnais": "里昂",
+    "Lyon": "里昂",
+    "OGC Nice": "尼斯",
+    "Nice": "尼斯",
+    "Stade Rennais FC": "雷恩",
+    "Stade Rennais": "雷恩",
+    "Rennes": "雷恩",
+    "Stade Brestois 29": "布雷斯特",
+    "Brest": "布雷斯特",
+    "RC Strasbourg Alsace": "斯特拉斯堡",
+    "RC Strasbourg": "斯特拉斯堡",
+    "Strasbourg": "斯特拉斯堡",
+    "Toulouse FC": "图卢兹",
+    "Toulouse": "图卢兹",
+    "AJ Auxerre": "欧塞尔",
+    "Auxerre": "欧塞尔",
+    "Angers SCO": "昂热",
+    "Angers": "昂热",
+    "FC Lorient": "洛里昂",
+    "Lorient": "洛里昂",
+    "Havre Athletic Club": "勒阿弗尔",
+    "Le Havre AC": "勒阿弗尔",
+    "Le Havre": "勒阿弗尔",
+    "ESTAC Troyes": "特鲁瓦",
+    "Troyes": "特鲁瓦",
+    "Paris FC": "巴黎FC",
+    "Le Mans FC": "勒芒",
+    "FC Nantes": "南特",
+    "Nantes": "南特",
+    "Stade de Reims": "兰斯",
+    "Reims": "兰斯",
+    "Montpellier HSC": "蒙彼利埃",
+    "AS Saint-Étienne": "圣埃蒂安",
+    "FC Metz": "梅斯",
+    # 欧冠其他常见参赛队
     "Benfica": "本菲卡",
     "SL Benfica": "本菲卡",
     "Sporting CP": "葡萄牙体育",
@@ -214,6 +342,56 @@ FOOTBALL_TEAM_ZH: dict[str, str] = {
     "Sabah": "萨巴赫",
 }
 
+# 足球球队中文简称与绰号别名（用于搜索匹配）
+FOOTBALL_TEAM_ALIASES: dict[str, list[str]] = {
+    "阿森纳": ["枪手", "兵工厂", "ARS"],
+    "利物浦": ["红军", "利村", "LIV"],
+    "曼城": ["蓝月", "曼彻斯特城", "MCI"],
+    "曼联": ["红魔", "曼彻斯特联", "MUN"],
+    "切尔西": ["蓝军", "车子", "CHE"],
+    "热刺": ["托特纳姆", "白百合", "TOT"],
+    "纽卡斯尔联": ["喜鹊", "纽卡", "NEW"],
+    "阿斯顿维拉": ["维拉", "AVL"],
+    "布莱顿": ["海鸥"],
+    "西汉姆联": ["铁锤帮", "西汉姆"],
+    "诺丁汉森林": ["森林"],
+    "巴塞罗那": ["巴萨", "红蓝军团", "FCB", "Barca"],
+    "皇家马德里": ["皇马", "银河战舰", "RMA"],
+    "马德里竞技": ["马竞", "床单军团", "ATM"],
+    "毕尔巴鄂竞技": ["毕巴", "毕尔巴鄂"],
+    "比利亚雷亚尔": ["黄潜", "黄色潜水艇"],
+    "皇家贝蒂斯": ["贝蒂斯"],
+    "皇家社会": ["皇社"],
+    "国际米兰": ["国米", "蓝黑军团", "Inter"],
+    "AC米兰": ["米兰", "红黑军团", "ACM"],
+    "尤文图斯": ["尤文", "斑马军团", "老妇人", "JUV"],
+    "那不勒斯": ["拿波里"],
+    "罗马": ["红狼"],
+    "拉齐奥": ["蓝鹰"],
+    "亚特兰大": ["真蓝黑"],
+    "佛罗伦萨": ["紫百合"],
+    "拜仁慕尼黑": ["拜仁", "南部之星", "FCB", "Bayern"],
+    "多特蒙德": ["多特", "大黄蜂", "BVB"],
+    "勒沃库森": ["药厂", "B04"],
+    "RB莱比锡": ["莱比锡", "红牛"],
+    "门兴格拉德巴赫": ["门兴"],
+    "云达不莱梅": ["不莱梅"],
+    "法兰克福": ["雄鹰"],
+    "巴黎圣日耳曼": ["巴黎", "大巴黎", "PSG"],
+    "马赛": ["OM"],
+    "里昂": ["OL"],
+    "摩纳哥": ["ASM"],
+}
+
+# 五大联赛传统豪门与焦点球队集合（用于焦点赛自动标记）
+FOOTBALL_BIG_CLUBS: set[str] = {
+    "阿森纳", "利物浦", "曼城", "曼联", "切尔西", "热刺",
+    "巴塞罗那", "皇家马德里", "马德里竞技",
+    "国际米兰", "AC米兰", "尤文图斯", "那不勒斯", "罗马",
+    "拜仁慕尼黑", "多特蒙德", "勒沃库森", "RB莱比锡",
+    "巴黎圣日耳曼", "马赛", "摩纳哥", "里昂",
+}
+
 # 足球队徽映射辅助：别名 -> luukhopman/football-logos 常见标准英文名
 FOOTBALL_LOGO_ALIASES: dict[str, str] = {
     "man utd": "manchester united",
@@ -226,7 +404,10 @@ FOOTBALL_LOGO_ALIASES: dict[str, str] = {
     "paris": "paris saint germain",
     "psg": "paris saint germain",
     "inter": "inter milan",
+    "internazionale": "inter milan",
+    "milan": "ac milan",
     "bayern münchen": "bayern munich",
+    "fc bayern münchen": "bayern munich",
     "ipswich": "ipswich town",
     "leeds": "leeds united",
     "brighton": "brighton hove albion",
@@ -235,15 +416,43 @@ FOOTBALL_LOGO_ALIASES: dict[str, str] = {
     "leicester": "leicester city",
     "porto": "fc porto",
     "roma": "as roma",
+    "lazio": "ss lazio",
+    "fiorentina": "acf fiorentina",
+    "napoli": "ssc napoli",
+    "atalanta": "atalanta bc",
     "leipzig": "rb leipzig",
     "stuttgart": "vfb stuttgart",
+    "sport-club freiburg": "sc freiburg",
+    "1. fc köln": "1 fc koln",
+    "1. fsv mainz 05": "1 fsv mainz 05",
+    "1. fc union berlin": "1 fc union berlin",
+    "borussia mönchengladbach": "borussia monchengladbach",
+    "sv werder bremen": "sv werder bremen",
+    "tsg hoffenheim": "tsg 1899 hoffenheim",
     "lens": "rc lens",
     "lille": "losc lille",
+    "havre athletic club": "le havre ac",
+    "rc strasbourg alsace": "rc strasbourg alsace",
+    "stade brestois 29": "stade brestois 29",
+    "stade rennais fc": "stade rennais fc",
+    "estac troyes": "estac troyes",
+    "celta": "celta de vigo",
+    "r. racing club": "racing santander",
+    "rc deportivo": "deportivo de la coruna",
     "como": "como 1907",
     "shakhtar": "shakhtar donetsk",
     "psv": "psv eindhoven",
     "rcd espanyol de barcelona": "rcd espanyol barcelona",
     "real betis": "real betis balompie",
+    "athletic club": "athletic bilbao",
+    "bologna": "bologna fc 1909",
+    "cagliari": "cagliari calcio",
+    "frosinone": "frosinone calcio",
+    "genoa": "genoa cfc",
+    "lecce": "us lecce",
+    "parma": "parma calcio 1913",
+    "udinese": "udinese calcio",
+    "olympique lyonnais": "olympique lyon",
     "slavia praha": "sk slavia prague",
 }
 
@@ -409,18 +618,31 @@ def format_times(dt_utc: datetime) -> dict[str, str]:
     }
 
 
+def canonical_team_key(category: str, name: str) -> str:
+    cleaned = re.sub(r"\s+", " ", (name or "").strip()).lower()
+    if not cleaned or cleaned in ("tbd", "待定"):
+        return ""
+    return f"{category}:{cleaned}"
+
+
 def football_watch_links(sub_category: str, home_zh: str, away_zh: str) -> list[dict[str, str]]:
     query = urllib.parse.quote(f"{home_zh} {away_zh}")
+    league_title_map = {
+        "epl": "英超",
+        "laliga": "西甲",
+        "seriea": "意甲",
+        "bundesliga": "德甲",
+        "ligue1": "法甲",
+        "ucl": "欧冠",
+    }
+    label = league_title_map.get(sub_category, "足球")
     links: list[dict[str, str]] = []
-    if sub_category == "epl":
-        links.append({"label": "咪咕视频（英超）", "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"})
-        links.append({"label": "爱奇艺体育", "url": f"https://sports.iqiyi.com/search?key={query}"})
-    elif sub_category == "ucl":
+    if sub_category == "ucl":
         links.append({"label": "爱奇艺体育（欧冠）", "url": "https://sports.iqiyi.com/"})
         links.append({"label": "咪咕视频", "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"})
         links.append({"label": "央视频", "url": "https://www.yangshipin.cn/"})
     else:
-        links.append({"label": "咪咕视频（西甲）", "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"})
+        links.append({"label": f"咪咕视频（{label}）", "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"})
         links.append({"label": "爱奇艺体育", "url": f"https://sports.iqiyi.com/search?key={query}"})
     return links
 
@@ -444,21 +666,79 @@ def get_football_season_year(now_utc: datetime) -> int:
     return now_utc.year if now_utc.month >= 7 else now_utc.year - 1
 
 
-def fetch_football_fixturedownload(now_utc: datetime, window_past_days: int = 2, window_future_days: int = 21) -> list[dict[str, Any]]:
+def register_team_entry(
+    catalog: dict[str, dict[str, Any]],
+    category: str,
+    sub_category: str,
+    league_label: str,
+    name_zh: str,
+    name_en: str,
+    logo: str = "",
+) -> str:
+    key = canonical_team_key(category, name_zh)
+    if not key:
+        return ""
+    entry = catalog.get(key)
+    aliases = set(FOOTBALL_TEAM_ALIASES.get(name_zh, [])) if category == "football" else set()
+    if name_en and name_en != name_zh:
+        aliases.add(name_en)
+
+    if entry is None:
+        catalog[key] = {
+            "key": key,
+            "category": category,
+            "sub_category": sub_category,
+            "league": league_label,
+            "leagues": [league_label] if league_label else [],
+            "name": name_zh,
+            "en": name_en or name_zh,
+            "aliases": sorted(aliases),
+            "logo": logo or "",
+        }
+    else:
+        # 优先以国内五大联赛作为主联赛标签（而不是欧冠）
+        if entry["sub_category"] == "ucl" and sub_category != "ucl":
+            entry["sub_category"] = sub_category
+            entry["league"] = league_label
+        if league_label and league_label not in entry["leagues"]:
+            entry["leagues"].append(league_label)
+        if not entry["logo"] and logo:
+            entry["logo"] = logo
+        existing_aliases = set(entry.get("aliases") or [])
+        existing_aliases.update(aliases)
+        if entry["en"] and entry["en"] != name_en and name_en:
+            existing_aliases.add(name_en)
+            if len(name_en) > len(entry["en"]):
+                existing_aliases.add(entry["en"])
+                entry["en"] = name_en
+        existing_aliases.discard(entry["name"])
+        existing_aliases.discard(entry["en"])
+        entry["aliases"] = sorted(existing_aliases)
+    return key
+
+
+def fetch_football_fixturedownload(
+    now_utc: datetime,
+    team_catalog: dict[str, dict[str, Any]],
+    window_past_days: int = 2,
+    window_future_days: int = 28,
+) -> list[dict[str, Any]]:
     season = get_football_season_year(now_utc)
     feeds = [
-        ("epl", "英超", f"https://fixturedownload.com/feed/json/epl-{season}", False),
-        ("ucl", "欧冠", f"https://fixturedownload.com/feed/json/champions-league-{season}", False),
-        ("laliga", "西甲 · 巴萨/皇马", f"https://fixturedownload.com/feed/json/la-liga-{season}", True),
+        ("epl", "英超", f"https://fixturedownload.com/feed/json/epl-{season}"),
+        ("laliga", "西甲", f"https://fixturedownload.com/feed/json/la-liga-{season}"),
+        ("seriea", "意甲", f"https://fixturedownload.com/feed/json/serie-a-{season}"),
+        ("bundesliga", "德甲", f"https://fixturedownload.com/feed/json/bundesliga-{season}"),
+        ("ligue1", "法甲", f"https://fixturedownload.com/feed/json/ligue-1-{season}"),
+        ("ucl", "欧冠", f"https://fixturedownload.com/feed/json/champions-league-{season}"),
     ]
 
     start_bound = now_utc - timedelta(days=window_past_days)
     end_bound = now_utc + timedelta(days=window_future_days)
-    # 欧冠赛程间隔有时较长（如冬歇期到1月下旬），适当放宽欧冠和巴萨/皇马的预告窗口
     ucl_end_bound = now_utc + timedelta(days=45)
 
     matches: list[dict[str, Any]] = []
-    for sub_cat, league_label, url, filter_barca_real in feeds:
+    for sub_cat, league_label, url in feeds:
         try:
             log(f"抓取足球数据: {league_label} ({url})")
             raw_list = http_get_json(url)
@@ -470,16 +750,30 @@ def fetch_football_fixturedownload(now_utc: datetime, window_past_days: int = 2,
         if not isinstance(raw_list, list):
             continue
 
-        upper_bound = ucl_end_bound if sub_cat in ("ucl", "laliga") else end_bound
+        # 先登记整个赛季的所有球队，确保休赛期/冬歇期也能搜到并关注任意球队
+        for row in raw_list:
+            for side_field in ("HomeTeam", "AwayTeam"):
+                t_en = (row.get(side_field) or "").strip()
+                if not t_en:
+                    continue
+                t_zh = translate_football_team(t_en)
+                register_team_entry(
+                    team_catalog,
+                    category="football",
+                    sub_category=sub_cat,
+                    league_label=league_label,
+                    name_zh=t_zh,
+                    name_en=t_en,
+                    logo=resolve_football_logo(t_en),
+                )
+
+        upper_bound = ucl_end_bound if sub_cat == "ucl" else end_bound
         kept = 0
         for row in raw_list:
             date_str = row.get("DateUtc")
             home_en = (row.get("HomeTeam") or "").strip()
             away_en = (row.get("AwayTeam") or "").strip()
             if not date_str or not home_en or not away_en:
-                continue
-
-            if filter_barca_real and not (is_barca_or_real(home_en) or is_barca_or_real(away_en)):
                 continue
 
             try:
@@ -492,6 +786,8 @@ def fetch_football_fixturedownload(now_utc: datetime, window_past_days: int = 2,
 
             home_zh = translate_football_team(home_en)
             away_zh = translate_football_team(away_en)
+            home_key = canonical_team_key("football", home_zh)
+            away_key = canonical_team_key("football", away_zh)
             h_score = row.get("HomeTeamScore")
             a_score = row.get("AwayTeamScore")
             status = determine_football_status(dt_utc, h_score, a_score, now_utc)
@@ -501,17 +797,15 @@ def fetch_football_fixturedownload(now_utc: datetime, window_past_days: int = 2,
             round_label = f"第 {round_num} 轮" if round_num else ""
             highlight = (
                 sub_cat == "ucl"
-                or is_barca_or_real(home_en)
-                or is_barca_or_real(away_en)
-                or any(big in f"{home_en} {away_en}" for big in ("Arsenal", "Liverpool", "Man City", "Manchester City", "Chelsea", "Man Utd", "Manchester United", "Spurs", "Tottenham"))
+                or (home_zh in FOOTBALL_BIG_CLUBS)
+                or (away_zh in FOOTBALL_BIG_CLUBS)
             )
 
             tags = [league_label]
-            if is_barca_or_real(home_en) or is_barca_or_real(away_en):
-                if "Barcelona" in f"{home_en} {away_en}":
-                    tags.append("巴萨")
-                if "Real Madrid" in f"{home_en} {away_en}":
-                    tags.append("皇马")
+            for tz in (home_zh, away_zh):
+                for alias in FOOTBALL_TEAM_ALIASES.get(tz, [])[:2]:
+                    if alias not in tags:
+                        tags.append(alias)
 
             times = format_times(dt_utc)
             matches.append({
@@ -521,8 +815,8 @@ def fetch_football_fixturedownload(now_utc: datetime, window_past_days: int = 2,
                 "league": league_label,
                 "round": round_label,
                 "title": f"{home_zh} vs {away_zh}",
-                "home": {"name": home_zh, "en": home_en, "logo": resolve_football_logo(home_en)},
-                "away": {"name": away_zh, "en": away_en, "logo": resolve_football_logo(away_en)},
+                "home": {"key": home_key, "name": home_zh, "en": home_en, "logo": resolve_football_logo(home_en)},
+                "away": {"key": away_key, "name": away_zh, "en": away_en, "logo": resolve_football_logo(away_en)},
                 "venue": row.get("Location") or "",
                 "status": status,
                 "score": score_str,
@@ -538,16 +832,23 @@ def fetch_football_fixturedownload(now_utc: datetime, window_past_days: int = 2,
     return matches
 
 
-def fetch_football_data_org(api_key: str, now_utc: datetime) -> list[dict[str, Any]]:
+def fetch_football_data_org(
+    api_key: str,
+    now_utc: datetime,
+    team_catalog: dict[str, dict[str, Any]],
+) -> list[dict[str, Any]]:
     """可选官方免费 API: football-data.org v4（若配置 FOOTBALL_DATA_API_KEY 环境变量则启用）"""
     if not api_key:
         return []
     date_from = (now_utc - timedelta(days=2)).strftime("%Y-%m-%d")
-    date_to = (now_utc + timedelta(days=21)).strftime("%Y-%m-%d")
+    date_to = (now_utc + timedelta(days=28)).strftime("%Y-%m-%d")
     comps = [
-        ("epl", "英超", "PL", False),
-        ("ucl", "欧冠", "CL", False),
-        ("laliga", "西甲 · 巴萨/皇马", "PD", True),
+        ("epl", "英超", "PL"),
+        ("laliga", "西甲", "PD"),
+        ("seriea", "意甲", "SA"),
+        ("bundesliga", "德甲", "BL1"),
+        ("ligue1", "法甲", "FL1"),
+        ("ucl", "欧冠", "CL"),
     ]
     status_map = {
         "IN_PLAY": "live",
@@ -558,7 +859,7 @@ def fetch_football_data_org(api_key: str, now_utc: datetime) -> list[dict[str, A
         "TIMED": "upcoming",
     }
     matches: list[dict[str, Any]] = []
-    for sub_cat, league_label, code, filter_barca_real in comps:
+    for sub_cat, league_label, code in comps:
         url = f"https://api.football-data.org/v4/competitions/{code}/matches?dateFrom={date_from}&dateTo={date_to}"
         try:
             log(f"抓取 football-data.org: {league_label}")
@@ -573,8 +874,6 @@ def fetch_football_data_org(api_key: str, now_utc: datetime) -> list[dict[str, A
             away_en = (m.get("awayTeam", {}).get("shortName") or m.get("awayTeam", {}).get("name") or "").strip()
             if not home_en or not away_en:
                 continue
-            if filter_barca_real and not (is_barca_or_real(home_en) or is_barca_or_real(away_en)):
-                continue
             utc_str = m.get("utcDate")
             if not utc_str:
                 continue
@@ -585,17 +884,27 @@ def fetch_football_data_org(api_key: str, now_utc: datetime) -> list[dict[str, A
 
             home_zh = translate_football_team(home_en)
             away_zh = translate_football_team(away_en)
+            home_logo = m.get("homeTeam", {}).get("crest", "") or resolve_football_logo(home_en)
+            away_logo = m.get("awayTeam", {}).get("crest", "") or resolve_football_logo(away_en)
+            home_key = register_team_entry(team_catalog, "football", sub_cat, league_label, home_zh, home_en, home_logo)
+            away_key = register_team_entry(team_catalog, "football", sub_cat, league_label, away_zh, away_en, away_logo)
+
             ft = m.get("score", {}).get("fullTime", {})
             h_s, a_s = ft.get("home"), ft.get("away")
             score_str = f"{h_s} - {a_s}" if (h_s is not None and a_s is not None) else None
             status = status_map.get(m.get("status", ""), "upcoming")
             matchday = m.get("matchday")
 
+            highlight = (
+                sub_cat == "ucl"
+                or (home_zh in FOOTBALL_BIG_CLUBS)
+                or (away_zh in FOOTBALL_BIG_CLUBS)
+            )
             tags = [league_label]
-            if "barcelona" in f"{home_en} {away_en}".lower():
-                tags.append("巴萨")
-            if "real madrid" in f"{home_en} {away_en}".lower():
-                tags.append("皇马")
+            for tz in (home_zh, away_zh):
+                for alias in FOOTBALL_TEAM_ALIASES.get(tz, [])[:2]:
+                    if alias not in tags:
+                        tags.append(alias)
 
             matches.append({
                 "id": f"fb-fd-{m.get('id')}",
@@ -604,12 +913,12 @@ def fetch_football_data_org(api_key: str, now_utc: datetime) -> list[dict[str, A
                 "league": league_label,
                 "round": f"第 {matchday} 轮" if matchday else "",
                 "title": f"{home_zh} vs {away_zh}",
-                "home": {"name": home_zh, "en": home_en, "logo": m.get("homeTeam", {}).get("crest", "")},
-                "away": {"name": away_zh, "en": away_en, "logo": m.get("awayTeam", {}).get("crest", "")},
+                "home": {"key": home_key, "name": home_zh, "en": home_en, "logo": home_logo},
+                "away": {"key": away_key, "name": away_zh, "en": away_en, "logo": away_logo},
                 "venue": "",
                 "status": status,
                 "score": score_str,
-                "highlight": True,
+                "highlight": highlight,
                 "tags": tags,
                 "watch_links": football_watch_links(sub_cat, home_zh, away_zh),
                 "source": "football-data.org",
@@ -1059,8 +1368,8 @@ def fetch_cs2_bo3(now_utc: datetime) -> list[dict[str, Any]]:
             "league": tmt_name,
             "round": f"{bo_label}" + (f" · {tier}级" if tier else ""),
             "title": f"{t1_name} vs {t2_name}",
-            "home": {"name": t1_name, "en": t1_name, "logo": t1.get("image_url") or ""},
-            "away": {"name": t2_name, "en": t2_name, "logo": t2.get("image_url") or ""},
+            "home": {"key": canonical_team_key("cs2", t1_name), "name": t1_name, "en": t1_name, "logo": t1.get("image_url") or ""},
+            "away": {"key": canonical_team_key("cs2", t2_name), "name": t2_name, "en": t2_name, "logo": t2.get("image_url") or ""},
             "venue": "线上/线下赛",
             "status": status,
             "score": score_str,
@@ -1148,8 +1457,8 @@ def fetch_cs2_pandascore(token: str, now_utc: datetime) -> list[dict[str, Any]]:
                 "league": full_league,
                 "round": f"{bo_label}" + (f" · {tier}级" if tier else ""),
                 "title": f"{t1_name} vs {t2_name}",
-                "home": {"name": t1_name, "en": t1_name, "logo": t1.get("image_url") or ""},
-                "away": {"name": t2_name, "en": t2_name, "logo": t2.get("image_url") or ""},
+                "home": {"key": canonical_team_key("cs2", t1_name), "name": t1_name, "en": t1_name, "logo": t1.get("image_url") or ""},
+                "away": {"key": canonical_team_key("cs2", t2_name), "name": t2_name, "en": t2_name, "logo": t2.get("image_url") or ""},
                 "venue": "线上/线下赛",
                 "status": status,
                 "score": score_str,
@@ -1207,7 +1516,7 @@ def write_ics_subscription_feeds(all_matches: list[dict[str, Any]], now_utc: dat
     stamp = now_utc.strftime("%Y%m%dT%H%M%SZ")
     feeds = [
         ("calendar.ics", "观赛时间表 · 全部赛程", all_matches),
-        ("calendar-football.ics", "观赛时间表 · 足球（英超/欧冠/巴萨皇马）", [m for m in all_matches if m.get("category") == "football"]),
+        ("calendar-football.ics", "观赛时间表 · 足球（五大联赛 / 欧冠）", [m for m in all_matches if m.get("category") == "football"]),
         ("calendar-badminton.ics", "观赛时间表 · 羽毛球（BWF）", [m for m in all_matches if m.get("category") == "badminton"]),
         ("calendar-cs2.ics", "观赛时间表 · CS2 赛事", [m for m in all_matches if m.get("category") == "cs2"]),
     ]
@@ -1267,16 +1576,20 @@ def main() -> int:
 
     fd_key = os.environ.get("FOOTBALL_DATA_API_KEY", "").strip()
     ps_token = os.environ.get("PANDASCORE_API_TOKEN", "").strip()
+    team_catalog: dict[str, dict[str, Any]] = {}
 
-    # 1. 足球
-    football_matches = fetch_football_data_org(fd_key, now_utc) if fd_key else []
+    # 1. 足球（五大联赛 + 欧冠）
+    football_matches = fetch_football_data_org(fd_key, now_utc, team_catalog) if fd_key else []
     if not football_matches:
-        football_matches = fetch_football_fixturedownload(now_utc)
+        football_matches = fetch_football_fixturedownload(now_utc, team_catalog)
     if not football_matches:
         # 容错降级：保留上次有效缓存，防止上游临时波动导致页面变空
         football_matches = [m for m in prev_matches if m.get("category") == "football"]
         if football_matches:
             log("足球源暂不可用，沿用上次缓存")
+        for t in prev_cache.get("teams", []):
+            if isinstance(t, dict) and t.get("key") and t.get("category") == "football":
+                team_catalog.setdefault(t["key"], t)
 
     # 2. 羽毛球
     badminton_matches = fetch_badminton_bwf(now_utc)
@@ -1299,10 +1612,43 @@ def main() -> int:
         if cs2_matches:
             log("CS2 源暂无符合条件的新赛程，沿用上次过滤后的缓存")
 
+    for cm in cs2_matches:
+        for side in ("home", "away"):
+            t = cm.get(side) or {}
+            t_name = (t.get("name") or "").strip()
+            if t_name and t_name.lower() not in ("tbd", "待定"):
+                register_team_entry(
+                    team_catalog,
+                    category="cs2",
+                    sub_category="cs2",
+                    league_label="CS2",
+                    name_zh=t_name,
+                    name_en=t.get("en") or t_name,
+                    logo=t.get("logo") or "",
+                )
+
     all_matches = deduplicate_matches(football_matches + badminton_matches + cs2_matches)
 
     # 严格按中国北京时间（UTC 时间戳升序）排序
     all_matches.sort(key=lambda m: (m.get("start_time_utc", "9999"), m.get("category", ""), m.get("title", "")))
+
+    league_sort_order = {
+        "epl": 0,
+        "laliga": 1,
+        "seriea": 2,
+        "bundesliga": 3,
+        "ligue1": 4,
+        "ucl": 5,
+        "cs2": 6,
+    }
+    teams_list = sorted(
+        team_catalog.values(),
+        key=lambda t: (
+            league_sort_order.get(t.get("sub_category", ""), 99),
+            0 if t.get("name") in FOOTBALL_BIG_CLUBS else 1,
+            t.get("en", "").lower(),
+        ),
+    )
 
     counts = {
         "total": len(all_matches),
@@ -1310,6 +1656,7 @@ def main() -> int:
         "badminton": sum(1 for m in all_matches if m.get("category") == "badminton"),
         "cs2": sum(1 for m in all_matches if m.get("category") == "cs2"),
         "live": sum(1 for m in all_matches if m.get("status") == "live"),
+        "teams": len(teams_list),
     }
 
     payload = {
@@ -1322,6 +1669,7 @@ def main() -> int:
             "badminton": "BWF Official API",
             "cs2": "PandaScore + BO3.gg" if ps_token else "BO3.gg",
         },
+        "teams": teams_list,
         "matches": all_matches,
     }
 
