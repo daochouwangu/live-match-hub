@@ -1,14 +1,14 @@
 {
-  "updated_at_utc": "2026-12-29T16:20:15Z",
-  "updated_at_bjt": "2026-12-30 00:20:15",
+  "updated_at_utc": "2026-12-29T17:19:20Z",
+  "updated_at_bjt": "2026-12-30 01:19:20",
   "timezone": "Asia/Shanghai (UTC+8)",
   "counts": {
-    "total": 253,
-    "football": 241,
+    "total": 254,
+    "football": 240,
     "badminton": 7,
-    "cs2": 5,
+    "cs2": 7,
     "live": 0,
-    "teams": 181
+    "teams": 183
   },
   "sources": {
     "football": "FixtureDownload",
@@ -2432,6 +2432,19 @@
       "logo": "https://files.bo3.gg/uploads/team/24956/image/webp-faa4b489f27e86c29c5d66ca95c14082.webp"
     },
     {
+      "key": "cs2:dkr",
+      "category": "cs2",
+      "sub_category": "cs2",
+      "league": "CS2",
+      "leagues": [
+        "CS2"
+      ],
+      "name": "DKR",
+      "en": "DKR",
+      "aliases": [],
+      "logo": ""
+    },
+    {
       "key": "cs2:envy",
       "category": "cs2",
       "sub_category": "cs2",
@@ -2614,6 +2627,19 @@
       "logo": "https://files.bo3.gg/uploads/team/200/image/webp-c0636f3fb514c6b3c7dd6a0ddf63be63.webp"
     },
     {
+      "key": "cs2:telas",
+      "category": "cs2",
+      "sub_category": "cs2",
+      "league": "CS2",
+      "leagues": [
+        "CS2"
+      ],
+      "name": "Telas",
+      "en": "Telas",
+      "aliases": [],
+      "logo": ""
+    },
+    {
       "key": "cs2:wxm",
       "category": "cs2",
       "sub_category": "cs2",
@@ -2628,51 +2654,6 @@
     }
   ],
   "matches": [
-    {
-      "id": "fb-epl-2026-168",
-      "category": "football",
-      "sub_category": "epl",
-      "league": "英超",
-      "round": "第 17 轮",
-      "title": "曼联 vs 诺丁汉森林",
-      "home": {
-        "key": "football:曼联",
-        "name": "曼联",
-        "en": "Man Utd",
-        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Manchester%20United.png"
-      },
-      "away": {
-        "key": "football:诺丁汉森林",
-        "name": "诺丁汉森林",
-        "en": "Nott'm Forest",
-        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Nottingham%20Forest.png"
-      },
-      "venue": "Old Trafford",
-      "status": "finished",
-      "score": "2 - 0",
-      "highlight": true,
-      "tags": [
-        "英超",
-        "红魔",
-        "曼彻斯特联",
-        "森林"
-      ],
-      "watch_links": [
-        {
-          "label": "咪咕视频（英超）",
-          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
-        },
-        {
-          "label": "爱奇艺体育",
-          "url": "https://sports.iqiyi.com/search?key=%E6%9B%BC%E8%81%94%20%E8%AF%BA%E4%B8%81%E6%B1%89%E6%A3%AE%E6%9E%97"
-        }
-      ],
-      "source": "FixtureDownload",
-      "start_time_utc": "2026-12-27T16:30:00Z",
-      "start_time_bjt": "2026-12-28 00:30",
-      "date_bjt": "2026-12-28",
-      "time_bjt": "00:30"
-    },
     {
       "id": "fb-epl-2026-163",
       "category": "football",
@@ -4328,6 +4309,120 @@
       "start_time_bjt": "2027-01-03 04:00",
       "date_bjt": "2027-01-03",
       "time_bjt": "04:00"
+    },
+    {
+      "id": "cs2-bo3-136766",
+      "category": "cs2",
+      "sub_category": "tier_b",
+      "league": "RES Showdown 5: South America",
+      "round": "BO3 · B级",
+      "title": "Imperial vs DKR",
+      "home": {
+        "key": "cs2:imperial",
+        "name": "Imperial",
+        "en": "Imperial",
+        "logo": "https://files.bo3.gg/uploads/team/1430/image/webp-c1f2d155d75d6d7f397fb61abb1ce1ad.webp"
+      },
+      "away": {
+        "key": "cs2:dkr",
+        "name": "DKR",
+        "en": "DKR",
+        "logo": ""
+      },
+      "venue": "线上/线下赛",
+      "status": "upcoming",
+      "score": null,
+      "highlight": true,
+      "tier": "B",
+      "tags": [
+        "BO3",
+        "B级赛事",
+        "关注战队"
+      ],
+      "watch_links": [
+        {
+          "label": "官方 Kick(EN)",
+          "url": "https://kick.com/rlgcs"
+        },
+        {
+          "label": "BO3.gg 赛事详情",
+          "url": "https://bo3.gg/matches/imperial-vs-dkr-02-01-2027"
+        },
+        {
+          "label": "B站 CS2 直播",
+          "url": "https://live.bilibili.com/p/eden/area-tags?parentAreaId=2&areaId=89"
+        },
+        {
+          "label": "虎牙 CS2 直播",
+          "url": "https://www.huya.com/g/862"
+        },
+        {
+          "label": "斗鱼 CS2 直播",
+          "url": "https://www.douyu.com/g_CSGO"
+        }
+      ],
+      "source": "BO3.gg",
+      "start_time_utc": "2027-01-02T21:00:00Z",
+      "start_time_bjt": "2027-01-03 05:00",
+      "date_bjt": "2027-01-03",
+      "time_bjt": "05:00"
+    },
+    {
+      "id": "cs2-bo3-136767",
+      "category": "cs2",
+      "sub_category": "tier_b",
+      "league": "RES Showdown 5: South America",
+      "round": "BO3 · B级",
+      "title": "paiN vs Telas",
+      "home": {
+        "key": "cs2:pain",
+        "name": "paiN",
+        "en": "paiN",
+        "logo": "https://files.bo3.gg/uploads/team/637/image/bbca8149e4329579128f8ace16cc729c.png"
+      },
+      "away": {
+        "key": "cs2:telas",
+        "name": "Telas",
+        "en": "Telas",
+        "logo": ""
+      },
+      "venue": "线上/线下赛",
+      "status": "upcoming",
+      "score": null,
+      "highlight": true,
+      "tier": "B",
+      "tags": [
+        "BO3",
+        "B级赛事",
+        "关注战队"
+      ],
+      "watch_links": [
+        {
+          "label": "官方 Kick(EN)",
+          "url": "https://kick.com/rlgcs"
+        },
+        {
+          "label": "BO3.gg 赛事详情",
+          "url": "https://bo3.gg/matches/pain-gaming-vs-telas-03-01-2027"
+        },
+        {
+          "label": "B站 CS2 直播",
+          "url": "https://live.bilibili.com/p/eden/area-tags?parentAreaId=2&areaId=89"
+        },
+        {
+          "label": "虎牙 CS2 直播",
+          "url": "https://www.huya.com/g/862"
+        },
+        {
+          "label": "斗鱼 CS2 直播",
+          "url": "https://www.douyu.com/g_CSGO"
+        }
+      ],
+      "source": "BO3.gg",
+      "start_time_utc": "2027-01-03T00:00:00Z",
+      "start_time_bjt": "2027-01-03 08:00",
+      "date_bjt": "2027-01-03",
+      "time_bjt": "08:00"
     },
     {
       "id": "fb-seriea-2026-165",
