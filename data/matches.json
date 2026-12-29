@@ -1,14 +1,14 @@
 {
-  "updated_at_utc": "2026-12-29T10:32:51Z",
-  "updated_at_bjt": "2026-12-29 18:32:51",
+  "updated_at_utc": "2026-12-29T11:19:06Z",
+  "updated_at_bjt": "2026-12-29 19:19:06",
   "timezone": "Asia/Shanghai (UTC+8)",
   "counts": {
-    "total": 255,
+    "total": 256,
     "football": 242,
     "badminton": 7,
-    "cs2": 6,
+    "cs2": 7,
     "live": 0,
-    "teams": 181
+    "teams": 183
   },
   "sources": {
     "football": "FixtureDownload",
@@ -2484,6 +2484,19 @@
       "logo": "https://files.bo3.gg/uploads/team/19186/image/webp-6aedbd6f8fdc86d26052f90540031e1e.webp"
     },
     {
+      "key": "cs2:invicta",
+      "category": "cs2",
+      "sub_category": "cs2",
+      "league": "CS2",
+      "leagues": [
+        "CS2"
+      ],
+      "name": "Invicta",
+      "en": "Invicta",
+      "aliases": [],
+      "logo": "https://files.bo3.gg/uploads/team/22420/image/webp-ece84484b8a5e39baca5dc4f2abb68ae.webp"
+    },
+    {
       "key": "cs2:johnny speeds",
       "category": "cs2",
       "sub_category": "cs2",
@@ -2547,6 +2560,19 @@
       "en": "magic",
       "aliases": [],
       "logo": "https://files.bo3.gg/uploads/team/22218/image/webp-239b86baa849b6da4911c1df5e5a3220.webp"
+    },
+    {
+      "key": "cs2:navi junior",
+      "category": "cs2",
+      "sub_category": "cs2",
+      "league": "CS2",
+      "leagues": [
+        "CS2"
+      ],
+      "name": "NAVI Junior",
+      "en": "NAVI Junior",
+      "aliases": [],
+      "logo": "https://files.bo3.gg/uploads/team/441/image/webp-91be076c66cbe9d95969449a910b6830.webp"
     },
     {
       "key": "cs2:nemesis",
@@ -5181,6 +5207,63 @@
       "start_time_bjt": "2027-01-04 04:00",
       "date_bjt": "2027-01-04",
       "time_bjt": "04:00"
+    },
+    {
+      "id": "cs2-bo3-136746",
+      "category": "cs2",
+      "sub_category": "tier_c",
+      "league": "European Pro League Series 8",
+      "round": "BO3 · C级",
+      "title": "Invicta vs NAVI Junior",
+      "home": {
+        "key": "cs2:invicta",
+        "name": "Invicta",
+        "en": "Invicta",
+        "logo": "https://files.bo3.gg/uploads/team/22420/image/webp-ece84484b8a5e39baca5dc4f2abb68ae.webp"
+      },
+      "away": {
+        "key": "cs2:navi junior",
+        "name": "NAVI Junior",
+        "en": "NAVI Junior",
+        "logo": "https://files.bo3.gg/uploads/team/441/image/webp-91be076c66cbe9d95969449a910b6830.webp"
+      },
+      "venue": "线上/线下赛",
+      "status": "upcoming",
+      "score": null,
+      "highlight": true,
+      "tier": "C",
+      "tags": [
+        "BO3",
+        "C级赛事",
+        "关注战队"
+      ],
+      "watch_links": [
+        {
+          "label": "BO3.gg 赛事详情",
+          "url": "https://bo3.gg/matches/invicta-dk-vs-natus-vincere-junior-04-01-2027"
+        },
+        {
+          "label": "B站 CS2 直播",
+          "url": "https://live.bilibili.com/p/eden/area-tags?parentAreaId=2&areaId=89"
+        },
+        {
+          "label": "虎牙 CS2 直播",
+          "url": "https://www.huya.com/g/862"
+        },
+        {
+          "label": "斗鱼 CS2 直播",
+          "url": "https://www.douyu.com/g_CSGO"
+        },
+        {
+          "label": "HLTV 赛程",
+          "url": "https://www.hltv.org/matches"
+        }
+      ],
+      "source": "BO3.gg",
+      "start_time_utc": "2027-01-04T14:00:00Z",
+      "start_time_bjt": "2027-01-04 22:00",
+      "date_bjt": "2027-01-04",
+      "time_bjt": "22:00"
     },
     {
       "id": "fb-laliga-2026-171",
