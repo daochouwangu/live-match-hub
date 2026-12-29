@@ -1,13 +1,13 @@
 {
-  "updated_at_utc": "2026-12-29T04:30:34Z",
-  "updated_at_bjt": "2026-12-29 12:30:34",
+  "updated_at_utc": "2026-12-29T05:27:54Z",
+  "updated_at_bjt": "2026-12-29 13:27:54",
   "timezone": "Asia/Shanghai (UTC+8)",
   "counts": {
     "total": 103,
     "football": 94,
     "badminton": 7,
     "cs2": 2,
-    "live": 1
+    "live": 0
   },
   "sources": {
     "football": "FixtureDownload",
@@ -136,61 +136,6 @@
       "time_bjt": "03:00"
     },
     {
-      "id": "cs2-bo3-135925",
-      "category": "cs2",
-      "sub_category": "tier_c",
-      "league": "VOID Masters 2026",
-      "round": "BO3 · C级",
-      "title": "Lynn Vision vs 5star",
-      "home": {
-        "name": "Lynn Vision",
-        "en": "Lynn Vision",
-        "logo": "https://files.bo3.gg/uploads/team/476/image/webp-dc07b6696fe9fa7c009eea7649fe1985.webp"
-      },
-      "away": {
-        "name": "5star",
-        "en": "5star",
-        "logo": "https://files.bo3.gg/uploads/team/23051/image/webp-b86177778e1d3054497e474ce64312bd.webp"
-      },
-      "venue": "线上/线下赛",
-      "status": "live",
-      "score": "0 - 1",
-      "highlight": true,
-      "tier": "C",
-      "tags": [
-        "BO3",
-        "C级赛事",
-        "关注战队"
-      ],
-      "watch_links": [
-        {
-          "label": "官方 Twitch(EN)",
-          "url": "https://www.twitch.tv/trottah"
-        },
-        {
-          "label": "Kick(EN)",
-          "url": "https://kick.com/trottah"
-        },
-        {
-          "label": "Twitch(EN)",
-          "url": "https://www.twitch.tv/vanfantv"
-        },
-        {
-          "label": "BO3.gg 赛事详情",
-          "url": "https://bo3.gg/matches/5star-esports-vs-lynn-vision-29-12-2026"
-        },
-        {
-          "label": "B站 CS2 直播",
-          "url": "https://live.bilibili.com/p/eden/area-tags?parentAreaId=2&areaId=89"
-        }
-      ],
-      "source": "BO3.gg",
-      "start_time_utc": "2026-12-29T03:00:00Z",
-      "start_time_bjt": "2026-12-29 11:00",
-      "date_bjt": "2026-12-29",
-      "time_bjt": "11:00"
-    },
-    {
       "id": "fb-epl-2026-180",
       "category": "football",
       "sub_category": "epl",
@@ -309,6 +254,61 @@
       "start_time_bjt": "2026-12-30 04:15",
       "date_bjt": "2026-12-30",
       "time_bjt": "04:15"
+    },
+    {
+      "id": "cs2-bo3-135927",
+      "category": "cs2",
+      "sub_category": "tier_c",
+      "league": "VOID Masters 2026",
+      "round": "BO3 · C级",
+      "title": "Lynn Vision vs TBD",
+      "home": {
+        "name": "Lynn Vision",
+        "en": "Lynn Vision",
+        "logo": "https://files.bo3.gg/uploads/team/476/image/webp-dc07b6696fe9fa7c009eea7649fe1985.webp"
+      },
+      "away": {
+        "name": "TBD",
+        "en": "TBD",
+        "logo": ""
+      },
+      "venue": "线上/线下赛",
+      "status": "upcoming",
+      "score": null,
+      "highlight": true,
+      "tier": "C",
+      "tags": [
+        "BO3",
+        "C级赛事",
+        "关注战队"
+      ],
+      "watch_links": [
+        {
+          "label": "BO3.gg 赛事详情",
+          "url": "https://bo3.gg/matches/lynn-vision-vs-25bb8fecd9-30-12-2026"
+        },
+        {
+          "label": "B站 CS2 直播",
+          "url": "https://live.bilibili.com/p/eden/area-tags?parentAreaId=2&areaId=89"
+        },
+        {
+          "label": "虎牙 CS2 直播",
+          "url": "https://www.huya.com/g/862"
+        },
+        {
+          "label": "斗鱼 CS2 直播",
+          "url": "https://www.douyu.com/g_CSGO"
+        },
+        {
+          "label": "HLTV 赛程",
+          "url": "https://www.hltv.org/matches"
+        }
+      ],
+      "source": "BO3.gg",
+      "start_time_utc": "2026-12-30T03:00:00Z",
+      "start_time_bjt": "2026-12-30 11:00",
+      "date_bjt": "2026-12-30",
+      "time_bjt": "11:00"
     },
     {
       "id": "fb-epl-2026-175",
