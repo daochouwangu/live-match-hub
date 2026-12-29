@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-29T17:19:20Z",
-  "updated_at_bjt": "2026-12-30 01:19:20",
+  "updated_at_utc": "2026-12-29T18:22:25Z",
+  "updated_at_bjt": "2026-12-30 02:22:25",
   "timezone": "Asia/Shanghai (UTC+8)",
   "counts": {
     "total": 254,
@@ -2442,7 +2442,7 @@
       "name": "DKR",
       "en": "DKR",
       "aliases": [],
-      "logo": ""
+      "logo": "https://files.bo3.gg/uploads/team/26093/image/webp-541f1c49fc4d9423044f95d7966eb02a.webp"
     },
     {
       "key": "cs2:envy",
@@ -2860,24 +2860,24 @@
       ],
       "watch_links": [
         {
+          "label": "官方 Twitch(EN)",
+          "url": "https://www.twitch.tv/trottah"
+        },
+        {
+          "label": "Kick(EN)",
+          "url": "https://kick.com/trottah"
+        },
+        {
+          "label": "Twitch(EN)",
+          "url": "https://www.twitch.tv/vanfantv"
+        },
+        {
           "label": "BO3.gg 赛事详情",
           "url": "https://bo3.gg/matches/lynn-vision-vs-wept-xyloid-melancholy-30-12-2026"
         },
         {
           "label": "B站 CS2 直播",
           "url": "https://live.bilibili.com/p/eden/area-tags?parentAreaId=2&areaId=89"
-        },
-        {
-          "label": "虎牙 CS2 直播",
-          "url": "https://www.huya.com/g/862"
-        },
-        {
-          "label": "斗鱼 CS2 直播",
-          "url": "https://www.douyu.com/g_CSGO"
-        },
-        {
-          "label": "HLTV 赛程",
-          "url": "https://www.hltv.org/matches"
         }
       ],
       "source": "BO3.gg",
@@ -4327,7 +4327,7 @@
         "key": "cs2:dkr",
         "name": "DKR",
         "en": "DKR",
-        "logo": ""
+        "logo": "https://files.bo3.gg/uploads/team/26093/image/webp-541f1c49fc4d9423044f95d7966eb02a.webp"
       },
       "venue": "线上/线下赛",
       "status": "upcoming",
