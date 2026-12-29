@@ -622,6 +622,8 @@ def canonical_team_key(category: str, name: str) -> str:
     cleaned = re.sub(r"\s+", " ", (name or "").strip()).lower()
     if not cleaned or cleaned in ("tbd", "待定"):
         return ""
+    if category == "cs2":
+        cleaned = CS2_TEAM_CANONICAL_MAP.get(cleaned, cleaned)
     return f"{category}:{cleaned}"
 
 
@@ -679,7 +681,12 @@ def register_team_entry(
     if not key:
         return ""
     entry = catalog.get(key)
-    aliases = set(FOOTBALL_TEAM_ALIASES.get(name_zh, [])) if category == "football" else set()
+    if category == "football":
+        aliases = set(FOOTBALL_TEAM_ALIASES.get(name_zh, []))
+    elif category == "cs2":
+        aliases = set(CS2_TEAM_ALIASES.get(key, []))
+    else:
+        aliases = set()
     if name_en and name_en != name_zh:
         aliases.add(name_en)
 
@@ -1200,6 +1207,136 @@ def fetch_badminton_bwf(now_utc: datetime) -> list[dict[str, Any]]:
     return matches
 
 
+# CS2 战队名称归一化（兼容 BO3.gg 与 PandaScore 不同命名）
+CS2_TEAM_CANONICAL_MAP: dict[str, str] = {
+    "faze clan": "faze",
+    "team vitality": "vitality",
+    "team spirit": "spirit",
+    "team liquid": "liquid",
+    "team falcons": "falcons",
+    "g2 esports": "g2",
+    "navi": "natus vincere",
+    "nip": "ninjas in pyjamas",
+    "lvg": "lynn vision",
+    "lynn vision gaming": "lynn vision",
+    "ra": "rare atom",
+    "bcg": "bc.game",
+    "bc.game esports": "bc.game",
+    "pain gaming": "pain",
+    "aurora gaming": "aurora",
+    "betboom team": "betboom",
+    "furia esports": "furia",
+    "mousesports": "mouz",
+    "virtus pro": "virtus.pro",
+    "mongolz": "the mongolz",
+    "wildcard gaming": "wildcard",
+    "team 3dmax": "3dmax",
+    "complexity gaming": "complexity",
+    "imperial esports": "imperial",
+    "fnatic": "fnatic",
+}
+
+# CS2 热门战队中文简称与绰号别名（支持中英文搜索）
+CS2_TEAM_ALIASES: dict[str, list[str]] = {
+    "cs2:tyloo": ["天禄", "CNCS"],
+    "cs2:lynn vision": ["LVG", "天命", "CNCS"],
+    "cs2:rare atom": ["RA", "原子", "CNCS"],
+    "cs2:steel helmet": ["钢盔", "CNCS"],
+    "cs2:wings up": ["WUP", "CNCS"],
+    "cs2:bc.game": ["BCG", "BC.Game Esports"],
+    "cs2:faze": ["FaZe Clan", "银河战舰", "费兹"],
+    "cs2:vitality": ["小蜜蜂", "蜜蜂", "Team Vitality", "VIT"],
+    "cs2:spirit": ["绿龙", "Team Spirit", "TS"],
+    "cs2:natus vincere": ["NAVI", "天生赢家"],
+    "cs2:g2": ["G2 Esports", "鸡二", "武士"],
+    "cs2:mouz": ["老鼠", "mousesports"],
+    "cs2:falcons": ["猎鹰", "Team Falcons"],
+    "cs2:furia": ["黑豹", "巴西黑豹"],
+    "cs2:the mongolz": ["蒙古队", "蒙古", "MongolZ"],
+    "cs2:aurora": ["极光", "Aurora Gaming"],
+    "cs2:liquid": ["液体", "Team Liquid", "TL"],
+    "cs2:astralis": ["A队", "星队"],
+    "cs2:virtus.pro": ["VP", "熊队", "白熊"],
+    "cs2:heroic": ["英雄"],
+    "cs2:eternal fire": ["EF", "永恒之火"],
+    "cs2:ninjas in pyjamas": ["NIP", "睡衣忍者"],
+    "cs2:fnatic": ["FNC", "宇宙队"],
+    "cs2:big": ["德国战车"],
+    "cs2:complexity": ["COL"],
+    "cs2:3dmax": ["法国队"],
+    "cs2:pain": ["paiN Gaming", "痛苦"],
+    "cs2:mibr": ["巴西制造"],
+    "cs2:gamerlegion": ["GL"],
+    "cs2:imperial": ["帝国"],
+    "cs2:flyquest": ["FQ", "澳洲队"],
+    "cs2:cloud9": ["C9"],
+    "cs2:ence": ["芬兰队"],
+    "cs2:betboom": ["BB"],
+    "cs2:parivision": ["PV"],
+    "cs2:100 thieves": ["100T"],
+    "cs2:chinggis warriors": ["成吉思汗", "CW"],
+    "cs2:jijiehao": ["集结号"],
+}
+
+# 内置热门 CS2 职业战队目录（确保休赛期/无比赛日也可在关注列表搜索并关注）
+CS2_FEATURED_TEAMS: list[tuple[str, str]] = [
+    # 中国与重点关注战队
+    ("TYLOO", "https://files.bo3.gg/uploads/team/757/image/17873415da0f03df35299283b43408d7.png"),
+    ("Lynn Vision", "https://files.bo3.gg/uploads/team/476/image/webp-dc07b6696fe9fa7c009eea7649fe1985.webp"),
+    ("Rare Atom", "https://files.bo3.gg/uploads/team/2506/image/0953fcf0cbcdfb2817eb106fdf5f14ae.png"),
+    ("FaZe", "https://files.bo3.gg/uploads/team/791/image/webp-cdbadd061dbbc67c745592dcac6c71eb.webp"),
+    ("BC.Game", "https://files.bo3.gg/uploads/team/10844/image/webp-af00945fca6e79b15d240acc1d1e3148.webp"),
+    ("Steel Helmet", "https://files.bo3.gg/uploads/team/1286/image/9646d46cc91c194003cfa724ef54096f.png"),
+    ("Wings Up", "https://files.bo3.gg/uploads/team/1078/image/093d3891950cd970a715d6a6f3f36ebd.png"),
+    # 世界一线与高人气战队
+    ("Vitality", "https://files.bo3.gg/uploads/team/667/image/webp-292c1f6c6dcfca35c7a52da7e02cef0a.webp"),
+    ("Spirit", "https://files.bo3.gg/uploads/team/654/image/webp-41b22d18a871d982f8ff87652bbb0fe6.webp"),
+    ("Natus Vincere", "https://files.bo3.gg/uploads/team/787/image/webp-ea9885f81f1572c7a6c9fb6cbf747c99.webp"),
+    ("MOUZ", "https://files.bo3.gg/uploads/team/765/image/bcbdcf50fb2c79b6ab45b0014300b9e0.png"),
+    ("G2", "https://files.bo3.gg/uploads/team/793/image/webp-8f844f6a25c797dfe74b411d147983ff.webp"),
+    ("Falcons", "https://files.bo3.gg/uploads/team/2713/image/webp-86fd5a0653183a19cf750d195963ea10.webp"),
+    ("FURIA", "https://files.bo3.gg/uploads/team/648/image/webp-e1c203706e78b4167ad6fd6f70eb55bb.webp"),
+    ("The MongolZ", "https://files.bo3.gg/uploads/team/736/image/webp-499cad826b4cd83ce22f8bd2b13261d6.webp"),
+    ("Aurora", "https://files.bo3.gg/uploads/team/3598/image/webp-49b8df76b0d121cc89c760c1ec16ebea.webp"),
+    ("Liquid", "https://files.bo3.gg/uploads/team/790/image/webp-01cca8d35079cb4b21bc25268ac75bae.webp"),
+    ("Astralis", "https://files.bo3.gg/uploads/team/794/image/webp-3c221c1ccd05db6a010e09d9f9f0e367.webp"),
+    ("Virtus.pro", "https://files.bo3.gg/uploads/team/720/image/webp-7525554b927e72c3a4a5bea3ced72310.webp"),
+    ("HEROIC", "https://files.bo3.gg/uploads/team/759/image/webp-1bfbd1b3d4fd35e75a874b7d032a0353.webp"),
+    ("Eternal Fire", "https://files.bo3.gg/uploads/team/1527/image/webp-528d013ccb8d81fc2f4725b95ee04516.webp"),
+    ("Ninjas in Pyjamas", "https://files.bo3.gg/uploads/team/785/image/webp-d03dcb2f765afe8ad74a619984e5adcd.webp"),
+    ("fnatic", "https://files.bo3.gg/uploads/team/786/image/ad89f7dc89e3fa6517672637f67cefb5.png"),
+    ("BIG", "https://files.bo3.gg/uploads/team/756/image/webp-4ced024b49ca43268e30797f61272016.webp"),
+    ("3DMAX", "https://files.bo3.gg/uploads/team/696/image/webp-4a4503319e0f5ad215490147afddaf50.webp"),
+    ("Complexity", "https://files.bo3.gg/uploads/team/703/image/webp-96356cf569fa8ecb0d9f097786dc8791.webp"),
+    ("GamerLegion", "https://files.bo3.gg/uploads/team/594/image/webp-bcc947826ef96f444af02ed0ee79c537.webp"),
+    ("paiN", "https://files.bo3.gg/uploads/team/637/image/bbca8149e4329579128f8ace16cc729c.png"),
+    ("MIBR", "https://files.bo3.gg/uploads/team/755/image/webp-09b2efa76c36256f1084539ae6638f45.webp"),
+    ("Imperial", "https://files.bo3.gg/uploads/team/1430/image/webp-c1f2d155d75d6d7f397fb61abb1ce1ad.webp"),
+    ("FlyQuest", "https://files.bo3.gg/uploads/team/10398/image/webp-107b435e36c92fdda2ade7d3a01046ae.webp"),
+    ("BetBoom", "https://files.bo3.gg/uploads/team/7498/image/webp-0ea46f32f16140a97fa47ed839e5bb69.webp"),
+    ("PARIVISION", "https://files.bo3.gg/uploads/team/8171/image/webp-735594256ca5670882480debe25ffb69.webp"),
+    ("100 Thieves", "https://files.bo3.gg/uploads/team/464/image/webp-bd818cfc7eab50ef00569e5874b817fe.webp"),
+    ("Legacy", "https://files.bo3.gg/uploads/team/8118/image/webp-e4a3b023443f1f3ba4ef588164e73111.webp"),
+    ("B8", "https://files.bo3.gg/uploads/team/1539/image/webp-7f1f7b4413ceab164269700c71c0a186.webp"),
+    ("Passion UA", "https://files.bo3.gg/uploads/team/7631/image/webp-be111847f9997eaebf26599d77aa1fa6.webp"),
+    ("M80", "https://files.bo3.gg/uploads/team/7430/image/webp-962834dcfa8bef22f2c4cbdbf777bfbf.webp"),
+    ("Wildcard", "https://files.bo3.gg/uploads/team/6062/image/webp-e27c53242a4d463cf7dc9f32fc597462.webp"),
+    ("SAW", "https://files.bo3.gg/uploads/team/312/image/f106fa20c91423d0391f87d277ee3e8d.webp"),
+    ("NRG", "https://files.bo3.gg/uploads/team/751/image/webp-87de7c373cc69c650e0011c626ba0709.webp"),
+    ("Cloud9", "https://files.bo3.gg/uploads/team/780/image/webp-a869f0111780e4bbda13645ffc52c42e.webp"),
+    ("ENCE", "https://files.bo3.gg/uploads/team/754/image/webp-87072c1ac8a305cbfcf0e84cd5a18497.webp"),
+    ("OG", "https://files.bo3.gg/uploads/team/395/image/webp-405e26e649db929a08679aa77a8ad21a.webp"),
+    ("Monte", "https://files.bo3.gg/uploads/team/3581/image/webp-b166e2cbbc071eafb274a57d53b55353.webp"),
+    ("9z", "https://files.bo3.gg/uploads/team/324/image/webp-0c639374c5bbd039126737081088a5fc.webp"),
+    ("Nemiga", "https://files.bo3.gg/uploads/team/655/image/webp-998a59d1bbae3fd5e32b1e46a3f6204e.webp"),
+    ("Chinggis Warriors", "https://files.bo3.gg/uploads/team/9974/image/webp-13470ab4ee340469f4a8784168a5e295.webp"),
+    ("JiJieHao", "https://files.bo3.gg/uploads/team/3869/image/webp-812abeff13fafa120347d9d5de3770dd.webp"),
+]
+
+CS2_FEATURED_ORDER: dict[str, int] = {
+    canonical_team_key("cs2", name): idx for idx, (name, _) in enumerate(CS2_FEATURED_TEAMS)
+}
+
 # CS2 特别关注战队（即使是 B/C 级及以下赛事也保留并高亮显示）
 CS2_WATCHED_TEAM_PATTERNS = [
     re.compile(r"tyloo", re.IGNORECASE),
@@ -1207,8 +1344,30 @@ CS2_WATCHED_TEAM_PATTERNS = [
     re.compile(r"\blvg\b", re.IGNORECASE),
     re.compile(r"rare\s*atom", re.IGNORECASE),
     re.compile(r"\bra\b", re.IGNORECASE),
+    re.compile(r"steel\s*helmet", re.IGNORECASE),
+    re.compile(r"wings\s*up", re.IGNORECASE),
     re.compile(r"\bfaze\b|faze\s*clan", re.IGNORECASE),
     re.compile(r"bc\.?\s*game|\bbcg\b", re.IGNORECASE),
+    re.compile(r"vitality", re.IGNORECASE),
+    re.compile(r"\bspirit\b|team\s*spirit", re.IGNORECASE),
+    re.compile(r"natus\s*vincere|\bnavi\b", re.IGNORECASE),
+    re.compile(r"\bg2\b|g2\s*esports", re.IGNORECASE),
+    re.compile(r"\bmouz\b|mousesports", re.IGNORECASE),
+    re.compile(r"\bfalcons\b", re.IGNORECASE),
+    re.compile(r"\bfuria\b", re.IGNORECASE),
+    re.compile(r"mongolz", re.IGNORECASE),
+    re.compile(r"\baurora\b", re.IGNORECASE),
+    re.compile(r"\bliquid\b", re.IGNORECASE),
+    re.compile(r"astralis", re.IGNORECASE),
+    re.compile(r"virtus\.?\s*pro", re.IGNORECASE),
+    re.compile(r"\bheroic\b", re.IGNORECASE),
+    re.compile(r"eternal\s*fire", re.IGNORECASE),
+    re.compile(r"ninjas\s*in\s*pyjamas|\bnip\b", re.IGNORECASE),
+    re.compile(r"\bfnatic\b", re.IGNORECASE),
+    re.compile(r"complexity", re.IGNORECASE),
+    re.compile(r"3dmax", re.IGNORECASE),
+    re.compile(r"gamerlegion", re.IGNORECASE),
+    re.compile(r"\bmibr\b|\bpain\b|imperial|flyquest|betboom|parivision|100\s*thieves|cloud9", re.IGNORECASE),
 ]
 
 
@@ -1257,6 +1416,44 @@ def format_stream_label(raw_url: str, lang: str | None, official: bool) -> str:
     lang_tag = f"({lang.upper()})" if lang else ""
     off_tag = "官方 " if official else ""
     return f"{off_tag}{plat}{lang_tag}"
+
+
+def fetch_cs2_top_teams_bo3(team_catalog: dict[str, dict[str, Any]]) -> None:
+    """补充收录 BO3.gg 世界排名前 50 及内置热门 CS2 战队到关注目录中。"""
+    # 1. 先注册内置热门 CS2 战队（带已验证队徽）
+    for name, logo in CS2_FEATURED_TEAMS:
+        register_team_entry(
+            team_catalog,
+            category="cs2",
+            sub_category="cs2",
+            league_label="CS2",
+            name_zh=name,
+            name_en=name,
+            logo=logo,
+        )
+
+    # 2. 动态拉取 BO3.gg 实时世界前 50 战队以更新队徽与新晋强队
+    bo3_headers = {"Origin": "https://bo3.gg", "Referer": "https://bo3.gg/"}
+    url = "https://api.bo3.gg/api/v1/teams?page[offset]=0&page[limit]=50&sort=rank&filter[teams.discipline_id][eq]=1"
+    try:
+        log("拉取 BO3.gg CS2 世界前 50 战队目录")
+        data = http_get_json(url, bo3_headers)
+        time.sleep(REQUEST_DELAY_SEC)
+        for t in data.get("results", []):
+            t_name = (t.get("name") or "").strip()
+            if not t_name or t_name.lower() in ("tbd", "待定"):
+                continue
+            register_team_entry(
+                team_catalog,
+                category="cs2",
+                sub_category="cs2",
+                league_label="CS2",
+                name_zh=t_name,
+                name_en=t_name,
+                logo=(t.get("image_url") or "").strip(),
+            )
+    except Exception as exc:
+        log(f"BO3.gg CS2 战队目录拉取失败（沿用内置热门战队列表）: {exc}")
 
 
 def fetch_cs2_bo3(now_utc: datetime) -> list[dict[str, Any]]:
@@ -1612,6 +1809,9 @@ def main() -> int:
         if cs2_matches:
             log("CS2 源暂无符合条件的新赛程，沿用上次过滤后的缓存")
 
+    # 补充 CS2 热门及世界前 50 战队目录（确保休赛期也能搜索与关注）
+    fetch_cs2_top_teams_bo3(team_catalog)
+
     for cm in cs2_matches:
         for side in ("home", "away"):
             t = cm.get(side) or {}
@@ -1645,7 +1845,7 @@ def main() -> int:
         team_catalog.values(),
         key=lambda t: (
             league_sort_order.get(t.get("sub_category", ""), 99),
-            0 if t.get("name") in FOOTBALL_BIG_CLUBS else 1,
+            CS2_FEATURED_ORDER.get(t.get("key", ""), 999) if t.get("category") == "cs2" else (0 if t.get("name") in FOOTBALL_BIG_CLUBS else 1),
             t.get("en", "").lower(),
         ),
     )

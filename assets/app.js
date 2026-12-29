@@ -166,18 +166,65 @@
     };
   }
 
+  const CS2_TEAM_CANONICAL_MAP = {
+    "faze clan": "faze",
+    "team vitality": "vitality",
+    "team spirit": "spirit",
+    "team liquid": "liquid",
+    "team falcons": "falcons",
+    "g2 esports": "g2",
+    "navi": "natus vincere",
+    "nip": "ninjas in pyjamas",
+    "lvg": "lynn vision",
+    "lynn vision gaming": "lynn vision",
+    "ra": "rare atom",
+    "bcg": "bc.game",
+    "bc.game esports": "bc.game",
+    "pain gaming": "pain",
+    "aurora gaming": "aurora",
+    "betboom team": "betboom",
+    "furia esports": "furia",
+    "mousesports": "mouz",
+    "virtus pro": "virtus.pro",
+    "mongolz": "the mongolz",
+    "wildcard gaming": "wildcard",
+    "team 3dmax": "3dmax",
+    "complexity gaming": "complexity",
+    "imperial esports": "imperial",
+  };
+
   const CS2_WATCHED_TEAM_PATTERNS = [
     /tyloo/i,
     /lynn\s*vision/i,
     /\blvg\b/i,
     /rare\s*atom/i,
     /\bra\b/i,
+    /steel\s*helmet/i,
+    /wings\s*up/i,
     /\bfaze\b|faze\s*clan/i,
     /bc\.?\s*game|\bbcg\b/i,
+    /vitality/i,
+    /\bspirit\b|team\s*spirit/i,
+    /natus\s*vincere|\bnavi\b/i,
+    /\bg2\b|g2\s*esports/i,
+    /\bmouz\b|mousesports/i,
+    /\bfalcons\b/i,
+    /\bfuria\b/i,
+    /mongolz/i,
+    /\baurora\b/i,
+    /\bliquid\b/i,
+    /astralis/i,
+    /virtus\.?\s*pro/i,
+    /\bheroic\b/i,
+    /eternal\s*fire/i,
+    /ninjas\s*in\s*pyjamas|\bnip\b/i,
+    /\bfnatic\b/i,
+    /complexity|3dmax|gamerlegion|\bmibr\b|\bpain\b|imperial|flyquest|betboom|parivision|100\s*thieves|cloud9/i,
   ];
 
   function shouldShowCs2Match(match) {
     if (match.category !== "cs2") return true;
+    if (isMatchFollowedByTeam(match)) return true;
     const names = [match.home?.name, match.home?.en, match.away?.name, match.away?.en, match.title]
       .filter(Boolean)
       .join(" ");
@@ -192,11 +239,14 @@
     const team = match[side];
     if (!team) return "";
     if (team.key) return team.key;
-    const cleaned = String(team.name || team.en || "")
+    let cleaned = String(team.name || team.en || "")
       .trim()
       .replace(/\s+/g, " ")
       .toLowerCase();
     if (!cleaned || cleaned === "tbd" || cleaned === "待定") return "";
+    if (match.category === "cs2" && CS2_TEAM_CANONICAL_MAP[cleaned]) {
+      cleaned = CS2_TEAM_CANONICAL_MAP[cleaned];
+    }
     return `${match.category}:${cleaned}`;
   }
 
