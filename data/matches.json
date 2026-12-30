@@ -1,14 +1,14 @@
 {
-  "updated_at_utc": "2026-12-30T21:19:17Z",
-  "updated_at_bjt": "2026-12-31 05:19:17",
+  "updated_at_utc": "2026-12-30T22:19:07Z",
+  "updated_at_bjt": "2026-12-31 06:19:07",
   "timezone": "Asia/Shanghai (UTC+8)",
   "counts": {
     "total": 252,
     "football": 239,
     "badminton": 7,
     "cs2": 6,
-    "live": 7,
-    "teams": 182
+    "live": 0,
+    "teams": 183
   },
   "sources": {
     "football": "FixtureDownload",
@@ -2562,6 +2562,19 @@
       "logo": "https://files.bo3.gg/uploads/team/25757/image/webp-8e79babe76259e3066764256fa8889d9.webp"
     },
     {
+      "key": "cs2:madlikewizards",
+      "category": "cs2",
+      "sub_category": "cs2",
+      "league": "CS2",
+      "leagues": [
+        "CS2"
+      ],
+      "name": "madlikewizards",
+      "en": "madlikewizards",
+      "aliases": [],
+      "logo": "https://files.bo3.gg/uploads/team/537/image/cf17a36b4e98a194a9c01f773e1e5b2d.png"
+    },
+    {
       "key": "cs2:magic",
       "category": "cs2",
       "sub_category": "cs2",
@@ -2792,7 +2805,7 @@
         "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/history/2021-22/England%20-%20Premier%20League/Arsenal.png"
       },
       "venue": "Craven Cottage",
-      "status": "live",
+      "status": "finished",
       "score": null,
       "highlight": true,
       "tags": [
@@ -2836,7 +2849,7 @@
         "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Sunderland%20AFC.png"
       },
       "venue": "Old Trafford",
-      "status": "live",
+      "status": "finished",
       "score": null,
       "highlight": true,
       "tags": [
@@ -2880,7 +2893,7 @@
         "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/AFC%20Bournemouth.png"
       },
       "venue": "Selhurst Park",
-      "status": "live",
+      "status": "finished",
       "score": null,
       "highlight": false,
       "tags": [
@@ -2922,7 +2935,7 @@
         "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Nottingham%20Forest.png"
       },
       "venue": "St. James' Park",
-      "status": "live",
+      "status": "finished",
       "score": null,
       "highlight": false,
       "tags": [
@@ -2967,7 +2980,7 @@
         "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Brentford%20FC.png"
       },
       "venue": "Coventry Building Society Arena",
-      "status": "live",
+      "status": "finished",
       "score": null,
       "highlight": false,
       "tags": [
@@ -3009,7 +3022,7 @@
         "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/history/2021-22/England%20-%20Premier%20League/Chelsea.png"
       },
       "venue": "Portman Road",
-      "status": "live",
+      "status": "upcoming",
       "score": null,
       "highlight": true,
       "tags": [
@@ -3053,7 +3066,7 @@
         "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Liverpool%20FC.png"
       },
       "venue": "Villa Park",
-      "status": "live",
+      "status": "upcoming",
       "score": null,
       "highlight": true,
       "tags": [
@@ -3127,7 +3140,7 @@
       "sub_category": "tier_b",
       "league": "ACL Challenger 2027 Season 1",
       "round": "BO3 · B级",
-      "title": "TYLOO vs TBD",
+      "title": "TYLOO vs madlikewizards",
       "home": {
         "key": "cs2:tyloo",
         "name": "TYLOO",
@@ -3135,10 +3148,10 @@
         "logo": "https://files.bo3.gg/uploads/team/757/image/17873415da0f03df35299283b43408d7.png"
       },
       "away": {
-        "key": "",
-        "name": "TBD",
-        "en": "TBD",
-        "logo": ""
+        "key": "cs2:madlikewizards",
+        "name": "madlikewizards",
+        "en": "madlikewizards",
+        "logo": "https://files.bo3.gg/uploads/team/537/image/cf17a36b4e98a194a9c01f773e1e5b2d.png"
       },
       "venue": "线上/线下赛",
       "status": "upcoming",
@@ -3153,7 +3166,7 @@
       "watch_links": [
         {
           "label": "BO3.gg 赛事详情",
-          "url": "https://bo3.gg/matches/tyloo-cs-go-vs-f554bc2f42-02-01-2027"
+          "url": "https://bo3.gg/matches/tyloo-cs-go-vs-madlikewizards-02-01-2027"
         },
         {
           "label": "B站 CS2 直播",
