@@ -277,13 +277,54 @@ body {
   white-space: nowrap;
 }
 
-/* 关注球队快捷栏 */
-.followed-teams-row {
+/* 关注球队快捷栏（默认折叠，点击展开） */
+.followed-teams-section {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding-top: 2px;
+}
+
+.followed-teams-header {
   display: flex;
   align-items: center;
   flex-wrap: wrap;
   gap: 7px;
-  padding-top: 2px;
+}
+
+.followed-toggle-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 11px;
+  border-radius: 999px;
+  border: 1px solid color-mix(in srgb, var(--fav) 45%, var(--border));
+  background: color-mix(in srgb, var(--fav) 12%, var(--surface-2));
+  color: var(--text);
+  font-size: 0.78rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.followed-toggle-btn:hover {
+  border-color: var(--fav);
+  background: color-mix(in srgb, var(--fav) 20%, var(--surface-2));
+}
+
+.followed-toggle-btn.hidden {
+  display: none;
+}
+
+.followed-toggle-btn .toggle-arrow {
+  display: inline-block;
+  font-size: 0.72rem;
+  color: var(--fav);
+  transition: transform 0.18s ease;
+}
+
+.followed-toggle-btn.expanded .toggle-arrow {
+  transform: rotate(180deg);
 }
 
 .followed-teams-list {
@@ -291,11 +332,23 @@ body {
   align-items: center;
   flex-wrap: wrap;
   gap: 6px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+}
+
+.followed-teams-list.hidden {
+  display: none;
 }
 
 .followed-empty-hint {
   font-size: 0.78rem;
   color: var(--text-subtle);
+}
+
+.followed-empty-hint.hidden {
+  display: none;
 }
 
 .followed-team-chip {

@@ -8,7 +8,7 @@
   <meta name="theme-color" content="#0f172a" />
   <link rel="icon" href="./assets/icon.svg" type="image/svg+xml" />
   <link rel="manifest" href="./manifest.json" />
-  <link rel="stylesheet" href="./assets/styles.css?v=20261229" />
+  <link rel="stylesheet" href="./assets/styles.css?v=20261230" />
 </head>
 <body>
   <header class="topbar">
@@ -75,13 +75,26 @@
         <button class="chip" data-sub="ucl" type="button">欧冠</button>
       </div>
 
-      <!-- 关注球队快捷栏 -->
-      <div class="followed-teams-row" id="followed-teams-row">
-        <span class="subfilter-label">关注球队：</span>
-        <div class="followed-teams-list" id="followed-teams-list"></div>
-        <button id="open-team-modal-btn" class="add-team-btn" type="button">
-          ＋ 搜索并关注球队
-        </button>
+      <!-- 关注球队快捷栏（默认折叠，点击展开） -->
+      <div class="followed-teams-section" id="followed-teams-row">
+        <div class="followed-teams-header">
+          <span class="subfilter-label">关注球队：</span>
+          <button
+            id="followed-teams-toggle"
+            class="followed-toggle-btn hidden"
+            type="button"
+            aria-expanded="false"
+            aria-controls="followed-teams-list"
+          >
+            <span id="followed-toggle-text">已关注 0 支 · 点击展开</span>
+            <span class="toggle-arrow" aria-hidden="true">▾</span>
+          </button>
+          <span id="followed-empty-hint" class="followed-empty-hint">暂未关注球队，可搜索添加或点击赛程中的队名关注</span>
+          <button id="open-team-modal-btn" class="add-team-btn" type="button">
+            ＋ 搜索并关注球队
+          </button>
+        </div>
+        <div class="followed-teams-list hidden" id="followed-teams-list"></div>
       </div>
 
       <!-- 时间范围、焦点赛与搜索 -->
@@ -240,6 +253,6 @@
     <button id="team-pop-filter-btn" class="cal-pop-item" type="button" role="menuitem"></button>
   </div>
 
-  <script src="./assets/app.js?v=20261229-2"></script>
+  <script src="./assets/app.js?v=20261230"></script>
 </body>
 </html>

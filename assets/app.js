@@ -18,6 +18,7 @@
     selectedTeamKey: null,
     favorites: new Set(),
     followedTeams: new Set(),
+    followedTeamsExpanded: false,
     subFeed: "all",        // all | football | badminton | cs2
     activePopoverMatchId: null,
     activeTeamPopoverKey: null,
@@ -49,6 +50,9 @@
     teamLeagueBtns: document.querySelectorAll("#team-league-tabs .chip"),
     teamModalGrid: document.getElementById("team-modal-grid"),
     openTeamModalBtn: document.getElementById("open-team-modal-btn"),
+    followedTeamsToggle: document.getElementById("followed-teams-toggle"),
+    followedToggleText: document.getElementById("followed-toggle-text"),
+    followedEmptyHint: document.getElementById("followed-empty-hint"),
     followedTeamsList: document.getElementById("followed-teams-list"),
     searchTeamSuggestions: document.getElementById("search-team-suggestions"),
     teamActionPopover: document.getElementById("team-action-popover"),
@@ -404,6 +408,13 @@
 
     const savedTheme = localStorage.getItem(THEME_STORAGE_KEY) || "dark";
     applyTheme(savedTheme);
+
+    // 首页进入时若用户已有关注球队或收藏比赛，默认直接展示「⭐ 关注」内容
+    if (state.followedTeams.size > 0 || state.favorites.size > 0) {
+      setCategory("favorites", false);
+    } else {
+      setCategory("all", false);
+    }
   }
 
   function saveFavorites() {
@@ -434,7 +445,9 @@
       b.classList.toggle("active", active);
       b.setAttribute("aria-selected", active ? "true" : "false");
     });
-    if (cat !== "football" && cat !== "all") {
+    const showFootballSubs = cat === "football" || cat === "all";
+    els.footballSubRow.classList.toggle("hidden", !showFootballSubs);
+    if (!showFootballSubs) {
       setFootballSub("all", false);
     }
     if (shouldRender) render();
@@ -765,8 +778,27 @@
   function renderFollowedTeamsBar() {
     const keys = [...state.followedTeams];
     if (keys.length === 0) {
-      els.followedTeamsList.innerHTML =
-        `<span class="followed-empty-hint">暂未关注球队，可搜索添加或点击赛程中的队名关注</span>`;
+      state.followedTeamsExpanded = false;
+      els.followedTeamsToggle.classList.add("hidden");
+      els.followedTeamsToggle.classList.remove("expanded");
+      els.followedTeamsToggle.setAttribute("aria-expanded", "false");
+      els.followedEmptyHint.classList.remove("hidden");
+      els.followedTeamsList.classList.add("hidden");
+      els.followedTeamsList.innerHTML = "";
+      return;
+    }
+
+    els.followedEmptyHint.classList.add("hidden");
+    els.followedTeamsToggle.classList.remove("hidden");
+    els.followedTeamsToggle.classList.toggle("expanded", state.followedTeamsExpanded);
+    els.followedTeamsToggle.setAttribute("aria-expanded", state.followedTeamsExpanded ? "true" : "false");
+    els.followedToggleText.textContent = state.followedTeamsExpanded
+      ? `⭐ 已关注 ${keys.length} 支 · 点击收起`
+      : `⭐ 已关注 ${keys.length} 支 · 点击展开`;
+
+    els.followedTeamsList.classList.toggle("hidden", !state.followedTeamsExpanded);
+
+    if (!state.followedTeamsExpanded) {
       return;
     }
 
@@ -1203,6 +1235,10 @@
 
     // 关注球队快捷栏事件
     els.openTeamModalBtn.addEventListener("click", () => openTeamModal());
+    els.followedTeamsToggle.addEventListener("click", () => {
+      state.followedTeamsExpanded = !state.followedTeamsExpanded;
+      renderFollowedTeamsBar();
+    });
 
     els.followedTeamsList.addEventListener("click", (e) => {
       const removeBtn = e.target.closest("[data-unfollow-team]");
