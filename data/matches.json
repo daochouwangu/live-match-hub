@@ -1,13 +1,13 @@
 {
-  "updated_at_utc": "2026-12-30T19:19:11Z",
-  "updated_at_bjt": "2026-12-31 03:19:11",
+  "updated_at_utc": "2026-12-30T20:19:13Z",
+  "updated_at_bjt": "2026-12-31 04:19:13",
   "timezone": "Asia/Shanghai (UTC+8)",
   "counts": {
     "total": 252,
     "football": 239,
     "badminton": 7,
     "cs2": 6,
-    "live": 0,
+    "live": 7,
     "teams": 182
   },
   "sources": {
@@ -2792,7 +2792,7 @@
         "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/history/2021-22/England%20-%20Premier%20League/Arsenal.png"
       },
       "venue": "Craven Cottage",
-      "status": "upcoming",
+      "status": "live",
       "score": null,
       "highlight": true,
       "tags": [
@@ -2836,7 +2836,7 @@
         "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Sunderland%20AFC.png"
       },
       "venue": "Old Trafford",
-      "status": "upcoming",
+      "status": "live",
       "score": null,
       "highlight": true,
       "tags": [
@@ -2880,7 +2880,7 @@
         "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/AFC%20Bournemouth.png"
       },
       "venue": "Selhurst Park",
-      "status": "upcoming",
+      "status": "live",
       "score": null,
       "highlight": false,
       "tags": [
@@ -2922,7 +2922,7 @@
         "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Nottingham%20Forest.png"
       },
       "venue": "St. James' Park",
-      "status": "upcoming",
+      "status": "live",
       "score": null,
       "highlight": false,
       "tags": [
@@ -2967,7 +2967,7 @@
         "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Brentford%20FC.png"
       },
       "venue": "Coventry Building Society Arena",
-      "status": "upcoming",
+      "status": "live",
       "score": null,
       "highlight": false,
       "tags": [
@@ -3009,7 +3009,7 @@
         "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/history/2021-22/England%20-%20Premier%20League/Chelsea.png"
       },
       "venue": "Portman Road",
-      "status": "upcoming",
+      "status": "live",
       "score": null,
       "highlight": true,
       "tags": [
@@ -3053,7 +3053,7 @@
         "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Liverpool%20FC.png"
       },
       "venue": "Villa Park",
-      "status": "upcoming",
+      "status": "live",
       "score": null,
       "highlight": true,
       "tags": [
