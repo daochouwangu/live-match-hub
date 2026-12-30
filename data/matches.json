@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-30T04:21:36Z",
-  "updated_at_bjt": "2026-12-30 12:21:36",
+  "updated_at_utc": "2026-12-30T05:19:37Z",
+  "updated_at_bjt": "2026-12-30 13:19:37",
   "timezone": "Asia/Shanghai (UTC+8)",
   "counts": {
     "total": 253,
@@ -2367,6 +2367,19 @@
       "logo": "https://files.bo3.gg/uploads/team/238/image/webp-6095482923ef3047986cef1e26fe80fa.webp"
     },
     {
+      "key": "cs2:5star",
+      "category": "cs2",
+      "sub_category": "cs2",
+      "league": "CS2",
+      "leagues": [
+        "CS2"
+      ],
+      "name": "5star",
+      "en": "5star",
+      "aliases": [],
+      "logo": "https://files.bo3.gg/uploads/team/23051/image/webp-b86177778e1d3054497e474ce64312bd.webp"
+    },
+    {
       "key": "cs2:alliance",
       "category": "cs2",
       "sub_category": "cs2",
@@ -2638,19 +2651,6 @@
       "en": "Telas",
       "aliases": [],
       "logo": ""
-    },
-    {
-      "key": "cs2:wxm",
-      "category": "cs2",
-      "sub_category": "cs2",
-      "league": "CS2",
-      "leagues": [
-        "CS2"
-      ],
-      "name": "WXM",
-      "en": "WXM",
-      "aliases": [],
-      "logo": "https://files.bo3.gg/uploads/team/25531/image/webp-2ed9db6fcc231acb4fc91e10417e7d5c.webp"
     }
   ],
   "matches": [
@@ -2786,27 +2786,27 @@
       "time_bjt": "04:15"
     },
     {
-      "id": "cs2-bo3-135927",
+      "id": "cs2-bo3-135928",
       "category": "cs2",
       "sub_category": "tier_c",
       "league": "VOID Masters 2026",
       "round": "BO3 · C级",
-      "title": "Lynn Vision vs WXM",
+      "title": "5star vs Lynn Vision",
       "home": {
+        "key": "cs2:5star",
+        "name": "5star",
+        "en": "5star",
+        "logo": "https://files.bo3.gg/uploads/team/23051/image/webp-b86177778e1d3054497e474ce64312bd.webp"
+      },
+      "away": {
         "key": "cs2:lynn vision",
         "name": "Lynn Vision",
         "en": "Lynn Vision",
         "logo": "https://files.bo3.gg/uploads/team/476/image/webp-dc07b6696fe9fa7c009eea7649fe1985.webp"
       },
-      "away": {
-        "key": "cs2:wxm",
-        "name": "WXM",
-        "en": "WXM",
-        "logo": "https://files.bo3.gg/uploads/team/25531/image/webp-2ed9db6fcc231acb4fc91e10417e7d5c.webp"
-      },
       "venue": "线上/线下赛",
       "status": "live",
-      "score": "1 - 0",
+      "score": "0 - 0",
       "highlight": true,
       "tier": "C",
       "tags": [
@@ -2829,7 +2829,7 @@
         },
         {
           "label": "BO3.gg 赛事详情",
-          "url": "https://bo3.gg/matches/lynn-vision-vs-wept-xyloid-melancholy-30-12-2026"
+          "url": "https://bo3.gg/matches/5star-esports-vs-lynn-vision-30-12-2026"
         },
         {
           "label": "B站 CS2 直播",
@@ -2837,10 +2837,10 @@
         }
       ],
       "source": "BO3.gg",
-      "start_time_utc": "2026-12-30T03:00:00Z",
-      "start_time_bjt": "2026-12-30 11:00",
+      "start_time_utc": "2026-12-30T05:20:00Z",
+      "start_time_bjt": "2026-12-30 13:20",
       "date_bjt": "2026-12-30",
-      "time_bjt": "11:00"
+      "time_bjt": "13:20"
     },
     {
       "id": "fb-epl-2026-175",
