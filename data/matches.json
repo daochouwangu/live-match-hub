@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-30T03:21:40Z",
-  "updated_at_bjt": "2026-12-30 11:21:40",
+  "updated_at_utc": "2026-12-30T04:21:36Z",
+  "updated_at_bjt": "2026-12-30 12:21:36",
   "timezone": "Asia/Shanghai (UTC+8)",
   "counts": {
     "total": 253,
@@ -2806,7 +2806,7 @@
       },
       "venue": "线上/线下赛",
       "status": "live",
-      "score": "0 - 0",
+      "score": "1 - 0",
       "highlight": true,
       "tier": "C",
       "tags": [
