@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-30T12:24:22Z",
-  "updated_at_bjt": "2026-12-30 20:24:22",
+  "updated_at_utc": "2026-12-30T13:19:45Z",
+  "updated_at_bjt": "2026-12-30 21:19:45",
   "timezone": "Asia/Shanghai (UTC+8)",
   "counts": {
     "total": 252,
@@ -2662,7 +2662,7 @@
       },
       "venue": "Tottenham Hotspur Stadium",
       "status": "finished",
-      "score": null,
+      "score": "1 - 1",
       "highlight": true,
       "tags": [
         "英超",
@@ -2707,7 +2707,7 @@
       },
       "venue": "MKM Stadium",
       "status": "finished",
-      "score": null,
+      "score": "0 - 5",
       "highlight": false,
       "tags": [
         "英超"
@@ -2749,7 +2749,7 @@
       },
       "venue": "Hill Dickinson Stadium",
       "status": "finished",
-      "score": null,
+      "score": "0 - 0",
       "highlight": true,
       "tags": [
         "英超",
