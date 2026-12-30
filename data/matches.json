@@ -1,13 +1,13 @@
 {
-  "updated_at_utc": "2026-12-30T02:23:17Z",
-  "updated_at_bjt": "2026-12-30 10:23:17",
+  "updated_at_utc": "2026-12-30T03:11:45Z",
+  "updated_at_bjt": "2026-12-30 11:11:45",
   "timezone": "Asia/Shanghai (UTC+8)",
   "counts": {
     "total": 253,
     "football": 239,
     "badminton": 7,
     "cs2": 7,
-    "live": 0,
+    "live": 1,
     "teams": 183
   },
   "sources": {
@@ -2805,8 +2805,8 @@
         "logo": "https://files.bo3.gg/uploads/team/25531/image/webp-2ed9db6fcc231acb4fc91e10417e7d5c.webp"
       },
       "venue": "线上/线下赛",
-      "status": "upcoming",
-      "score": null,
+      "status": "live",
+      "score": "0 - 0",
       "highlight": true,
       "tier": "C",
       "tags": [
