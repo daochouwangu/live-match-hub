@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-30T22:19:07Z",
-  "updated_at_bjt": "2026-12-31 06:19:07",
+  "updated_at_utc": "2026-12-30T23:18:55Z",
+  "updated_at_bjt": "2026-12-31 07:18:55",
   "timezone": "Asia/Shanghai (UTC+8)",
   "counts": {
     "total": 252,
@@ -3022,7 +3022,7 @@
         "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/history/2021-22/England%20-%20Premier%20League/Chelsea.png"
       },
       "venue": "Portman Road",
-      "status": "upcoming",
+      "status": "finished",
       "score": null,
       "highlight": true,
       "tags": [
@@ -3066,7 +3066,7 @@
         "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Liverpool%20FC.png"
       },
       "venue": "Villa Park",
-      "status": "upcoming",
+      "status": "finished",
       "score": null,
       "highlight": true,
       "tags": [
