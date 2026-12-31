@@ -627,6 +627,44 @@ def canonical_team_key(category: str, name: str) -> str:
     return f"{category}:{cleaned}"
 
 
+def build_review_links(
+    category: str,
+    home_name: str,
+    away_name: str,
+    slug: str | None = None,
+) -> list[dict[str, str]]:
+    """构造国内主流体育/电竞社区的公开赛后讨论与评论检索入口（纯公开 URL，不做任何非法抓取）。"""
+    h = (home_name or "").strip()
+    a = (away_name or "").strip()
+    invalid = {"", "tbd", "待定", "具体对阵待开赛公布"}
+    if h.lower() in invalid or a.lower() in invalid:
+        return []
+
+    if category == "football":
+        q = urllib.parse.quote(f"{h} {a}")
+        return [
+            {"label": "虎扑赛后热议", "url": f"https://bbs.hupu.com/search?q={q}"},
+            {"label": "B站赛后评论", "url": f"https://search.bilibili.com/all?keyword={q}"},
+        ]
+    if category == "cs2":
+        q = urllib.parse.quote(f"CS2 {h} {a}")
+        links = [
+            {"label": "虎扑 CS2 热议", "url": f"https://bbs.hupu.com/search?q={q}"},
+            {"label": "B站赛后复盘", "url": f"https://search.bilibili.com/all?keyword={q}"},
+        ]
+        if slug:
+            links.append({"label": "BO3.gg 赛后数据", "url": f"https://bo3.gg/matches/{slug}"})
+        return links
+    if category == "badminton":
+        q = urllib.parse.quote(f"{h} {a}")
+        q_bili = urllib.parse.quote(f"羽毛球 {h} {a}")
+        return [
+            {"label": "虎扑羽毛球热议", "url": f"https://bbs.hupu.com/search?q={q}"},
+            {"label": "B站赛后评论", "url": f"https://search.bilibili.com/all?keyword={q_bili}"},
+        ]
+    return []
+
+
 def football_watch_links(sub_category: str, home_zh: str, away_zh: str) -> list[dict[str, str]]:
     query = urllib.parse.quote(f"{home_zh} {away_zh}")
     league_title_map = {
@@ -727,6 +765,7 @@ def register_team_entry(
 def fetch_football_fixturedownload(
     now_utc: datetime,
     team_catalog: dict[str, dict[str, Any]],
+    finished_bucket: list[dict[str, Any]] | None = None,
     window_past_days: int = 2,
     window_future_days: int = 28,
 ) -> list[dict[str, Any]]:
@@ -741,6 +780,7 @@ def fetch_football_fixturedownload(
     ]
 
     start_bound = now_utc - timedelta(days=window_past_days)
+    finished_start_bound = now_utc - timedelta(days=14)
     end_bound = now_utc + timedelta(days=window_future_days)
     ucl_end_bound = now_utc + timedelta(days=45)
 
@@ -788,7 +828,9 @@ def fetch_football_fixturedownload(
             except ValueError:
                 continue
 
-            if not (start_bound <= dt_utc <= upper_bound):
+            in_main_window = start_bound <= dt_utc <= upper_bound
+            in_finished_window = finished_bucket is not None and (finished_start_bound <= dt_utc <= now_utc)
+            if not in_main_window and not in_finished_window:
                 continue
 
             home_zh = translate_football_team(home_en)
@@ -815,7 +857,7 @@ def fetch_football_fixturedownload(
                         tags.append(alias)
 
             times = format_times(dt_utc)
-            matches.append({
+            entry = {
                 "id": f"fb-{sub_cat}-{season}-{row.get('MatchNumber', kept)}",
                 "category": "football",
                 "sub_category": sub_cat,
@@ -830,10 +872,15 @@ def fetch_football_fixturedownload(
                 "highlight": highlight,
                 "tags": tags,
                 "watch_links": football_watch_links(sub_cat, home_zh, away_zh),
+                "review_links": build_review_links("football", home_zh, away_zh),
                 "source": "FixtureDownload",
                 **times,
-            })
-            kept += 1
+            }
+            if in_main_window:
+                matches.append(entry)
+                kept += 1
+            if in_finished_window and status == "finished" and score_str is not None:
+                finished_bucket.append(entry)
         log(f"  -> {league_label} 收录 {kept} 场")
 
     return matches
@@ -843,12 +890,14 @@ def fetch_football_data_org(
     api_key: str,
     now_utc: datetime,
     team_catalog: dict[str, dict[str, Any]],
+    finished_bucket: list[dict[str, Any]] | None = None,
 ) -> list[dict[str, Any]]:
     """可选官方免费 API: football-data.org v4（若配置 FOOTBALL_DATA_API_KEY 环境变量则启用）"""
     if not api_key:
         return []
-    date_from = (now_utc - timedelta(days=2)).strftime("%Y-%m-%d")
+    date_from = (now_utc - timedelta(days=10)).strftime("%Y-%m-%d")
     date_to = (now_utc + timedelta(days=28)).strftime("%Y-%m-%d")
+    main_past_bound = now_utc - timedelta(days=2)
     comps = [
         ("epl", "英超", "PL"),
         ("laliga", "西甲", "PD"),
@@ -913,7 +962,7 @@ def fetch_football_data_org(
                     if alias not in tags:
                         tags.append(alias)
 
-            matches.append({
+            entry = {
                 "id": f"fb-fd-{m.get('id')}",
                 "category": "football",
                 "sub_category": sub_cat,
@@ -928,9 +977,14 @@ def fetch_football_data_org(
                 "highlight": highlight,
                 "tags": tags,
                 "watch_links": football_watch_links(sub_cat, home_zh, away_zh),
+                "review_links": build_review_links("football", home_zh, away_zh),
                 "source": "football-data.org",
                 **format_times(dt_utc),
-            })
+            }
+            if dt_utc >= main_past_bound:
+                matches.append(entry)
+            if finished_bucket is not None and status == "finished" and score_str is not None:
+                finished_bucket.append(entry)
     return matches
 
 
@@ -1150,6 +1204,7 @@ def fetch_badminton_bwf(now_utc: datetime) -> list[dict[str, Any]]:
                     "tags": tags,
                     "note": cat,
                     "watch_links": bwf_watch_links(tmt_name, tmt_url),
+                    "review_links": build_review_links("badminton", p1_name, p2_name),
                     "source": "BWF Official",
                     **format_times(dt_utc),
                 })
@@ -1574,12 +1629,87 @@ def fetch_cs2_bo3(now_utc: datetime) -> list[dict[str, Any]]:
             "tier": tier or "C",
             "tags": tags,
             "watch_links": watch_links,
+            "review_links": build_review_links("cs2", t1_name, t2_name, item.get("slug")),
             "source": "BO3.gg",
             **format_times(dt_utc),
         })
 
     log(f"  -> BO3.gg CS2 过滤后收录 {len(matches)} 场")
     return matches
+
+
+def fetch_cs2_finished_bo3(now_utc: datetime) -> list[dict[str, Any]]:
+    """抓取近期已完赛的 S/A 级或关注战队 CS2 赛果，用于「已完赛」赛果列表。"""
+    bo3_headers = {"Origin": "https://bo3.gg", "Referer": "https://bo3.gg/"}
+    url = (
+        "https://api.bo3.gg/api/v1/matches"
+        "?page[offset]=0&page[limit]=25"
+        "&sort=-start_date"
+        "&filter[matches.status][eq]=finished"
+        "&filter[matches.discipline_id][eq]=1"
+        "&filter[matches.tier][in]=s,a"
+        "&with=teams,tournament"
+    )
+    try:
+        log("抓取 CS2 近期已完赛赛果: BO3.gg")
+        data = http_get_json(url, bo3_headers)
+        time.sleep(REQUEST_DELAY_SEC)
+    except Exception as exc:
+        log(f"BO3.gg CS2 已完赛获取失败: {exc}")
+        return []
+
+    cutoff = now_utc - timedelta(days=14)
+    results: list[dict[str, Any]] = []
+    for item in data.get("results", []):
+        start_raw = item.get("start_date")
+        if not start_raw:
+            continue
+        try:
+            dt_utc = datetime.fromisoformat(start_raw.replace("Z", "+00:00")).astimezone(UTC)
+        except ValueError:
+            continue
+        if dt_utc < cutoff or dt_utc > now_utc:
+            continue
+
+        t1 = item.get("team1") or {}
+        t2 = item.get("team2") or {}
+        tmt = item.get("tournament") or {}
+        t1_name = (t1.get("name") or "").strip()
+        t2_name = (t2.get("name") or "").strip()
+        s1 = item.get("team1_score")
+        s2 = item.get("team2_score")
+        if not t1_name or not t2_name or s1 is None or s2 is None:
+            continue
+
+        tmt_name = (tmt.get("name") or "CS2 Tournament").strip()
+        tier = (item.get("tier") or "").upper()
+        if not should_keep_cs2_match(tier, t1_name, t2_name):
+            continue
+
+        bo_type = item.get("bo_type")
+        bo_label = f"BO{bo_type}" if bo_type else "CS2"
+        results.append({
+            "id": f"cs2-bo3-{item.get('id')}",
+            "category": "cs2",
+            "sub_category": f"tier_{tier.lower()}" if tier else "cs2_match",
+            "league": tmt_name,
+            "round": f"{bo_label}" + (f" · {tier}级" if tier else ""),
+            "title": f"{t1_name} vs {t2_name}",
+            "home": {"key": canonical_team_key("cs2", t1_name), "name": t1_name, "en": t1_name, "logo": t1.get("image_url") or ""},
+            "away": {"key": canonical_team_key("cs2", t2_name), "name": t2_name, "en": t2_name, "logo": t2.get("image_url") or ""},
+            "venue": "线上/线下赛",
+            "status": "finished",
+            "score": f"{s1} - {s2}",
+            "highlight": True,
+            "tier": tier or "A",
+            "tags": [bo_label] + ([f"{tier}级赛事"] if tier else []),
+            "watch_links": [],
+            "review_links": build_review_links("cs2", t1_name, t2_name, item.get("slug")),
+            "source": "BO3.gg",
+            **format_times(dt_utc),
+        })
+    log(f"  -> BO3.gg CS2 已完赛收录 {len(results)} 场")
+    return results
 
 
 def fetch_cs2_pandascore(token: str, now_utc: datetime) -> list[dict[str, Any]]:
@@ -1663,6 +1793,7 @@ def fetch_cs2_pandascore(token: str, now_utc: datetime) -> list[dict[str, Any]]:
                 "tier": tier or "B",
                 "tags": [bo_label] + ([f"{tier}级赛事"] if tier else []) + (["关注战队"] if watched else []),
                 "watch_links": watch_links,
+                "review_links": build_review_links("cs2", t1_name, t2_name),
                 "source": "PandaScore",
                 **format_times(dt_utc),
             })
@@ -1774,11 +1905,12 @@ def main() -> int:
     fd_key = os.environ.get("FOOTBALL_DATA_API_KEY", "").strip()
     ps_token = os.environ.get("PANDASCORE_API_TOKEN", "").strip()
     team_catalog: dict[str, dict[str, Any]] = {}
+    finished_bucket: list[dict[str, Any]] = []
 
     # 1. 足球（五大联赛 + 欧冠）
-    football_matches = fetch_football_data_org(fd_key, now_utc, team_catalog) if fd_key else []
+    football_matches = fetch_football_data_org(fd_key, now_utc, team_catalog, finished_bucket) if fd_key else []
     if not football_matches:
-        football_matches = fetch_football_fixturedownload(now_utc, team_catalog)
+        football_matches = fetch_football_fixturedownload(now_utc, team_catalog, finished_bucket)
     if not football_matches:
         # 容错降级：保留上次有效缓存，防止上游临时波动导致页面变空
         football_matches = [m for m in prev_matches if m.get("category") == "football"]
@@ -1794,6 +1926,9 @@ def main() -> int:
         badminton_matches = [m for m in prev_matches if m.get("category") == "badminton"]
         if badminton_matches:
             log("羽毛球源暂不可用，沿用上次缓存")
+    for bm in badminton_matches:
+        if bm.get("status") == "finished" and bm.get("score") and not bm.get("is_tournament_preview"):
+            finished_bucket.append(bm)
 
     # 3. CS2（若配置 PandaScore 则与 BO3.gg 合并，PandaScore 优先）
     cs2_matches = []
@@ -1808,6 +1943,8 @@ def main() -> int:
         ]
         if cs2_matches:
             log("CS2 源暂无符合条件的新赛程，沿用上次过滤后的缓存")
+
+    finished_bucket.extend(fetch_cs2_finished_bo3(now_utc))
 
     # 补充 CS2 热门及世界前 50 战队目录（确保休赛期也能搜索与关注）
     fetch_cs2_top_teams_bo3(team_catalog)
@@ -1831,6 +1968,15 @@ def main() -> int:
 
     # 严格按中国北京时间（UTC 时间戳升序）排序
     all_matches.sort(key=lambda m: (m.get("start_time_utc", "9999"), m.get("category", ""), m.get("title", "")))
+
+    # 整理近期已完赛赛果（倒序排列，保留最新 40 场供前端「已完赛」面板展示最近 10 场）
+    finished_matches = deduplicate_matches(
+        [m for m in finished_bucket if m.get("status") == "finished" and m.get("score") and not m.get("is_tournament_preview")]
+    )
+    if not finished_matches:
+        finished_matches = prev_cache.get("finished_matches", [])
+    finished_matches.sort(key=lambda m: (m.get("start_time_utc", ""), m.get("category", ""), m.get("title", "")), reverse=True)
+    finished_matches = finished_matches[:40]
 
     league_sort_order = {
         "epl": 0,
@@ -1857,6 +2003,7 @@ def main() -> int:
         "cs2": sum(1 for m in all_matches if m.get("category") == "cs2"),
         "live": sum(1 for m in all_matches if m.get("status") == "live"),
         "teams": len(teams_list),
+        "finished": len(finished_matches),
     }
 
     payload = {
@@ -1870,6 +2017,7 @@ def main() -> int:
             "cs2": "PandaScore + BO3.gg" if ps_token else "BO3.gg",
         },
         "teams": teams_list,
+        "finished_matches": finished_matches,
         "matches": all_matches,
     }
 

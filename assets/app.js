@@ -7,6 +7,7 @@
 
   const state = {
     matches: [],
+    finishedMatches: [],
     teams: [],
     teamsByKey: new Map(),
     meta: null,
@@ -19,6 +20,8 @@
     favorites: new Set(),
     followedTeams: new Set(),
     followedTeamsExpanded: false,
+    finishedPanelOpen: false,
+    finishedScope: "all",  // all | followed
     subFeed: "all",        // all | football | badminton | cs2
     activePopoverMatchId: null,
     activeTeamPopoverKey: null,
@@ -66,6 +69,12 @@
     highlightOnly: document.getElementById("highlight-only"),
     searchInput: document.getElementById("search-input"),
     resultSummary: document.getElementById("result-summary"),
+    finishedToggleBtn: document.getElementById("finished-toggle-btn"),
+    finishedCountBadge: document.getElementById("finished-count-badge"),
+    finishedPanel: document.getElementById("finished-panel"),
+    finishedCloseBtn: document.getElementById("finished-close-btn"),
+    finishedScopeBtns: document.querySelectorAll("#finished-scope-tabs .chip"),
+    finishedList: document.getElementById("finished-list"),
     updatedAt: document.getElementById("updated-at"),
     refreshBtn: document.getElementById("refresh-btn"),
     scheduleRoot: document.getElementById("schedule-root"),
@@ -946,12 +955,127 @@
     });
   }
 
+  function getMergedFinishedMatches(nowMs) {
+    const byId = new Map();
+    const pushIfFinished = (m) => {
+      if (!m || m.is_tournament_preview) return;
+      if (!shouldShowCs2Match(m)) return;
+      const effStatus = getEffectiveStatus(m, nowMs);
+      if (effStatus !== "finished" || !m.score) return;
+      if (!byId.has(m.id)) byId.set(m.id, m);
+    };
+
+    (state.finishedMatches || []).forEach(pushIfFinished);
+    (state.matches || []).forEach(pushIfFinished);
+
+    return [...byId.values()].sort((a, b) =>
+      (b.start_time_utc || "").localeCompare(a.start_time_utc || "")
+    );
+  }
+
+  function parseScorePair(scoreStr) {
+    const m = String(scoreStr || "").match(/^\s*(\d+)\s*[-:]\s*(\d+)\s*$/);
+    if (!m) return null;
+    return [Number(m[1]), Number(m[2])];
+  }
+
+  function renderFinishedPanel(nowMs) {
+    const allFinished = getMergedFinishedMatches(nowMs);
+    const displayCount = Math.min(allFinished.length, 10);
+    els.finishedCountBadge.textContent = displayCount;
+    els.finishedToggleBtn.classList.toggle("expanded", state.finishedPanelOpen);
+    els.finishedToggleBtn.setAttribute("aria-expanded", state.finishedPanelOpen ? "true" : "false");
+    els.finishedPanel.classList.toggle("hidden", !state.finishedPanelOpen);
+
+    if (!state.finishedPanelOpen) return;
+
+    els.finishedScopeBtns.forEach((b) =>
+      b.classList.toggle("active", b.dataset.finishedScope === state.finishedScope)
+    );
+
+    const scoped =
+      state.finishedScope === "followed"
+        ? allFinished.filter((m) => isMatchInFavorites(m))
+        : allFinished;
+    const recent10 = scoped.slice(0, 10);
+
+    if (recent10.length === 0) {
+      els.finishedList.innerHTML = `
+        <div class="empty-state" style="padding:24px 12px;">
+          <p>${state.finishedScope === "followed" ? "近期暂无已关注球队的完赛记录" : "暂无近期已完赛赛果"}</p>
+        </div>
+      `;
+      return;
+    }
+
+    const catIconMap = { football: "⚽", badminton: "🏸", cs2: "🎮" };
+
+    els.finishedList.innerHTML = recent10
+      .map((m) => {
+        const reviewLinks = Array.isArray(m.review_links)
+          ? m.review_links.filter((lk) => lk && lk.url)
+          : [];
+        const primaryUrl = reviewLinks[0]?.url || "";
+        const scorePair = parseScorePair(m.score);
+        const homeClass =
+          scorePair && scorePair[0] !== scorePair[1]
+            ? scorePair[0] > scorePair[1]
+              ? "finished-team-winner"
+              : "finished-team-loser"
+            : "";
+        const awayClass =
+          scorePair && scorePair[0] !== scorePair[1]
+            ? scorePair[1] > scorePair[0]
+              ? "finished-team-winner"
+              : "finished-team-loser"
+            : "";
+
+        const shortDate = (m.start_time_bjt || "").slice(5) || `${m.date_bjt || ""} ${m.time_bjt || ""}`.trim();
+        const catIcon = catIconMap[m.category] || "🏁";
+        const isTeamFollowed = isMatchFollowedByTeam(m);
+
+        const matchupInner = `
+          <span class="team-inline ${homeClass}">${teamIconHtml(m.home)}<span class="finished-team-name">${escapeHtml(m.home?.name || "")}</span></span>
+          <span class="finished-score-pill">${escapeHtml(m.score)}</span>
+          <span class="team-inline ${awayClass}">${teamIconHtml(m.away)}<span class="finished-team-name">${escapeHtml(m.away?.name || "")}</span></span>
+        `;
+
+        const matchupBlock = primaryUrl
+          ? `<a class="finished-match-link" href="${escapeHtml(primaryUrl)}" target="_blank" rel="noopener noreferrer" title="前往 ${escapeHtml(reviewLinks[0].label)}">${matchupInner}</a>`
+          : `<div class="finished-match-link">${matchupInner}</div>`;
+
+        const linksHtml = reviewLinks
+          .slice(0, 3)
+          .map(
+            (lk, idx) =>
+              `<a class="review-link-btn ${idx === 0 ? "primary" : ""}" href="${escapeHtml(lk.url)}" target="_blank" rel="noopener noreferrer">${idx === 0 ? "💬" : "🔗"} ${escapeHtml(lk.label)}</a>`
+          )
+          .join("");
+
+        return `
+          <article class="finished-item cat-${escapeHtml(m.category)}">
+            <div class="finished-time-col">
+              <div class="finished-league-row">
+                <span class="sport-tag ${escapeHtml(m.category)}">${catIcon} ${escapeHtml(m.league)}</span>
+                ${isTeamFollowed ? `<span class="followed-match-badge">⭐</span>` : ""}
+              </div>
+              <span>${escapeHtml(shortDate)}</span>
+            </div>
+            ${matchupBlock}
+            <div class="finished-review-links">${linksHtml}</div>
+          </article>
+        `;
+      })
+      .join("");
+  }
+
   function render() {
     const nowMs = Date.now();
     const todayBjt = toBjtParts(new Date(nowMs)).dateStr;
 
     renderFollowedTeamsBar();
     renderSearchTeamSuggestions(nowMs);
+    renderFinishedPanel(nowMs);
 
     // 1. 计算当前时间/搜索条件下的各分类计数
     const baseFiltered = filterByRangeAndSearch(state.matches, nowMs, todayBjt);
@@ -1169,6 +1293,7 @@
       const data = await res.json();
       state.meta = data;
       state.matches = Array.isArray(data.matches) ? data.matches : [];
+      state.finishedMatches = Array.isArray(data.finished_matches) ? data.finished_matches : [];
       buildTeamsIndex(data.teams, state.matches);
       els.updatedAt.textContent = `数据更新：${data.updated_at_bjt || "--"} (北京时间)`;
       if (data.sources) {
@@ -1232,6 +1357,22 @@
     });
 
     els.refreshBtn.addEventListener("click", () => loadData(true));
+
+    // 已完赛赛果面板交互
+    els.finishedToggleBtn.addEventListener("click", () => {
+      state.finishedPanelOpen = !state.finishedPanelOpen;
+      renderFinishedPanel(Date.now());
+    });
+    els.finishedCloseBtn.addEventListener("click", () => {
+      state.finishedPanelOpen = false;
+      renderFinishedPanel(Date.now());
+    });
+    els.finishedScopeBtns.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        state.finishedScope = btn.dataset.finishedScope;
+        renderFinishedPanel(Date.now());
+      });
+    });
 
     // 关注球队快捷栏事件
     els.openTeamModalBtn.addEventListener("click", () => openTeamModal());

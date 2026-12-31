@@ -8,7 +8,7 @@
   <meta name="theme-color" content="#0f172a" />
   <link rel="icon" href="./assets/icon.svg" type="image/svg+xml" />
   <link rel="manifest" href="./manifest.json" />
-  <link rel="stylesheet" href="./assets/styles.css?v=20261230" />
+  <link rel="stylesheet" href="./assets/styles.css?v=20261231" />
 </head>
 <body>
   <header class="topbar">
@@ -127,14 +127,45 @@
       <div id="search-team-suggestions" class="search-team-suggestions hidden" aria-label="匹配球队"></div>
     </section>
 
-    <!-- 数据元信息条 -->
+    <!-- 数据元信息条与已完赛入口 -->
     <div class="meta-bar">
-      <div id="result-summary">正在加载赛程数据...</div>
+      <div class="meta-left">
+        <div id="result-summary">正在加载赛程数据...</div>
+        <button
+          id="finished-toggle-btn"
+          class="finished-toggle-btn"
+          type="button"
+          aria-expanded="false"
+          aria-controls="finished-panel"
+        >
+          <span>🏁 已完赛</span>
+          <span class="finished-count-badge" id="finished-count-badge">0</span>
+          <span class="toggle-arrow" aria-hidden="true">▾</span>
+        </button>
+      </div>
       <div class="meta-right">
         <span id="updated-at">更新时间：--</span>
         <button id="refresh-btn" class="link-btn" type="button">重新拉取页面数据</button>
       </div>
     </div>
+
+    <!-- 最近 10 场已完赛赛果面板 -->
+    <section id="finished-panel" class="finished-panel hidden" aria-label="最近10场已完赛赛果">
+      <div class="finished-panel-header">
+        <div class="finished-panel-title-wrap">
+          <h2 class="finished-panel-title">🏁 最近 10 场已完赛赛果</h2>
+          <span class="finished-panel-hint">点击比赛或右侧入口前往第三方赛后评论页</span>
+        </div>
+        <div class="finished-panel-controls">
+          <div class="finished-scope-tabs" id="finished-scope-tabs" role="group" aria-label="已完赛筛选">
+            <button class="chip active" data-finished-scope="all" type="button">全部</button>
+            <button class="chip" data-finished-scope="followed" type="button">⭐ 仅关注</button>
+          </div>
+          <button id="finished-close-btn" class="mini-btn" type="button">收起 ▴</button>
+        </div>
+      </div>
+      <div id="finished-list" class="finished-list"></div>
+    </section>
 
     <!-- 赛程时间线容器 -->
     <section id="schedule-root" class="schedule-root" aria-live="polite">
@@ -253,6 +284,6 @@
     <button id="team-pop-filter-btn" class="cal-pop-item" type="button" role="menuitem"></button>
   </div>
 
-  <script src="./assets/app.js?v=20261230"></script>
+  <script src="./assets/app.js?v=20261231"></script>
 </body>
 </html>

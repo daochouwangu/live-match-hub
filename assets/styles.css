@@ -794,10 +794,243 @@ body {
   color: var(--text-muted);
 }
 
+.meta-left {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
 .meta-right {
   display: flex;
   align-items: center;
   gap: 12px;
+}
+
+/* 已完赛按钮与赛果面板 */
+.finished-toggle-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 12px;
+  border-radius: 999px;
+  border: 1px solid color-mix(in srgb, var(--accent) 45%, var(--border));
+  background: color-mix(in srgb, var(--accent) 12%, var(--surface));
+  color: var(--text);
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.finished-toggle-btn:hover {
+  border-color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 22%, var(--surface));
+}
+
+.finished-toggle-btn.expanded {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #0b1120;
+}
+
+.finished-toggle-btn .toggle-arrow {
+  display: inline-block;
+  font-size: 0.72rem;
+  transition: transform 0.18s ease;
+}
+
+.finished-toggle-btn.expanded .toggle-arrow {
+  transform: rotate(180deg);
+}
+
+.finished-count-badge {
+  font-size: 0.72rem;
+  padding: 0 6px;
+  border-radius: 999px;
+  background: rgba(15, 23, 42, 0.25);
+  font-variant-numeric: tabular-nums;
+}
+
+.finished-panel {
+  background: var(--surface);
+  border: 1px solid color-mix(in srgb, var(--accent) 35%, var(--border));
+  border-radius: var(--radius);
+  padding: 14px;
+  margin-bottom: 16px;
+  box-shadow: var(--shadow);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.finished-panel.hidden {
+  display: none;
+}
+
+.finished-panel-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--border);
+}
+
+.finished-panel-title-wrap {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.finished-panel-title {
+  font-size: 0.96rem;
+  font-weight: 700;
+}
+
+.finished-panel-hint {
+  font-size: 0.76rem;
+  color: var(--text-muted);
+}
+
+.finished-panel-controls {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.finished-scope-tabs {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.finished-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.finished-item {
+  display: grid;
+  grid-template-columns: 112px 1fr auto;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--border);
+  transition: background 0.15s ease, border-color 0.15s ease;
+}
+
+.finished-item:hover {
+  background: var(--surface-hover);
+  border-color: color-mix(in srgb, var(--accent) 45%, var(--border));
+}
+
+.finished-item.cat-football {
+  border-left-color: var(--football);
+}
+
+.finished-item.cat-badminton {
+  border-left-color: var(--badminton);
+}
+
+.finished-item.cat-cs2 {
+  border-left-color: var(--cs2);
+}
+
+.finished-time-col {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  font-size: 0.74rem;
+  color: var(--text-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.finished-league-row {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  flex-wrap: wrap;
+}
+
+.finished-match-link {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  text-decoration: none;
+  color: var(--text);
+  font-size: 0.94rem;
+  font-weight: 600;
+  min-width: 0;
+}
+
+a.finished-match-link:hover .finished-team-name {
+  color: var(--accent);
+}
+
+.finished-team-winner {
+  color: var(--text);
+  font-weight: 700;
+}
+
+.finished-team-loser {
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+.finished-score-pill {
+  padding: 2px 9px;
+  border-radius: 7px;
+  background: color-mix(in srgb, var(--accent) 16%, var(--surface));
+  border: 1px solid color-mix(in srgb, var(--accent) 40%, var(--border));
+  color: var(--accent);
+  font-size: 0.88rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.finished-review-links {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 6px;
+}
+
+.review-link-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 9px;
+  border-radius: 8px;
+  font-size: 0.74rem;
+  font-weight: 600;
+  text-decoration: none;
+  color: var(--text);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  transition: all 0.15s;
+  white-space: nowrap;
+}
+
+.review-link-btn:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.review-link-btn.primary {
+  color: var(--accent);
+  border-color: color-mix(in srgb, var(--accent) 45%, var(--border));
+  background: color-mix(in srgb, var(--accent) 12%, var(--surface));
 }
 
 .link-btn {
@@ -1424,5 +1657,14 @@ body {
   .active-team-banner {
     flex-direction: column;
     align-items: flex-start;
+  }
+
+  .finished-item {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+
+  .finished-review-links {
+    justify-content: flex-start;
   }
 }
