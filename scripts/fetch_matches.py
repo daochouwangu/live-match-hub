@@ -542,6 +542,391 @@ BWF_EVENT_ZH = {
     "XT": "混团",
 }
 
+BWF_COUNTRY_ZH: dict[str, str] = {
+    "China": "中国",
+    "Korea": "韩国",
+    "Japan": "日本",
+    "Indonesia": "印尼",
+    "Malaysia": "马来西亚",
+    "Denmark": "丹麦",
+    "Thailand": "泰国",
+    "India": "印度",
+    "Chinese Taipei": "中国台北",
+    "Hong Kong China": "中国香港",
+    "France": "法国",
+    "Singapore": "新加坡",
+    "England": "英格兰",
+    "Canada": "加拿大",
+    "USA": "美国",
+    "Germany": "德国",
+    "Spain": "西班牙",
+    "Scotland": "苏格兰",
+    "Ireland": "爱尔兰",
+    "Bulgaria": "保加利亚",
+    "Vietnam": "越南",
+    "Ukraine": "乌克兰",
+    "Turkiye": "土耳其",
+    "Brazil": "巴西",
+    "Czechia": "捷克",
+    "Australia": "澳大利亚",
+    "Netherlands": "荷兰",
+}
+
+# 羽毛球选手中文译名及多平台音译/常用别名表
+# 格式: (主中文名, [英文原名/变体], [不同平台音译与常用中文别名])
+BWF_INDIVIDUAL_SPECS: list[tuple[str, list[str], list[str]]] = [
+    # === 中国大陆 ===
+    ("石宇奇", ["SHI Yu Qi", "Shi Yuqi"], ["石头", "小石头"]),
+    ("李诗沣", ["LI Shi Feng", "Li Shifeng"], ["沣仔"]),
+    ("翁泓阳", ["WENG Hong Yang", "Weng Hongyang"], []),
+    ("陆光祖", ["LU Guang Zu", "Lu Guangzu"], ["阿祖"]),
+    ("胡哲安", ["HU Zhe An", "Hu Zhean"], []),
+    ("朱轩辰", ["ZHU Xuan Chen", "Zhu Xuanchen"], []),
+    ("董天尧", ["DONG Tian Yao", "Dong Tianyao"], []),
+    ("王正行", ["WANG Zheng Xing", "Wang Zhengxing"], []),
+    ("雷兰曦", ["LEI Lan Xi", "Lei Lanxi"], []),
+    ("王祉怡", ["WANG Zhi Yi", "Wang Zhiyi"], []),
+    ("陈雨菲", ["CHEN Yu Fei", "Chen Yufei"], ["菲菲"]),
+    ("韩悦", ["HAN Yue", "Han Yue"], []),
+    ("韩千禧", ["HAN Qian Xi", "Han Qianxi"], []),
+    ("徐文婧", ["XU Wen Jing", "Xu Wenjing"], []),
+    ("高昉洁", ["GAO Fang Jie", "Gao Fangjie"], []),
+    ("梁伟铿", ["LIANG Wei Keng", "Liang Weikeng"], ["肥仔"]),
+    ("王昶", ["WANG Chang", "Wang Chang"], []),
+    ("陈柏阳", ["CHEN Bo Yang", "Chen Boyang"], []),
+    ("刘毅", ["LIU Yi", "Liu Yi"], []),
+    ("胡珂源", ["HU Ke Yuan", "Hu Keyuan"], []),
+    ("林祥毅", ["LIN Xiang Yi", "Lin Xiangyi"], []),
+    ("何济霆", ["HE Ji Ting", "He Jiting"], []),
+    ("任翔宇", ["REN Xiang Yu", "Ren Xiangyu"], []),
+    ("刘圣书", ["LIU Sheng Shu", "Liu Shengshu"], []),
+    ("谭宁", ["TAN Ning", "Tan Ning"], []),
+    ("陈清晨", ["CHEN Qing Chen", "Chen Qingchen"], []),
+    ("贾一凡", ["JIA Yi Fan", "Jia Yifan"], []),
+    ("张殊贤", ["ZHANG Shu Xian", "Zhang Shuxian"], []),
+    ("鲍骊婧", ["BAO Li Jing", "Bao Lijing"], []),
+    ("曹梓涵", ["CAO Zi Han", "Cao Zihan"], []),
+    ("李怡婧", ["LI Yi Jing", "Li Yijing"], []),
+    ("罗徐敏", ["LUO Xu Min", "Luo Xumin"], []),
+    ("罗意", ["LUO Yi", "Luo Yi"], []),
+    ("王汀戈", ["WANG Ting Ge", "Wang Tingge"], []),
+    ("廖立曦", ["LIAO Li Xi", "Liao Lixi"], []),
+    ("沈诗瑶", ["SHEN Shi Yao", "Shen Shiyao"], []),
+    ("陈樊淑湉", ["CHEN Fan Shu Tian", "Chen Fanshutian"], []),
+    ("冯彦哲", ["FENG Yan Zhe", "Feng Yanzhe"], []),
+    ("黄东萍", ["HUANG Dong Ping", "Huang Dongping"], ["东萍"]),
+    ("蒋振邦", ["JIANG Zhen Bang", "Jiang Zhenbang"], []),
+    ("魏雅欣", ["WEI Ya Xin", "Wei Yaxin"], []),
+    ("郭新娃", ["GUO Xin Wa", "Guo Xinwa"], []),
+    ("陈芳卉", ["CHEN Fang Hui", "Chen Fanghui"], []),
+    ("程星", ["CHENG Xing", "Cheng Xing"], []),
+    ("张驰", ["ZHANG Chi", "Zhang Chi"], []),
+    ("高家炫", ["GAO Jia Xuan", "Gao Jiaxuan"], []),
+    ("吴梦莹", ["WU Meng Ying", "Wu Mengying"], []),
+    ("朱一珺", ["ZHU Yi Jun", "Zhu Yijun"], []),
+    ("李茜", ["LI Qian", "Li Qian"], []),
+    ("李泓毅", ["LI Hong Yi", "Li Hongyi"], []),
+    ("黄可欣", ["HUANG Ke Xin", "Huang Kexin"], []),
+    ("马曦翔", ["MA Xi Xiang", "Ma Xixiang"], []),
+    ("秦慧芷", ["QIN Hui Zhi", "Qin Huizhi"], []),
+    ("郑思维", ["ZHENG Si Wei", "Zheng Siwei"], []),
+    ("黄雅琼", ["HUANG Ya Qiong", "Huang Yaqiong"], []),
+    # === 中国台北 / 中国香港 ===
+    ("周天成", ["CHOU Tien Chen", "Chou Tienchen"], ["小天"]),
+    ("林俊易", ["LIN Chun-Yi", "LIN Chun Yi", "Lin Chunyi"], ["左手重炮"]),
+    ("戚又仁", ["CHI Yu Jen", "Chi Yujen"], []),
+    ("王柏崴", ["WANG Po-Wei", "WANG Po Wei"], []),
+    ("苏力扬", ["SU Li Yang", "Su Liyang"], []),
+    ("李佳豪", ["LEE Chia Hao", "Lee Chiahao"], []),
+    ("王子维", ["WANG Tzu Wei", "Wang Tzuwei"], []),
+    ("戴资颖", ["TAI Tzu Ying", "Tai Tzuying"], ["小戴"]),
+    ("林湘缇", ["LIN Hsiang Ti", "Lin Hsiangti"], []),
+    ("邱品蒨", ["CHIU Pin-Chian", "CHIU Pin Chian"], []),
+    ("黄宥薰", ["HUANG Yu-Hsun", "HUANG Yu Hsun"], []),
+    ("宋硕芸", ["SUNG Shuo Yun", "Sung Shuoyun"], []),
+    ("董秋彤", ["TUNG Ciou-Tong", "TUNG Ciou Tong"], []),
+    ("李哲辉", ["LEE Jhe-Huei", "LEE Jhe Huei"], []),
+    ("杨博轩", ["YANG Po-Hsuan", "YANG Po Hsuan"], []),
+    ("李芳至", ["Fang-Chih LEE", "LEE Fang-Chih", "LEE Fang Chih"], []),
+    ("李芳任", ["Fang-Jen LEE", "LEE Fang-Jen", "LEE Fang Jen"], []),
+    ("邱相榤", ["CHIU Hsiang Chieh", "Chiu Hsiangchieh"], []),
+    ("王齐麟", ["WANG Chi-Lin", "WANG Chi Lin"], ["麟洋"]),
+    ("许尹鏸", ["HSU Yin-Hui", "HSU Yin Hui"], []),
+    ("林芝昀", ["LIN Jhih Yun", "Lin Jhihyun"], []),
+    ("谢沛珊", ["HSIEH Pei Shan", "Hsieh Peishan"], []),
+    ("洪恩慈", ["HUNG En-Tzu", "HUNG En Tzu"], []),
+    ("许雅晴", ["HSU Ya Ching", "Hsu Yaching"], []),
+    ("宋祐媗", ["SUNG Yu-Hsuan", "SUNG Yu Hsuan"], []),
+    ("叶宏蔚", ["YE Hong Wei", "Ye Hongwei"], []),
+    ("詹又蓁", ["Nicole Gonzales CHAN", "CHAN Nicole Gonzales"], []),
+    ("胡绫芳", ["HU Ling Fang", "Hu Lingfang"], []),
+    ("刘广珩", ["LIU Kuang Heng", "Liu Kuangheng"], []),
+    ("李卓耀", ["LEE Cheuk Yiu", "Lee Cheukyiu"], []),
+    ("伍家朗", ["NG Ka Long Angus", "NG Ka Long", "Angus Ng Ka Long"], ["伍家朗"]),
+    ("吴英伦", ["Jason GUNAWAN", "Gunawan Jason"], []),
+    ("杨雅婷", ["YEUNG Nga Ting", "Yeung Ngating"], []),
+    ("杨霈霖", ["YEUNG Pui Lam", "Yeung Puilam"], []),
+    ("邓俊文", ["TANG Chun Man", "Tang Chunman"], []),
+    ("谢影雪", ["TSE Ying Suet", "Tse Yingsuet"], []),
+    ("吕乐乐", ["LUI Lok Lok", "Lui Loklok"], []),
+    ("曾晓昕", ["TSANG Hiu Yan", "Tsang Hiuyan"], []),
+    ("陈延泽", ["CHAN Yin Chak", "Chan Yinchak"], []),
+    ("吴芷柔", ["NG Tsz Yau", "Ng Tszyau"], []),
+    # === 韩国 ===
+    ("安洗莹", ["AN Se Young", "An Seyoung"], ["安洗荣", "安少女", "小安"]),
+    ("金佳恩", ["KIM Ga Eun", "Kim Gaeun"], []),
+    ("沈有振", ["SIM Yu Jin", "Sim Yujin"], ["沈有珍"]),
+    ("金元昊", ["KIM Won Ho", "Kim Wonho", "Won Ho Kim"], ["金元浩"]),
+    ("徐承宰", ["SEO Seung Jae", "Seo Seungjae", "Seung Jae Seo"], ["徐承载"]),
+    ("姜珉赫", ["KANG Min Hyuk", "Kang Minhyuk"], ["姜敏赫"]),
+    ("奇东柱", ["KI Dong Ju", "Ki Dongju"], []),
+    ("白荷娜", ["BAEK Ha Na", "Baek Hana"], []),
+    ("李昭希", ["LEE So Hee", "Lee Sohee"], ["李绍希"]),
+    ("金慧贞", ["KIM Hye Jeong", "Kim Hyejeong"], ["金慧贞"]),
+    ("孔熙容", ["KONG Hee Yong", "Kong Heeyong"], []),
+    ("金裕贞", ["KIM Yu Jung", "Kim Yujung"], []),
+    ("李幽琳", ["LEE Yu Lim", "Lee Yulim"], []),
+    ("全奕陈", ["JEON Hyeok Jin", "Jeon Hyeokjin"], ["全奕珍"]),
+    ("金载贤", ["KIM Jae Hyeon", "Kim Jaehyeon"], []),
+    ("张河静", ["JANG Ha Jeong", "Jang Hajeong"], []),
+    # === 日本 ===
+    ("奈良冈功大", ["Kodai NARAOKA", "NARAOKA Kodai"], ["奈良冈", "磨王"]),
+    ("渡边航贵", ["Koki WATANABE", "WATANABE Koki"], []),
+    ("田中涌士", ["Yushi TANAKA", "TANAKA Yushi"], []),
+    ("西本拳太", ["Kenta NISHIMOTO", "NISHIMOTO Kenta"], []),
+    ("冲本优大", ["Yudai OKIMOTO", "OKIMOTO Yudai"], []),
+    ("山口茜", ["Akane YAMAGUCHI", "YAMAGUCHI Akane"], ["小马达"]),
+    ("宫崎友花", ["Tomoka MIYAZAKI", "MIYAZAKI Tomoka"], ["宫崎"]),
+    ("奥原希望", ["Nozomi OKUHARA", "OKUHARA Nozomi"], ["奥原"]),
+    ("郡司莉子", ["Riko GUNJI", "GUNJI Riko"], []),
+    ("明地阳菜", ["Hina AKECHI", "AKECHI Hina"], []),
+    ("仁平菜月", ["Natsuki NIDAIRA", "NIDAIRA Natsuki"], []),
+    ("保木卓朗", ["Takuro HOKI", "HOKI Takuro"], []),
+    ("小林优吾", ["Yugo KOBAYASHI", "KOBAYASHI Yugo"], []),
+    ("福岛由纪", ["Yuki FUKUSHIMA", "FUKUSHIMA Yuki"], []),
+    ("松本麻佑", ["Mayu MATSUMOTO", "MATSUMOTO Mayu"], []),
+    ("岩永铃", ["Rin IWANAGA", "IWANAGA Rin"], []),
+    ("中西贵映", ["Kie NAKANISHI", "NAKANISHI Kie"], []),
+    ("广田彩花", ["Sayaka HIROTA", "HIROTA Sayaka"], []),
+    ("樱本绚子", ["Ayako SAKURAMOTO", "SAKURAMOTO Ayako"], []),
+    ("松山奈未", ["Nami MATSUYAMA", "MATSUYAMA Nami"], []),
+    ("志田千阳", ["Chiharu SHIDA", "SHIDA Chiharu"], ["志田"]),
+    ("五十岚有纱", ["Arisa IGARASHI", "IGARASHI Arisa", "Arisa HIGASHINO", "HIGASHINO Arisa"], ["东野有纱"]),
+    ("渡边勇大", ["Yuta WATANABE", "WATANABE Yuta"], ["东渡"]),
+    ("田口真彩", ["Maya TAGUCHI", "TAGUCHI Maya"], []),
+    ("古贺辉", ["Akira KOGA", "KOGA Akira"], []),
+    ("斋藤夏", ["Natsu SAITO", "SAITO Natsu"], []),
+    ("霜上雄一", ["Yuichi SHIMOGAMI", "SHIMOGAMI Yuichi"], []),
+    ("保原彩夏", ["Sayaka HOBARA", "HOBARA Sayaka"], []),
+    ("广上瑠依", ["Rui HIROKAMI", "HIROKAMI Rui"], []),
+    # === 丹麦 / 欧洲 ===
+    ("安赛龙", ["Viktor AXELSEN", "AXELSEN Viktor"], ["阿萨尔森", "维克托·阿萨尔森", "阿克塞尔森", "龙王"]),
+    ("安东森", ["Anders ANTONSEN", "ANTONSEN Anders"], ["安童生", "安德斯·安东森"]),
+    ("格姆克", ["Rasmus GEMKE", "GEMKE Rasmus"], ["杰姆克", "拉斯穆斯·格姆克"]),
+    ("阿斯特鲁普", ["Kim ASTRUP", "ASTRUP Kim"], ["金·阿斯特鲁普"]),
+    ("拉斯姆森", ["Anders Skaarup RASMUSSEN", "RASMUSSEN Anders Skaarup", "Anders RASMUSSEN"], ["安德斯·拉斯姆森"]),
+    ("克里斯蒂安森", ["Mathias CHRISTIANSEN", "CHRISTIANSEN Mathias"], ["马蒂亚斯"]),
+    ("博尔", ["Alexandra BØJE", "Alexandra BOJE", "BOJE Alexandra"], ["博耶", "亚历山德拉·博尔"]),
+    ("莱恩", ["Line Højmark KJAERSFELDT", "Line KJAERSFELDT", "KJAERSFELDT Line"], ["杰克斯菲德", "凯尔斯菲尔特"]),
+    ("克里斯托弗森", ["Line CHRISTOPHERSEN", "CHRISTOPHERSEN Line"], []),
+    ("米娅", ["Mia BLICHFELDT", "BLICHFELDT Mia"], ["布里西费尔特", "布利希费尔特"]),
+    ("拉尼尔", ["Alex LANIER", "LANIER Alex"], ["亚历克斯·拉尼尔", "拉尼耶"]),
+    ("小波波夫", ["Christo POPOV", "POPOV Christo"], ["克里斯托·波波夫", "波波夫"]),
+    ("大波波夫", ["Toma Junior POPOV", "POPOV Toma Junior"], ["托马·波波夫", "波波夫"]),
+    ("吉凯尔", ["Thom GICQUEL", "GICQUEL Thom"], ["汤姆·吉凯尔", "吉奎尔"]),
+    ("德尔吕", ["Delphine DELRUE", "DELRUE Delphine"], ["德尔鲁"]),
+    ("本·莱恩", ["Ben LANE", "LANE Ben"], ["莱恩"]),
+    ("文迪", ["Sean VENDY", "VENDY Sean"], ["肖恩·文迪"]),
+    ("斯托伊娃姐妹", ["Gabriela STOEVA", "STOEWA Gabriela"], ["加布里埃拉·斯托伊娃"]),
+    ("吉尔莫", ["Kirsty GILMOUR", "GILMOUR Kirsty"], ["克里斯蒂·吉尔莫"]),
+    ("阮日", ["Nhat NGUYEN", "NGUYEN Nhat"], []),
+    # === 泰国 / 东南亚 / 印度 / 美洲 ===
+    ("昆拉武特", ["Kunlavut VITIDSARN", "VITIDSARN Kunlavut"], ["坤拉武特", "昆拉", "昆昆", "维提讪"]),
+    ("因达农", ["Ratchanok INTANON", "INTANON Ratchanok"], ["拉差诺", "拉差诺·因达农", "小拉"]),
+    ("李美妙", ["Pornpawee CHOCHUWONG", "CHOCHUWONG Pornpawee"], ["磋楚沃", "波恩帕薇"]),
+    ("革通", ["Supanida KATETHONG", "KATETHONG Supanida"], ["苏帕尼达", "卡特通"]),
+    ("布桑南", ["Busanan ONGBAMRUNGPHAN", "ONGBAMRUNGPHAN Busanan"], ["布桑兰", "翁巴本攀"]),
+    ("碧查梦", ["Pitchamon OPATNIPUTH", "OPATNIPUTH Pitchamon"], ["欧帕妮普"]),
+    ("德差波", ["Dechapol PUAVARANUKROH", "PUAVARANUKROH Dechapol"], ["德查波", "德差波尔"]),
+    ("苏皮萨拉", ["Supissara PAEWSAMPRAN", "PAEWSAMPRAN Supissara"], ["素比莎拉"]),
+    ("沙西丽", ["Sapsiree TAERATTANACHAI", "TAERATTANACHAI Sapsiree"], ["萨普斯莉", "莎西丽"]),
+    ("帕克卡波", ["Pakkapon TEERARATSAKUL", "TEERARATSAKUL Pakkapon"], ["帕卡蓬"]),
+    ("帕尼查蓬", ["Panitchaphon TEERARATSAKUL", "TEERARATSAKUL Panitchaphon"], []),
+    ("乔纳坦", ["Jonatan CHRISTIE", "CHRISTIE Jonatan"], ["克里斯蒂", "乔纳坦·克里斯蒂", "柯震东"]),
+    ("金廷", ["Anthony Sinisuka GINTING", "GINTING Anthony Sinisuka", "Anthony GINTING"], ["金庭", "安东尼·金廷"]),
+    ("法汉", ["Alwi FARHAN", "FARHAN Alwi"], ["阿尔维·法汉"]),
+    ("乌拜迪拉", ["Moh. Zaki UBAIDILLAH", "Zaki UBAIDILLAH"], []),
+    ("玛丽斯卡", ["Gregoria Mariska TUNJUNG", "TUNJUNG Gregoria Mariska", "Gregoria TUNJUNG"], ["东宗", "图恩琼", "玛莉丝卡"]),
+    ("瓦尔达尼", ["Putri Kusuma WARDANI", "WARDANI Putri Kusuma"], ["普特里·瓦尔达尼", "沃达尼"]),
+    ("阿尔菲安", ["Fajar ALFIAN", "ALFIAN Fajar"], ["法加尔", "法贾尔"]),
+    ("菲克里", ["Muhammad Shohibul FIKRI", "FIKRI Muhammad Shohibul"], ["菲克里"]),
+    ("卡尔南多", ["Leo Rolly CARNANDO", "CARNANDO Leo Rolly"], ["卡南多"]),
+    ("马丁", ["Daniel MARTHIN", "MARTHIN Daniel"], []),
+    ("古塔马", ["Sabar Karyaman GUTAMA", "GUTAMA Sabar Karyaman"], ["萨巴尔"]),
+    ("伊斯法哈尼", ["Moh Reza Pahlevi ISFAHANI", "ISFAHANI Moh Reza Pahlevi"], ["雷扎"]),
+    ("普拉蒂维", ["Amallia Cahaya PRATIWI", "PRATIWI Amallia Cahaya"], ["阿玛莉亚"]),
+    ("拉马丹蒂", ["Siti Fadia Silva RAMADHANTI", "RAMADHANTI Siti Fadia Silva"], ["法迪亚", "拉玛丹蒂"]),
+    ("李梓嘉", ["LEE Zii Jia", "Lee Ziijia"], ["小李", "梓嘉"]),
+    ("梁峻豪", ["LEONG Jun Hao", "Leong Junhao"], []),
+    ("谢定峰", ["Aaron CHIA", "CHIA Aaron"], []),
+    ("苏伟译", ["SOH Wooi Yik", "Soh Wooiyik"], []),
+    ("吴世飞", ["GOH Sze Fei", "Goh Szefei"], []),
+    ("伊祖丁", ["Nur IZZUDDIN", "IZZUDDIN Nur"], ["努尔·伊祖丁"]),
+    ("万炜聪", ["MAN Wei Chong", "Man Weichong"], ["聪文"]),
+    ("郑凯文", ["TEE Kai Wun", "Tee Kaiwun"], ["聪文"]),
+    ("陈康乐", ["Pearly TAN", "TAN Pearly"], []),
+    ("蒂娜", ["THINAAH Muralitharan", "Muralitharan THINAAH", "THINAAH"], ["穆拉利塔兰"]),
+    ("陈堂杰", ["CHEN Tang Jie", "Chen Tangjie"], []),
+    ("杜颐沩", ["TOH Ee Wei", "Toh Eewei"], ["杜依蔚"]),
+    ("吴埙阀", ["GOH Soon Huat", "Goh Soonhuat"], []),
+    ("赖洁敏", ["LAI Shevon Jemie", "Shevon Jemie LAI"], []),
+    ("许邦荣", ["HOO Pang Ron", "Hoo Pangron"], []),
+    ("赖沛君", ["LAI Pei Jing", "Lai Peijing"], []),
+    ("骆建佑", ["LOH Kean Yew", "Loh Keanyew"], ["骆健佑"]),
+    ("郑加恒", ["Jia Heng TEH", "TEH Jia Heng", "Jason TEH"], []),
+    ("杨佳敏", ["YEO Jia Min", "Yeo Jiamin"], []),
+    ("拉克什亚", ["Lakshya SEN", "SEN Lakshya"], ["森", "拉克什亚·森", "拉什亚"]),
+    ("辛杜", ["PUSARLA V. Sindhu", "PV Sindhu", "P. V. Sindhu", "SINDHU P. V."], ["辛德胡", "普萨拉·辛杜"]),
+    ("普兰诺伊", ["PRANNOY H. S.", "H. S. PRANNOY", "HS Prannoy"], ["普拉诺伊"]),
+    ("斯里坎特", ["KIDAMBI Srikanth", "Srikanth KIDAMBI"], ["基达姆比"]),
+    ("兰基雷迪", ["Satwiksairaj RANKIREDDY", "RANKIREDDY Satwiksairaj"], ["萨特维克", "黑塔"]),
+    ("谢提", ["Chirag SHETTY", "SHETTY Chirag"], ["奇拉格·谢提", "黑塔"]),
+    ("赖浩俊", ["Victor LAI", "LAI Victor"], []),
+    ("李文珊", ["Michelle LI", "LI Michelle"], []),
+    ("杨灿", ["Brian YANG", "YANG Brian"], []),
+    ("张蓓雯", ["Beiwen ZHANG", "ZHANG Beiwen"], []),
+    ("阮翠玲", ["NGUYEN Thuy Linh", "Thuy Linh NGUYEN"], []),
+]
+
+# 双打组合常用中文昵称（跨平台简称）
+BWF_PAIR_NICKNAMES: dict[tuple[str, str], list[str]] = {
+    ("liangweikeng", "wangchang"): ["梁王", "梁王组合"],
+    ("fengyanzhe", "huangdongping"): ["凤凰", "凤凰组合"],
+    ("jiangzhenbang", "weiyaxin"): ["酱板鸭", "丫邦", "邦丫"],
+    ("liushengshu", "tanning"): ["圣坛", "圣坛组合"],
+    ("chenqingchen", "jiayifan"): ["凡尘", "凡尘组合"],
+    ("zhengsiwei", "huangyaqiong"): ["雅思", "雅思组合"],
+    ("chenboyang", "liuyi"): ["一百分", "一百分组合"],
+    ("hejiting", "renxiangyu"): ["任何", "任何组合"],
+    ("guoxinwa", "chenfanghui"): ["娃卉", "新卉"],
+    ("chengxing", "zhangchi"): ["星驰", "星驰组合"],
+    ("aaronchia", "sohwooiyik"): ["谢苏", "谢苏组合"],
+    ("gohszefei", "nurizzuddin"): ["飞丁", "飞丁组合"],
+    ("manweichong", "teekaiwun"): ["聪文", "聪文组合"],
+    ("kimwonho", "seoseungjae"): ["金徐", "金徐组合"],
+    ("baekhana", "leesohee"): ["白李", "白李组合"],
+    ("pearlytan", "thinaahmuralitharan"): ["乐蒂", "乐蒂组合"],
+    ("chiragshetty", "satwiksairajrankireddy"): ["黑塔", "印度双塔"],
+    ("andersskaaruprasmussen", "kimastrup"): ["小黄人"],
+    ("fajaralfian", "muhammadshohibulfikri"): ["双阿"],
+    ("tangchunman", "tseyingsuet"): ["邓谢", "邓谢组合"],
+    ("chentangjie", "toheewei"): ["杰蔚", "杰蔚组合"],
+    ("gohsoonhuat", "laishevonjemie"): ["阀敏", "夫妻档"],
+    ("chiharushida", "namimatsuyama"): ["山羊", "山羊组合"],
+    ("arisaigarashi", "chiharushida"): ["志田东野", "五十岚志田"],
+    ("takurohoki", "yugokobayashi"): ["保木小林", "小保姆"],
+    ("mayumatsumoto", "yukifukushima"): ["福松"],
+}
+
+# 休赛/伤病保护排名期间可能暂时掉出前 50 但球迷常搜的明星兜底名单
+BWF_STAR_FALLBACKS: list[tuple[str, str, str, str, str]] = [
+    ("MS", "Viktor AXELSEN", "Denmark", "https://img.bwfbadminton.com/image/upload/v1697434685/assets/players/thumbnail/25831.jpg", ""),
+    ("MS", "Anthony Sinisuka GINTING", "Indonesia", "", ""),
+    ("WS", "HAN Yue", "China", "", ""),
+    ("WS", "GAO Fang Jie", "China", "", ""),
+    ("WS", "Gregoria Mariska TUNJUNG", "Indonesia", "", ""),
+    ("WS", "TAI Tzu Ying", "Chinese Taipei", "", ""),
+    ("WD", "CHEN Qing Chen / JIA Yi Fan", "China", "", ""),
+    ("WD", "Nami MATSUYAMA / Chiharu SHIDA", "Japan", "", ""),
+    ("XD", "ZHENG Si Wei / HUANG Ya Qiong", "China", "", ""),
+]
+
+
+def _bwf_ascii_tokens(name: str) -> list[str]:
+    norm = unicodedata.normalize("NFKD", name or "").encode("ascii", "ignore").decode("ascii").lower()
+    return [t for t in re.split(r"[^a-z0-9]+", norm) if t]
+
+
+def _bwf_compact(name: str) -> str:
+    return "".join(_bwf_ascii_tokens(name))
+
+
+def _bwf_sorted_sig(name: str) -> str:
+    return " ".join(sorted(_bwf_ascii_tokens(name)))
+
+
+def _build_bwf_lookup() -> tuple[dict[str, tuple[str, str, list[str]]], dict[str, tuple[str, str, list[str]]]]:
+    by_compact: dict[str, tuple[str, str, list[str]]] = {}
+    by_sorted: dict[str, tuple[str, str, list[str]]] = {}
+    for zh_name, en_variants, zh_aliases in BWF_INDIVIDUAL_SPECS:
+        canonical_id = _bwf_compact(en_variants[0])
+        all_aliases = list(dict.fromkeys(en_variants + zh_aliases + [zh_name]))
+        info = (canonical_id, zh_name, all_aliases)
+        for ev in en_variants:
+            comp = _bwf_compact(ev)
+            if comp:
+                by_compact[comp] = info
+            sig = _bwf_sorted_sig(ev)
+            if sig:
+                by_sorted[sig] = info
+    return by_compact, by_sorted
+
+
+_BWF_BY_COMPACT, _BWF_BY_SORTED = _build_bwf_lookup()
+
+
+def resolve_bwf_person(raw_name: str) -> tuple[str, str, list[str]]:
+    """返回 (canonical_id, display_zh_or_en, aliases)。支持姓名顺序颠倒与音译变体。"""
+    cleaned = re.sub(r"\s+", " ", (raw_name or "").strip())
+    if not cleaned:
+        return "", "", []
+    comp = _bwf_compact(cleaned)
+    if comp in _BWF_BY_COMPACT:
+        return _BWF_BY_COMPACT[comp]
+    sig = _bwf_sorted_sig(cleaned)
+    if sig in _BWF_BY_SORTED:
+        return _BWF_BY_SORTED[sig]
+    # 未知选手：以排序 token 去空格作为稳定 ID，兼容 First LAST / LAST First
+    fallback_id = "".join(sorted(_bwf_ascii_tokens(cleaned))) or comp or cleaned.lower()
+    return fallback_id, cleaned, [cleaned]
+
+
+def resolve_bwf_side(raw_side: str) -> tuple[str, str, str, list[str]]:
+    """解析单打选手或双打组合，返回 (team_key, display_name, en_name, aliases)。"""
+    cleaned = re.sub(r"\s+", " ", (raw_side or "").strip())
+    if not cleaned or cleaned.lower() in ("tbd", "待定", "具体对阵待开赛公布"):
+        return "", cleaned or "待定", cleaned or "TBD", []
+
+    parts = [p.strip() for p in re.split(r"\s*/\s*", cleaned) if p.strip()]
+    ids: list[str] = []
+    displays: list[str] = []
+    aliases: list[str] = [cleaned]
+    for p in parts:
+        pid, disp, pals = resolve_bwf_person(p)
+        if pid:
+            ids.append(pid)
+        displays.append(disp or p)
+        aliases.extend(pals)
+        comp = _bwf_compact(p)
+        if comp:
+            aliases.append(comp)
+
+    sorted_ids = sorted(ids)
+    key = f"badminton:{'+'.join(sorted_ids)}" if sorted_ids else ""
+    display_name = " / ".join(displays)
+    if len(sorted_ids) == 2:
+        pair_key = (sorted_ids[0], sorted_ids[1])
+        aliases.extend(BWF_PAIR_NICKNAMES.get(pair_key, []))
+    # 去重
+    dedup_aliases: list[str] = []
+    seen_al: set[str] = set()
+    for a in aliases:
+        a_s = (a or "").strip()
+        if a_s and a_s not in (display_name, cleaned) and a_s.lower() not in seen_al:
+            seen_al.add(a_s.lower())
+            dedup_aliases.append(a_s)
+    return key, display_name, cleaned, dedup_aliases
+
 # 重点关注的羽毛球赛事级别关键词
 BWF_MAJOR_KEYWORDS = (
     "world tour",
@@ -1156,8 +1541,10 @@ def fetch_badminton_bwf(now_utc: datetime) -> list[dict[str, Any]]:
                 if not dt_utc:
                     continue
 
-                p1_name, p1_cc, p1_flag = bwf_player_names(m.get("team1"))
-                p2_name, p2_cc, p2_flag = bwf_player_names(m.get("team2"))
+                p1_raw, p1_cc, p1_flag = bwf_player_names(m.get("team1"))
+                p2_raw, p2_cc, p2_flag = bwf_player_names(m.get("team2"))
+                p1_key, p1_disp, p1_en, p1_aliases = resolve_bwf_side(p1_raw)
+                p2_key, p2_disp, p2_en, p2_aliases = resolve_bwf_side(p2_raw)
                 ev_code = (m.get("eventName") or "").strip().upper()
                 ev_zh = BWF_EVENT_ZH.get(ev_code, ev_code or "单项")
                 court = (m.get("courtName") or "").strip()
@@ -1191,12 +1578,12 @@ def fetch_badminton_bwf(now_utc: datetime) -> list[dict[str, Any]]:
                 matches.append({
                     "id": f"bwf-m-{m.get('id')}",
                     "category": "badminton",
-                    "sub_category": "bwf_match",
+                    "sub_category": f"bwf_{ev_code.lower()}" if ev_code in ("MS", "WS", "MD", "WD", "XD") else "bwf_match",
                     "league": tmt_name,
                     "round": f"{ev_zh} · {rnd}".strip(" ·"),
-                    "title": f"{p1_name} vs {p2_name}",
-                    "home": {"name": p1_name, "en": p1_name, "country": p1_cc, "logo": p1_flag},
-                    "away": {"name": p2_name, "en": p2_name, "country": p2_cc, "logo": p2_flag},
+                    "title": f"{p1_disp} vs {p2_disp}",
+                    "home": {"key": p1_key, "name": p1_disp, "en": p1_en, "country": p1_cc, "logo": p1_flag},
+                    "away": {"key": p2_key, "name": p2_disp, "en": p2_en, "country": p2_cc, "logo": p2_flag},
                     "venue": f"{t.get('city') or ''} {court}".strip(),
                     "status": status,
                     "score": score_str,
@@ -1204,7 +1591,7 @@ def fetch_badminton_bwf(now_utc: datetime) -> list[dict[str, Any]]:
                     "tags": tags,
                     "note": cat,
                     "watch_links": bwf_watch_links(tmt_name, tmt_url),
-                    "review_links": build_review_links("badminton", p1_name, p2_name),
+                    "review_links": build_review_links("badminton", p1_disp, p2_disp),
                     "source": "BWF Official",
                     **format_times(dt_utc),
                 })
@@ -1260,6 +1647,133 @@ def fetch_badminton_bwf(now_utc: datetime) -> list[dict[str, Any]]:
 
     log(f"  -> 羽毛球共收录 {len(matches)} 条（含活跃对阵与重点赛事预告）")
     return matches
+
+
+def _strip_html_tags(raw: str | None) -> str:
+    return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", raw or "")).strip()
+
+
+def fetch_bwf_top50_players(
+    team_catalog: dict[str, dict[str, Any]],
+    prev_cache: dict[str, Any],
+) -> None:
+    """抓取 BWF 官方五个单项（男单/女单/男双/女双/混双）世界排名前 50 选手/组合，录入关注目录。"""
+    bwf_headers = {
+        "Origin": "https://bwfworldtour.bwfbadminton.com",
+        "Referer": "https://bwfworldtour.bwfbadminton.com/",
+    }
+    disciplines = [
+        ("MS", "bwf_ms", "羽·男单", 6, "false"),
+        ("WS", "bwf_ws", "羽·女单", 7, "false"),
+        ("MD", "bwf_md", "羽·男双", 8, "true"),
+        ("WD", "bwf_wd", "羽·女双", 9, "true"),
+        ("XD", "bwf_xd", "羽·混双", 10, "true"),
+    ]
+    base_draw = int(time.time()) % 800000
+    fetched_total = 0
+
+    for idx, (ev_code, sub_cat, league_label, cat_id, dbl) in enumerate(disciplines):
+        url = (
+            "https://extranet-lv.bwfbadminton.com/api/vue-rankingtable"
+            f"?rankId=2&catId={cat_id}&publicationId=0&doubles={dbl}"
+            f"&searchKey=&pageKey=50&page=1&drawCount={base_draw + idx + 1}"
+        )
+        try:
+            log(f"抓取 BWF {league_label} 世界前 50 选手目录")
+            data = http_get_json(url, bwf_headers)
+            time.sleep(REQUEST_DELAY_SEC)
+        except Exception as exc:
+            log(f"BWF {league_label} 排名获取失败: {exc}")
+            continue
+
+        rows = (data.get("results") or {}).get("data") or []
+        for r in rows[:50]:
+            p1 = r.get("player1_model") or {}
+            p2 = r.get("player2_model") or {}
+            n1 = _strip_html_tags(p1.get("name_display_bold"))
+            n2 = _strip_html_tags(p2.get("name_display_bold"))
+            if not n1:
+                continue
+            raw_name = f"{n1} / {n2}" if n2 else n1
+            key, disp_name, en_name, aliases = resolve_bwf_side(raw_name)
+            if not key:
+                continue
+
+            rank_num = r.get("rank")
+            try:
+                rank_int = int(rank_num) if rank_num is not None else 999
+            except (TypeError, ValueError):
+                rank_int = 999
+
+            c1_en = ((r.get("p1_country_model") or {}).get("name") or "").strip()
+            country_zh = BWF_COUNTRY_ZH.get(c1_en, c1_en)
+            avatar_url = ((p1.get("avatar") or {}).get("url_cloudinary") or "").strip()
+            if country_zh and country_zh not in aliases:
+                aliases.append(country_zh)
+
+            existing = team_catalog.get(key)
+            if existing is None:
+                team_catalog[key] = {
+                    "key": key,
+                    "category": "badminton",
+                    "sub_category": sub_cat,
+                    "league": league_label,
+                    "leagues": [league_label],
+                    "rank": rank_int,
+                    "country": country_zh,
+                    "name": disp_name,
+                    "en": en_name,
+                    "aliases": aliases,
+                    "logo": avatar_url,
+                }
+            else:
+                if league_label not in existing.get("leagues", []):
+                    existing.setdefault("leagues", []).append(league_label)
+                if rank_int < existing.get("rank", 999):
+                    existing["rank"] = rank_int
+                if not existing.get("logo") and avatar_url:
+                    existing["logo"] = avatar_url
+                merged_al = list(dict.fromkeys((existing.get("aliases") or []) + aliases))
+                existing["aliases"] = merged_al
+            fetched_total += 1
+
+    if fetched_total == 0:
+        for t in prev_cache.get("teams", []):
+            if isinstance(t, dict) and t.get("key") and t.get("category") == "badminton":
+                team_catalog.setdefault(t["key"], t)
+        log("BWF 排名接口暂不可用，沿用上次缓存的羽毛球选手目录")
+    else:
+        log(f"  -> BWF 五个单项世界前 50 共收录 {fetched_total} 名/对选手")
+
+    # 补充因伤病/保护排名暂时跌出前 50 的知名羽球明星
+    disc_meta = {
+        "MS": ("bwf_ms", "羽·男单"),
+        "WS": ("bwf_ws", "羽·女单"),
+        "MD": ("bwf_md", "羽·男双"),
+        "WD": ("bwf_wd", "羽·女双"),
+        "XD": ("bwf_xd", "羽·混双"),
+    }
+    for ev_code, raw_name, country_en, avatar_url, _ in BWF_STAR_FALLBACKS:
+        key, disp_name, en_name, aliases = resolve_bwf_side(raw_name)
+        if not key or key in team_catalog:
+            continue
+        sub_cat, league_label = disc_meta[ev_code]
+        country_zh = BWF_COUNTRY_ZH.get(country_en, country_en)
+        if country_zh and country_zh not in aliases:
+            aliases.append(country_zh)
+        team_catalog[key] = {
+            "key": key,
+            "category": "badminton",
+            "sub_category": sub_cat,
+            "league": league_label,
+            "leagues": [league_label],
+            "rank": 99,
+            "country": country_zh,
+            "name": disp_name,
+            "en": en_name,
+            "aliases": aliases,
+            "logo": avatar_url,
+        }
 
 
 # CS2 战队名称归一化（兼容 BO3.gg 与 PandaScore 不同命名）
@@ -1949,6 +2463,9 @@ def main() -> int:
     # 补充 CS2 热门及世界前 50 战队目录（确保休赛期也能搜索与关注）
     fetch_cs2_top_teams_bo3(team_catalog)
 
+    # 补充 BWF 羽毛球五个单项（男单/女单/男双/女双/混双）世界前 50 选手目录
+    fetch_bwf_top50_players(team_catalog, prev_cache)
+
     for cm in cs2_matches:
         for side in ("home", "away"):
             t = cm.get(side) or {}
@@ -1986,12 +2503,23 @@ def main() -> int:
         "ligue1": 4,
         "ucl": 5,
         "cs2": 6,
+        "bwf_ms": 7,
+        "bwf_ws": 8,
+        "bwf_md": 9,
+        "bwf_wd": 10,
+        "bwf_xd": 11,
     }
     teams_list = sorted(
         team_catalog.values(),
         key=lambda t: (
             league_sort_order.get(t.get("sub_category", ""), 99),
-            CS2_FEATURED_ORDER.get(t.get("key", ""), 999) if t.get("category") == "cs2" else (0 if t.get("name") in FOOTBALL_BIG_CLUBS else 1),
+            t.get("rank", 999)
+            if t.get("category") == "badminton"
+            else (
+                CS2_FEATURED_ORDER.get(t.get("key", ""), 999)
+                if t.get("category") == "cs2"
+                else (0 if t.get("name") in FOOTBALL_BIG_CLUBS else 1)
+            ),
             t.get("en", "").lower(),
         ),
     )

@@ -1279,6 +1279,25 @@ a.finished-match-link:hover .finished-team-name {
   display: block;
 }
 
+.team-logo-wrap.is-avatar {
+  padding: 0;
+  border-radius: 50%;
+  overflow: hidden;
+  background: var(--surface-2);
+}
+
+.team-logo-wrap.is-avatar .team-logo {
+  width: 24px;
+  height: 24px;
+  object-fit: cover;
+  object-position: top center;
+}
+
+.followed-team-chip .team-logo-wrap.is-avatar .team-logo {
+  width: 18px;
+  height: 18px;
+}
+
 .team-badge {
   width: 24px;
   height: 24px;

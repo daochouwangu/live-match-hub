@@ -8,7 +8,7 @@
   <meta name="theme-color" content="#0f172a" />
   <link rel="icon" href="./assets/icon.svg" type="image/svg+xml" />
   <link rel="manifest" href="./manifest.json" />
-  <link rel="stylesheet" href="./assets/styles.css?v=20261231" />
+  <link rel="stylesheet" href="./assets/styles.css?v=20261231-2" />
 </head>
 <body>
   <header class="topbar">
@@ -75,10 +75,10 @@
         <button class="chip" data-sub="ucl" type="button">欧冠</button>
       </div>
 
-      <!-- 关注球队快捷栏（默认折叠，点击展开） -->
+      <!-- 关注球队/选手快捷栏（默认折叠，点击展开） -->
       <div class="followed-teams-section" id="followed-teams-row">
         <div class="followed-teams-header">
-          <span class="subfilter-label">关注球队：</span>
+          <span class="subfilter-label">关注名单：</span>
           <button
             id="followed-teams-toggle"
             class="followed-toggle-btn hidden"
@@ -86,12 +86,12 @@
             aria-expanded="false"
             aria-controls="followed-teams-list"
           >
-            <span id="followed-toggle-text">已关注 0 支 · 点击展开</span>
+            <span id="followed-toggle-text">已关注 0 项 · 点击展开</span>
             <span class="toggle-arrow" aria-hidden="true">▾</span>
           </button>
-          <span id="followed-empty-hint" class="followed-empty-hint">暂未关注球队，可搜索添加或点击赛程中的队名关注</span>
+          <span id="followed-empty-hint" class="followed-empty-hint">暂未关注球队或选手，可搜索添加或点击赛程中的名称关注</span>
           <button id="open-team-modal-btn" class="add-team-btn" type="button">
-            ＋ 搜索并关注球队
+            ＋ 搜索并关注球队 / 选手
           </button>
         </div>
         <div class="followed-teams-list hidden" id="followed-teams-list"></div>
@@ -116,7 +116,7 @@
             <input
               type="search"
               id="search-input"
-              placeholder="搜球队 / 选手 / 赛事（如 阿森纳、皇马、拜仁）"
+              placeholder="搜球队 / 羽球选手 / 赛事（如 皇马、石宇奇、安洗莹）"
               autocomplete="off"
             />
           </div>
@@ -240,13 +240,13 @@
     </button>
   </div>
 
-  <!-- 搜索并关注球队弹窗 -->
+  <!-- 搜索并关注球队/选手弹窗 -->
   <div id="team-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="team-modal-title">
     <div class="modal-card modal-card-wide">
       <div class="modal-header">
         <div>
-          <h2 id="team-modal-title">⭐ 搜索并关注球队</h2>
-          <p class="modal-desc">支持中英文队名与常见绰号（如 皇马、拜仁、国米、小蜜蜂、绿龙、天禄），关注后联赛、欧冠与 CS2 赛程自动汇入「⭐ 关注」。</p>
+          <h2 id="team-modal-title">⭐ 搜索并关注球队 / 羽毛球选手</h2>
+          <p class="modal-desc">支持中英文名、常见绰号及不同平台音译（如 皇马、石宇奇、安洗莹、安赛龙/阿萨尔森、梁王、小蜜蜂），关注后赛程自动汇入「⭐ 关注」。</p>
         </div>
         <button id="team-modal-close-btn" class="icon-btn" type="button" aria-label="关闭">✕</button>
       </div>
@@ -255,14 +255,14 @@
         <input
           type="search"
           id="team-modal-search"
-          placeholder="搜中文名、英文名或简称（如 皇马 / Arsenal / Bayern）"
+          placeholder="搜中文名、英文名、绰号或音译（如 皇马 / 石宇奇 / 安赛龙 / 梁王 / Vitality）"
           autocomplete="off"
         />
-        <span class="team-modal-count" id="team-modal-followed-count">已关注 0 支</span>
+        <span class="team-modal-count" id="team-modal-followed-count">已关注 0 项</span>
       </div>
 
-      <div class="team-league-tabs" id="team-league-tabs" role="group" aria-label="按联赛筛选球队">
-        <button class="chip active" data-league="all" type="button">全部球队</button>
+      <div class="team-league-tabs" id="team-league-tabs" role="group" aria-label="按项目或联赛筛选">
+        <button class="chip active" data-league="all" type="button">全部</button>
         <button class="chip" data-league="followed" type="button">⭐ 已关注</button>
         <button class="chip" data-league="epl" type="button">英超</button>
         <button class="chip" data-league="laliga" type="button">西甲</button>
@@ -271,6 +271,11 @@
         <button class="chip" data-league="ligue1" type="button">法甲</button>
         <button class="chip" data-league="ucl" type="button">欧冠</button>
         <button class="chip" data-league="cs2" type="button">CS2</button>
+        <button class="chip" data-league="bwf_ms" type="button">🏸 男单</button>
+        <button class="chip" data-league="bwf_ws" type="button">🏸 女单</button>
+        <button class="chip" data-league="bwf_md" type="button">🏸 男双</button>
+        <button class="chip" data-league="bwf_wd" type="button">🏸 女双</button>
+        <button class="chip" data-league="bwf_xd" type="button">🏸 混双</button>
       </div>
 
       <div id="team-modal-grid" class="team-modal-grid"></div>
@@ -284,6 +289,6 @@
     <button id="team-pop-filter-btn" class="cal-pop-item" type="button" role="menuitem"></button>
   </div>
 
-  <script src="./assets/app.js?v=20261231"></script>
+  <script src="./assets/app.js?v=20261231-2"></script>
 </body>
 </html>

@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-31T13:20:17Z",
-  "updated_at_bjt": "2026-12-31 21:20:17",
+  "updated_at_utc": "2026-12-31T06:29:21Z",
+  "updated_at_bjt": "2026-12-31 14:29:21",
   "timezone": "Asia/Shanghai (UTC+8)",
   "counts": {
     "total": 252,
@@ -8,7 +8,7 @@
     "badminton": 7,
     "cs2": 6,
     "live": 0,
-    "teams": 183,
+    "teams": 442,
     "finished": 40
   },
   "sources": {
@@ -2651,6 +2651,5667 @@
       "name": "Telas",
       "en": "Telas",
       "aliases": [],
+      "logo": ""
+    },
+    {
+      "key": "badminton:andersantonsen",
+      "category": "badminton",
+      "sub_category": "bwf_ms",
+      "league": "羽·男单",
+      "leagues": [
+        "羽·男单"
+      ],
+      "rank": 1,
+      "country": "丹麦",
+      "name": "安东森",
+      "en": "Anders ANTONSEN",
+      "aliases": [
+        "ANTONSEN Anders",
+        "安童生",
+        "安德斯·安东森",
+        "andersantonsen",
+        "丹麦"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1697434685/assets/players/thumbnail/91554.jpg"
+    },
+    {
+      "key": "badminton:kunlavutvitidsarn",
+      "category": "badminton",
+      "sub_category": "bwf_ms",
+      "league": "羽·男单",
+      "leagues": [
+        "羽·男单"
+      ],
+      "rank": 2,
+      "country": "泰国",
+      "name": "昆拉武特",
+      "en": "Kunlavut VITIDSARN",
+      "aliases": [
+        "VITIDSARN Kunlavut",
+        "坤拉武特",
+        "昆拉",
+        "昆昆",
+        "维提讪",
+        "kunlavutvitidsarn",
+        "泰国"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1689644372/assets/players/thumbnail/64032.jpg"
+    },
+    {
+      "key": "badminton:victorlai",
+      "category": "badminton",
+      "sub_category": "bwf_ms",
+      "league": "羽·男单",
+      "leagues": [
+        "羽·男单"
+      ],
+      "rank": 3,
+      "country": "加拿大",
+      "name": "赖浩俊",
+      "en": "Victor LAI",
+      "aliases": [
+        "LAI Victor",
+        "victorlai",
+        "加拿大"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1773746408/assets/players/thumbnail/94151.jpg"
+    },
+    {
+      "key": "badminton:alexlanier",
+      "category": "badminton",
+      "sub_category": "bwf_ms",
+      "league": "羽·男单",
+      "leagues": [
+        "羽·男单"
+      ],
+      "rank": 4,
+      "country": "法国",
+      "name": "拉尼尔",
+      "en": "Alex LANIER",
+      "aliases": [
+        "LANIER Alex",
+        "亚历克斯·拉尼尔",
+        "拉尼耶",
+        "alexlanier",
+        "法国"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1693891862/assets/players/thumbnail/94580.jpg"
+    },
+    {
+      "key": "badminton:christopopov",
+      "category": "badminton",
+      "sub_category": "bwf_ms",
+      "league": "羽·男单",
+      "leagues": [
+        "羽·男单"
+      ],
+      "rank": 5,
+      "country": "法国",
+      "name": "小波波夫",
+      "en": "Christo POPOV",
+      "aliases": [
+        "POPOV Christo",
+        "克里斯托·波波夫",
+        "波波夫",
+        "christopopov",
+        "法国"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1719991249/assets/players/thumbnail/72885.jpg"
+    },
+    {
+      "key": "badminton:choutienchen",
+      "category": "badminton",
+      "sub_category": "bwf_ms",
+      "league": "羽·男单",
+      "leagues": [
+        "羽·男单"
+      ],
+      "rank": 6,
+      "country": "中国台北",
+      "name": "周天成",
+      "en": "CHOU Tien Chen",
+      "aliases": [
+        "Chou Tienchen",
+        "小天",
+        "choutienchen",
+        "中国台北"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1658715713/assets/players/thumbnail/34810.jpg"
+    },
+    {
+      "key": "badminton:alwifarhan",
+      "category": "badminton",
+      "sub_category": "bwf_ms",
+      "league": "羽·男单",
+      "leagues": [
+        "羽·男单"
+      ],
+      "rank": 7,
+      "country": "印尼",
+      "name": "法汉",
+      "en": "Alwi FARHAN",
+      "aliases": [
+        "FARHAN Alwi",
+        "阿尔维·法汉",
+        "alwifarhan",
+        "印尼"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1796088332/assets/players/thumbnail/58089.jpg"
+    },
+    {
+      "key": "badminton:jonatanchristie",
+      "category": "badminton",
+      "sub_category": "bwf_ms",
+      "league": "羽·男单",
+      "leagues": [
+        "羽·男单"
+      ],
+      "rank": 8,
+      "country": "印尼",
+      "name": "乔纳坦",
+      "en": "Jonatan CHRISTIE",
+      "aliases": [
+        "CHRISTIE Jonatan",
+        "克里斯蒂",
+        "乔纳坦·克里斯蒂",
+        "柯震东",
+        "jonatanchristie",
+        "印尼"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1697434451/assets/players/thumbnail/73442.jpg"
+    },
+    {
+      "key": "badminton:lakshyasen",
+      "category": "badminton",
+      "sub_category": "bwf_ms",
+      "league": "羽·男单",
+      "leagues": [
+        "羽·男单"
+      ],
+      "rank": 9,
+      "country": "印度",
+      "name": "拉克什亚",
+      "en": "Lakshya SEN",
+      "aliases": [
+        "SEN Lakshya",
+        "森",
+        "拉克什亚·森",
+        "拉什亚",
+        "lakshyasen",
+        "印度"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1636508099/assets/players/thumbnail/68870.jpg"
+    },
+    {
+      "key": "badminton:kodainaraoka",
+      "category": "badminton",
+      "sub_category": "bwf_ms",
+      "league": "羽·男单",
+      "leagues": [
+        "羽·男单"
+      ],
+      "rank": 10,
+      "country": "日本",
+      "name": "奈良冈功大",
+      "en": "Kodai NARAOKA",
+      "aliases": [
+        "NARAOKA Kodai",
+        "奈良冈",
+        "磨王",
+        "kodainaraoka",
+        "日本"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1689644343/assets/players/thumbnail/62063.jpg"
+    },
+    {
+      "key": "badminton:shiyuqi",
+      "category": "badminton",
+      "sub_category": "bwf_ms",
+      "league": "羽·男单",
+      "leagues": [
+        "羽·男单"
+      ],
+      "rank": 11,
+      "country": "中国",
+      "name": "石宇奇",
+      "en": "SHI Yu Qi",
+      "aliases": [
+        "Shi Yuqi",
+        "石头",
+        "小石头",
+        "shiyuqi",
+        "中国"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1697434141/assets/players/thumbnail/57945.jpg"
+    },
+    {
+      "key": "badminton:lohkeanyew",
+      "category": "badminton",
+      "sub_category": "bwf_ms",
+      "league": "羽·男单",
+      "leagues": [
+        "羽·男单"
+      ],
+      "rank": 12,
+      "country": "新加坡",
+      "name": "骆建佑",
+      "en": "LOH Kean Yew",
+      "aliases": [
+        "Loh Keanyew",
+        "骆健佑",
+        "lohkeanyew",
+        "新加坡"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1671091040/assets/players/thumbnail/76115.jpg"
+    },
+    {
+      "key": "badminton:tomajuniorpopov",
+      "category": "badminton",
+      "sub_category": "bwf_ms",
+      "league": "羽·男单",
+      "leagues": [
+        "羽·男单"
+      ],
+      "rank": 13,
+      "country": "法国",
+      "name": "大波波夫",
+      "en": "Toma Junior POPOV",
+      "aliases": [
+        "POPOV Toma Junior",
+        "托马·波波夫",
+        "波波夫",
+        "tomajuniorpopov",
+        "法国"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1719991294/assets/players/thumbnail/61628.jpg"
+    },
+    {
+      "key": "badminton:linchunyi",
+      "category": "badminton",
+      "sub_category": "bwf_ms",
+      "league": "羽·男单",
+      "leagues": [
+        "羽·男单"
+      ],
+      "rank": 14,
+      "country": "中国台北",
+      "name": "林俊易",
+      "en": "LIN Chun-Yi",
+      "aliases": [
+        "LIN Chun Yi",
+        "Lin Chunyi",
+        "左手重炮",
+        "linchunyi",
+        "中国台北"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1658715639/assets/players/thumbnail/86114.jpg"
+    },
+    {
+      "key": "badminton:kokiwatanabe",
+      "category": "badminton",
+      "sub_category": "bwf_ms",
+      "league": "羽·男单",
+      "leagues": [
+        "羽·男单"
+      ],
+      "rank": 15,
+      "country": "日本",
+      "name": "渡边航贵",
+      "en": "Koki WATANABE",
+      "aliases": [
+        "WATANABE Koki",
+        "kokiwatanabe",
+        "日本"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1604895755/assets/players/thumbnail/97174.jpg"
+    },
+    {
+      "key": "badminton:yushitanaka",
+      "category": "badminton",
+      "sub_category": "bwf_ms",
+      "league": "羽·男单",
+      "leagues": [
+        "羽·男单"
+      ],
+      "rank": 16,
+      "country": "日本",
+      "name": "田中涌士",
+      "en": "Yushi TANAKA",
+      "aliases": [
+        "TANAKA Yushi",
+        "yushitanaka",
+        "日本"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/assets/players/thumbnail/profile_male.jpg"
+    },
+    {
+      "key": "badminton:panitchaphonteeraratsakul",
+      "category": "badminton",
+      "sub_category": "bwf_ms",
+      "league": "羽·男单",
+      "leagues": [
+        "羽·男单"
+      ],
+      "rank": 17,
+      "country": "泰国",
+      "name": "帕尼查蓬",
+      "en": "Panitchaphon TEERARATSAKUL",
+      "aliases": [
+        "TEERARATSAKUL Panitchaphon",
+        "panitchaphonteeraratsakul",
+        "泰国"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1667175084/assets/players/thumbnail/85845.jpg"
+    },
+    {
+      "key": "badminton:leecheukyiu",
+      "category": "badminton",
+      "sub_category": "bwf_ms",
+      "league": "羽·男单",
+      "leagues": [
+        "羽·男单"
+      ],
+      "rank": 18,
+      "country": "中国香港",
+      "name": "李卓耀",
+      "en": "LEE Cheuk Yiu",
+      "aliases": [
+        "Lee Cheukyiu",
+        "leecheukyiu",
+        "中国香港"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1636512114/assets/players/thumbnail/94780.jpg"
+    },
+    {
+      "key": "badminton:mohzakiubaidillah",
+      "category": "badminton",
+      "sub_category": "bwf_ms",
+      "league": "羽·男单",
+      "leagues": [
+        "羽·男单"
+      ],
+      "rank": 19,
+      "country": "印尼",
+      "name": "乌拜迪拉",
+      "en": "Moh. Zaki UBAIDILLAH",
+      "aliases": [
+        "Zaki UBAIDILLAH",
+        "mohzakiubaidillah",
+        "印尼"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1728452162/assets/players/thumbnail/60321.jpg"
+    },
+    {
+      "key": "badminton:yudaiokimoto",
+      "category": "badminton",
+      "sub_category": "bwf_ms",
+      "league": "羽·男单",
+      "leagues": [
+        "羽·男单"
+      ],
+      "rank": 20,
+      "country": "日本",
+      "name": "冲本优大",
+      "en": "Yudai OKIMOTO",
+      "aliases": [
+        "OKIMOTO Yudai",
+        "yudaiokimoto",
+        "日本"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1783922515/assets/players/thumbnail/90735.jpg"
+    },
+    {
+      "key": "badminton:jasongunawan",
+      "category": "badminton",
+      "sub_category": "bwf_ms",
+      "league": "羽·男单",
+      "leagues": [
+        "羽·男单"
+      ],
+      "rank": 21,
+      "country": "中国香港",
+      "name": "吴英伦",
+      "en": "Jason GUNAWAN",
+      "aliases": [
+        "Gunawan Jason",
+        "jasongunawan",
+        "中国香港"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/assets/players/thumbnail/profile_male.jpg"
+    },
+    {
+      "key": "badminton:lishifeng",
+      "category": "badminton",
+      "sub_category": "bwf_ms",
+      "league": "羽·男单",
+      "leagues": [
+        "羽·男单"
+      ],
+      "rank": 22,
+      "country": "中国",
+      "name": "李诗沣",
+      "en": "LI Shi Feng",
+      "aliases": [
+        "Li Shifeng",
+        "沣仔",
+        "lishifeng",
+        "中国"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1697425579/assets/players/thumbnail/95476.jpg"
+    },
+    {
+      "key": "badminton:ayushshetty",
+      "category": "badminton",
+      "sub_category": "bwf_ms",
+      "league": "羽·男单",
+      "leagues": [
+        "羽·男单"
+      ],
+      "rank": 23,
+      "country": "印度",
+      "name": "Ayush SHETTY",
+      "en": "Ayush SHETTY",
+      "aliases": [
+        "ayushshetty",
+        "印度"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1696904230/assets/players/thumbnail/68322.jpg"
+    },
+    {
+      "key": "badminton:chiyujen",
+      "category": "badminton",
+      "sub_category": "bwf_ms",
+      "league": "羽·男单",
+      "leagues": [
+        "羽·男单"
+      ],
+      "rank": 24,
+      "country": "中国台北",
+      "name": "戚又仁",
+      "en": "CHI Yu Jen",
+      "aliases": [
+        "Chi Yujen",
+        "chiyujen",
+        "中国台北"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1689649468/assets/players/thumbnail/77848.jpg"
+    },
+    {
+      "key": "badminton:huzhean",
+      "category": "badminton",
+      "sub_category": "bwf_ms",
+      "league": "羽·男单",
+      "leagues": [
+        "羽·男单"
+      ],
+      "rank": 25,
+      "country": "中国",
+      "name": "胡哲安",
+      "en": "HU Zhe An",
+      "aliases": [
+        "Hu Zhean",
+        "huzhean",
+        "中国"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1696904133/assets/players/thumbnail/73591.jpg"
+    },
+    {
+      "key": "badminton:rasmusgemke",
+      "category": "badminton",
+      "sub_category": "bwf_ms",
+      "league": "羽·男单",
+      "leagues": [
+        "羽·男单"
+      ],
+      "rank": 26,
+      "country": "丹麦",
+      "name": "格姆克",
+      "en": "Rasmus GEMKE",
+      "aliases": [
+        "GEMKE Rasmus",
+        "杰姆克",
+        "拉斯穆斯·格姆克",
+        "rasmusgemke",
+        "丹麦"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1604896110/assets/players/thumbnail/62855.jpg"
+    },
+    {
+      "key": "badminton:ngkalongangus",
+      "category": "badminton",
+      "sub_category": "bwf_ms",
+      "league": "羽·男单",
+      "leagues": [
+        "羽·男单"
+      ],
+      "rank": 27,
+      "country": "中国香港",
+      "name": "伍家朗",
+      "en": "NG Ka Long Angus",
+      "aliases": [
+        "NG Ka Long",
+        "Angus Ng Ka Long",
+        "ngkalongangus",
+        "中国香港"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1670205772/assets/players/thumbnail/45171.jpg"
+    },
+    {
+      "key": "badminton:nhatnguyen",
+      "category": "badminton",
+      "sub_category": "bwf_ms",
+      "league": "羽·男单",
+      "leagues": [
+        "羽·男单"
+      ],
+      "rank": 28,
+      "country": "爱尔兰",
+      "name": "阮日",
+      "en": "Nhat NGUYEN",
+      "aliases": [
+        "NGUYEN Nhat",
+        "nhatnguyen",
+        "爱尔兰"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1719990852/assets/players/thumbnail/85095.jpg"
+    },
+    {
+      "key": "badminton:wenghongyang",
+      "category": "badminton",
+      "sub_category": "bwf_ms",
+      "league": "羽·男单",
+      "leagues": [
+        "羽·男单"
+      ],
+      "rank": 29,
+      "country": "中国",
+      "name": "翁泓阳",
+      "en": "WENG Hong Yang",
+      "aliases": [
+        "Weng Hongyang",
+        "wenghongyang",
+        "中国"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1604899185/assets/players/thumbnail/77042.jpg"
+    },
+    {
+      "key": "badminton:kidambisrikanth",
+      "category": "badminton",
+      "sub_category": "bwf_ms",
+      "league": "羽·男单",
+      "leagues": [
+        "羽·男单"
+      ],
+      "rank": 30,
+      "country": "印度",
+      "name": "斯里坎特",
+      "en": "KIDAMBI Srikanth",
+      "aliases": [
+        "Srikanth KIDAMBI",
+        "基达姆比",
+        "kidambisrikanth",
+        "印度"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1636508333/assets/players/thumbnail/93627.jpg"
+    },
+    {
+      "key": "badminton:leongjunhao",
+      "category": "badminton",
+      "sub_category": "bwf_ms",
+      "league": "羽·男单",
+      "leagues": [
+        "羽·男单"
+      ],
+      "rank": 31,
+      "country": "马来西亚",
+      "name": "梁峻豪",
+      "en": "LEONG Jun Hao",
+      "aliases": [
+        "Leong Junhao",
+        "leongjunhao",
+        "马来西亚"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1604895805/assets/players/thumbnail/84838.jpg"
+    },
+    {
+      "key": "badminton:jiahengteh",
+      "category": "badminton",
+      "sub_category": "bwf_ms",
+      "league": "羽·男单",
+      "leagues": [
+        "羽·男单"
+      ],
+      "rank": 32,
+      "country": "新加坡",
+      "name": "郑加恒",
+      "en": "Jia Heng TEH",
+      "aliases": [
+        "TEH Jia Heng",
+        "Jason TEH",
+        "jiahengteh",
+        "新加坡"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1671091341/assets/players/thumbnail/82606.jpg"
+    },
+    {
+      "key": "badminton:zhuxuanchen",
+      "category": "badminton",
+      "sub_category": "bwf_ms",
+      "league": "羽·男单",
+      "leagues": [
+        "羽·男单"
+      ],
+      "rank": 33,
+      "country": "中国",
+      "name": "朱轩辰",
+      "en": "ZHU Xuan Chen",
+      "aliases": [
+        "Zhu Xuanchen",
+        "zhuxuanchen",
+        "中国"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1783920220/assets/players/thumbnail/97345.jpg"
+    },
+    {
+      "key": "badminton:bintaeyoo",
+      "category": "badminton",
+      "sub_category": "bwf_ms",
+      "league": "羽·男单",
+      "leagues": [
+        "羽·男单"
+      ],
+      "rank": 34,
+      "country": "韩国",
+      "name": "YOO Tae Bin",
+      "en": "YOO Tae Bin",
+      "aliases": [
+        "yootaebin",
+        "韩国"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1783919594/assets/players/thumbnail/97115.jpg"
+    },
+    {
+      "key": "badminton:kentanishimoto",
+      "category": "badminton",
+      "sub_category": "bwf_ms",
+      "league": "羽·男单",
+      "leagues": [
+        "羽·男单"
+      ],
+      "rank": 35,
+      "country": "日本",
+      "name": "西本拳太",
+      "en": "Kenta NISHIMOTO",
+      "aliases": [
+        "NISHIMOTO Kenta",
+        "kentanishimoto",
+        "日本"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1604897462/assets/players/thumbnail/85394.jpg"
+    },
+    {
+      "key": "badminton:arnaudmerkle",
+      "category": "badminton",
+      "sub_category": "bwf_ms",
+      "league": "羽·男单",
+      "leagues": [
+        "羽·男单"
+      ],
+      "rank": 36,
+      "country": "法国",
+      "name": "Arnaud MERKLE",
+      "en": "Arnaud MERKLE",
+      "aliases": [
+        "arnaudmerkle",
+        "法国"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1696489060/assets/players/thumbnail/59543.jpg"
+    },
+    {
+      "key": "badminton:luguangzu",
+      "category": "badminton",
+      "sub_category": "bwf_ms",
+      "league": "羽·男单",
+      "leagues": [
+        "羽·男单"
+      ],
+      "rank": 37,
+      "country": "中国",
+      "name": "陆光祖",
+      "en": "LU Guang Zu",
+      "aliases": [
+        "Lu Guangzu",
+        "阿祖",
+        "luguangzu",
+        "中国"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1657774250/assets/players/thumbnail/77427.jpg"
+    },
+    {
+      "key": "badminton:brianyang",
+      "category": "badminton",
+      "sub_category": "bwf_ms",
+      "league": "羽·男单",
+      "leagues": [
+        "羽·男单"
+      ],
+      "rank": 38,
+      "country": "加拿大",
+      "name": "杨灿",
+      "en": "Brian YANG",
+      "aliases": [
+        "YANG Brian",
+        "brianyang",
+        "加拿大"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1721630821/assets/players/thumbnail/63122.jpg"
+    },
+    {
+      "key": "badminton:dongtianyao",
+      "category": "badminton",
+      "sub_category": "bwf_ms",
+      "league": "羽·男单",
+      "leagues": [
+        "羽·男单"
+      ],
+      "rank": 39,
+      "country": "中国",
+      "name": "董天尧",
+      "en": "DONG Tian Yao",
+      "aliases": [
+        "Dong Tianyao",
+        "dongtianyao",
+        "中国"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1783921578/assets/players/thumbnail/95516.jpg"
+    },
+    {
+      "key": "badminton:wangpowei",
+      "category": "badminton",
+      "sub_category": "bwf_ms",
+      "league": "羽·男单",
+      "leagues": [
+        "羽·男单"
+      ],
+      "rank": 40,
+      "country": "中国台北",
+      "name": "王柏崴",
+      "en": "WANG Po-Wei",
+      "aliases": [
+        "WANG Po Wei",
+        "wangpowei",
+        "中国台北"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/assets/players/thumbnail/profile_male.jpg"
+    },
+    {
+      "key": "badminton:leeziijia",
+      "category": "badminton",
+      "sub_category": "bwf_ms",
+      "league": "羽·男单",
+      "leagues": [
+        "羽·男单"
+      ],
+      "rank": 41,
+      "country": "马来西亚",
+      "name": "李梓嘉",
+      "en": "LEE Zii Jia",
+      "aliases": [
+        "Lee Ziijia",
+        "小李",
+        "梓嘉",
+        "leeziijia",
+        "马来西亚"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1616738532/assets/players/thumbnail/81561.jpg"
+    },
+    {
+      "key": "badminton:dutarichardorichie",
+      "category": "badminton",
+      "sub_category": "bwf_ms",
+      "league": "羽·男单",
+      "leagues": [
+        "羽·男单"
+      ],
+      "rank": 42,
+      "country": "印尼",
+      "name": "Richie Duta RICHARDO",
+      "en": "Richie Duta RICHARDO",
+      "aliases": [
+        "richiedutarichardo",
+        "印尼"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1728626833/assets/players/thumbnail/89808.jpg"
+    },
+    {
+      "key": "badminton:suliyang",
+      "category": "badminton",
+      "sub_category": "bwf_ms",
+      "league": "羽·男单",
+      "leagues": [
+        "羽·男单"
+      ],
+      "rank": 43,
+      "country": "中国台北",
+      "name": "苏力扬",
+      "en": "SU Li Yang",
+      "aliases": [
+        "Su Liyang",
+        "suliyang",
+        "中国台北"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1696986278/assets/players/thumbnail/94397.jpg"
+    },
+    {
+      "key": "badminton:leechiahao",
+      "category": "badminton",
+      "sub_category": "bwf_ms",
+      "league": "羽·男单",
+      "leagues": [
+        "羽·男单"
+      ],
+      "rank": 44,
+      "country": "中国台北",
+      "name": "李佳豪",
+      "en": "LEE Chia Hao",
+      "aliases": [
+        "Lee Chiahao",
+        "leechiahao",
+        "中国台北"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1689649583/assets/players/thumbnail/59322.jpg"
+    },
+    {
+      "key": "badminton:wangtzuwei",
+      "category": "badminton",
+      "sub_category": "bwf_ms",
+      "league": "羽·男单",
+      "leagues": [
+        "羽·男单"
+      ],
+      "rank": 45,
+      "country": "中国台北",
+      "name": "王子维",
+      "en": "WANG Tzu Wei",
+      "aliases": [
+        "Wang Tzuwei",
+        "wangtzuwei",
+        "中国台北"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1616738872/assets/players/thumbnail/87375.jpg"
+    },
+    {
+      "key": "badminton:prannoyhs",
+      "category": "badminton",
+      "sub_category": "bwf_ms",
+      "league": "羽·男单",
+      "leagues": [
+        "羽·男单"
+      ],
+      "rank": 46,
+      "country": "印度",
+      "name": "普兰诺伊",
+      "en": "PRANNOY H. S.",
+      "aliases": [
+        "H. S. PRANNOY",
+        "HS Prannoy",
+        "普拉诺伊",
+        "prannoyhs",
+        "印度"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1657773756/assets/players/thumbnail/83950.jpg"
+    },
+    {
+      "key": "badminton:hohjustin",
+      "category": "badminton",
+      "sub_category": "bwf_ms",
+      "league": "羽·男单",
+      "leagues": [
+        "羽·男单"
+      ],
+      "rank": 47,
+      "country": "马来西亚",
+      "name": "Justin HOH",
+      "en": "Justin HOH",
+      "aliases": [
+        "justinhoh",
+        "马来西亚"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1679617553/assets/players/thumbnail/68392.jpg"
+    },
+    {
+      "key": "badminton:jeonhyeokjin",
+      "category": "badminton",
+      "sub_category": "bwf_ms",
+      "league": "羽·男单",
+      "leagues": [
+        "羽·男单"
+      ],
+      "rank": 48,
+      "country": "韩国",
+      "name": "全奕陈",
+      "en": "JEON Hyeok Jin",
+      "aliases": [
+        "Jeon Hyeokjin",
+        "全奕珍",
+        "jeonhyeokjin",
+        "韩国"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1658201249/assets/players/thumbnail/65580.jpg"
+    },
+    {
+      "key": "badminton:chouhanrounak",
+      "category": "badminton",
+      "sub_category": "bwf_ms",
+      "league": "羽·男单",
+      "leagues": [
+        "羽·男单"
+      ],
+      "rank": 49,
+      "country": "印度",
+      "name": "Rounak CHOUHAN",
+      "en": "Rounak CHOUHAN",
+      "aliases": [
+        "rounakchouhan",
+        "印度"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1783919864/assets/players/thumbnail/81208.jpg"
+    },
+    {
+      "key": "badminton:cheamjunewei",
+      "category": "badminton",
+      "sub_category": "bwf_ms",
+      "league": "羽·男单",
+      "leagues": [
+        "羽·男单"
+      ],
+      "rank": 50,
+      "country": "马来西亚",
+      "name": "CHEAM June Wei",
+      "en": "CHEAM June Wei",
+      "aliases": [
+        "cheamjunewei",
+        "马来西亚"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1604897830/assets/players/thumbnail/92796.jpg"
+    },
+    {
+      "key": "badminton:anthonysinisukaginting",
+      "category": "badminton",
+      "sub_category": "bwf_ms",
+      "league": "羽·男单",
+      "leagues": [
+        "羽·男单"
+      ],
+      "rank": 99,
+      "country": "印尼",
+      "name": "金廷",
+      "en": "Anthony Sinisuka GINTING",
+      "aliases": [
+        "GINTING Anthony Sinisuka",
+        "Anthony GINTING",
+        "金庭",
+        "安东尼·金廷",
+        "anthonysinisukaginting",
+        "印尼"
+      ],
+      "logo": ""
+    },
+    {
+      "key": "badminton:viktoraxelsen",
+      "category": "badminton",
+      "sub_category": "bwf_ms",
+      "league": "羽·男单",
+      "leagues": [
+        "羽·男单"
+      ],
+      "rank": 99,
+      "country": "丹麦",
+      "name": "安赛龙",
+      "en": "Viktor AXELSEN",
+      "aliases": [
+        "AXELSEN Viktor",
+        "阿萨尔森",
+        "维克托·阿萨尔森",
+        "阿克塞尔森",
+        "龙王",
+        "viktoraxelsen",
+        "丹麦"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1697434685/assets/players/thumbnail/25831.jpg"
+    },
+    {
+      "key": "badminton:anseyoung",
+      "category": "badminton",
+      "sub_category": "bwf_ws",
+      "league": "羽·女单",
+      "leagues": [
+        "羽·女单"
+      ],
+      "rank": 1,
+      "country": "韩国",
+      "name": "安洗莹",
+      "en": "AN Se Young",
+      "aliases": [
+        "An Seyoung",
+        "安洗荣",
+        "安少女",
+        "小安",
+        "anseyoung",
+        "韩国"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1697765036/assets/players/thumbnail/87442.jpg"
+    },
+    {
+      "key": "badminton:wangzhiyi",
+      "category": "badminton",
+      "sub_category": "bwf_ws",
+      "league": "羽·女单",
+      "leagues": [
+        "羽·女单"
+      ],
+      "rank": 2,
+      "country": "中国",
+      "name": "王祉怡",
+      "en": "WANG Zhi Yi",
+      "aliases": [
+        "Wang Zhiyi",
+        "wangzhiyi",
+        "中国"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1697435902/assets/players/thumbnail/61854.jpg"
+    },
+    {
+      "key": "badminton:akaneyamaguchi",
+      "category": "badminton",
+      "sub_category": "bwf_ws",
+      "league": "羽·女单",
+      "leagues": [
+        "羽·女单"
+      ],
+      "rank": 3,
+      "country": "日本",
+      "name": "山口茜",
+      "en": "Akane YAMAGUCHI",
+      "aliases": [
+        "YAMAGUCHI Akane",
+        "小马达",
+        "akaneyamaguchi",
+        "日本"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1689647088/assets/players/thumbnail/96312.jpg"
+    },
+    {
+      "key": "badminton:chenyufei",
+      "category": "badminton",
+      "sub_category": "bwf_ws",
+      "league": "羽·女单",
+      "leagues": [
+        "羽·女单"
+      ],
+      "rank": 4,
+      "country": "中国",
+      "name": "陈雨菲",
+      "en": "CHEN Yu Fei",
+      "aliases": [
+        "Chen Yufei",
+        "菲菲",
+        "chenyufei",
+        "中国"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1689647649/assets/players/thumbnail/78778.jpg"
+    },
+    {
+      "key": "badminton:pusarlavsindhu",
+      "category": "badminton",
+      "sub_category": "bwf_ws",
+      "league": "羽·女单",
+      "leagues": [
+        "羽·女单"
+      ],
+      "rank": 5,
+      "country": "印度",
+      "name": "辛杜",
+      "en": "PUSARLA V. Sindhu",
+      "aliases": [
+        "PV Sindhu",
+        "P. V. Sindhu",
+        "SINDHU P. V.",
+        "辛德胡",
+        "普萨拉·辛杜",
+        "pusarlavsindhu",
+        "印度"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1627948657/assets/players/thumbnail/73173.jpg"
+    },
+    {
+      "key": "badminton:tomokamiyazaki",
+      "category": "badminton",
+      "sub_category": "bwf_ws",
+      "league": "羽·女单",
+      "leagues": [
+        "羽·女单"
+      ],
+      "rank": 6,
+      "country": "日本",
+      "name": "宫崎友花",
+      "en": "Tomoka MIYAZAKI",
+      "aliases": [
+        "MIYAZAKI Tomoka",
+        "宫崎",
+        "tomokamiyazaki",
+        "日本"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1667175143/assets/players/thumbnail/82070.jpg"
+    },
+    {
+      "key": "badminton:pornpaweechochuwong",
+      "category": "badminton",
+      "sub_category": "bwf_ws",
+      "league": "羽·女单",
+      "leagues": [
+        "羽·女单"
+      ],
+      "rank": 7,
+      "country": "泰国",
+      "name": "李美妙",
+      "en": "Pornpawee CHOCHUWONG",
+      "aliases": [
+        "CHOCHUWONG Pornpawee",
+        "磋楚沃",
+        "波恩帕薇",
+        "pornpaweechochuwong",
+        "泰国"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1697765882/assets/players/thumbnail/84062.jpg"
+    },
+    {
+      "key": "badminton:ratchanokintanon",
+      "category": "badminton",
+      "sub_category": "bwf_ws",
+      "league": "羽·女单",
+      "leagues": [
+        "羽·女单"
+      ],
+      "rank": 8,
+      "country": "泰国",
+      "name": "因达农",
+      "en": "Ratchanok INTANON",
+      "aliases": [
+        "INTANON Ratchanok",
+        "拉差诺",
+        "拉差诺·因达农",
+        "小拉",
+        "ratchanokintanon",
+        "泰国"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1791619363/assets/players/thumbnail/35642.jpg"
+    },
+    {
+      "key": "badminton:nozomiokuhara",
+      "category": "badminton",
+      "sub_category": "bwf_ws",
+      "league": "羽·女单",
+      "leagues": [
+        "羽·女单"
+      ],
+      "rank": 9,
+      "country": "日本",
+      "name": "奥原希望",
+      "en": "Nozomi OKUHARA",
+      "aliases": [
+        "OKUHARA Nozomi",
+        "奥原",
+        "nozomiokuhara",
+        "日本"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1604895749/assets/players/thumbnail/96713.jpg"
+    },
+    {
+      "key": "badminton:putrikusumawardani",
+      "category": "badminton",
+      "sub_category": "bwf_ws",
+      "league": "羽·女单",
+      "leagues": [
+        "羽·女单"
+      ],
+      "rank": 10,
+      "country": "印尼",
+      "name": "瓦尔达尼",
+      "en": "Putri Kusuma WARDANI",
+      "aliases": [
+        "WARDANI Putri Kusuma",
+        "普特里·瓦尔达尼",
+        "沃达尼",
+        "putrikusumawardani",
+        "印尼"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1766038573/assets/players/thumbnail/76890.jpg"
+    },
+    {
+      "key": "badminton:linechristophersen",
+      "category": "badminton",
+      "sub_category": "bwf_ws",
+      "league": "羽·女单",
+      "leagues": [
+        "羽·女单"
+      ],
+      "rank": 11,
+      "country": "丹麦",
+      "name": "克里斯托弗森",
+      "en": "Line CHRISTOPHERSEN",
+      "aliases": [
+        "CHRISTOPHERSEN Line",
+        "linechristophersen",
+        "丹麦"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1604896471/assets/players/thumbnail/85302.jpg"
+    },
+    {
+      "key": "badminton:kimgaeun",
+      "category": "badminton",
+      "sub_category": "bwf_ws",
+      "league": "羽·女单",
+      "leagues": [
+        "羽·女单"
+      ],
+      "rank": 12,
+      "country": "韩国",
+      "name": "金佳恩",
+      "en": "KIM Ga Eun",
+      "aliases": [
+        "Kim Gaeun",
+        "kimgaeun",
+        "韩国"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1604895484/assets/players/thumbnail/70930.jpg"
+    },
+    {
+      "key": "badminton:simyujin",
+      "category": "badminton",
+      "sub_category": "bwf_ws",
+      "league": "羽·女单",
+      "leagues": [
+        "羽·女单"
+      ],
+      "rank": 13,
+      "country": "韩国",
+      "name": "沈有振",
+      "en": "SIM Yu Jin",
+      "aliases": [
+        "Sim Yujin",
+        "沈有珍",
+        "simyujin",
+        "韩国"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1636594223/assets/players/thumbnail/99069.jpg"
+    },
+    {
+      "key": "badminton:michelleli",
+      "category": "badminton",
+      "sub_category": "bwf_ws",
+      "league": "羽·女单",
+      "leagues": [
+        "羽·女单"
+      ],
+      "rank": 14,
+      "country": "加拿大",
+      "name": "李文珊",
+      "en": "Michelle LI",
+      "aliases": [
+        "LI Michelle",
+        "michelleli",
+        "加拿大"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1721630779/assets/players/thumbnail/84523.jpg"
+    },
+    {
+      "key": "badminton:linhsiangti",
+      "category": "badminton",
+      "sub_category": "bwf_ws",
+      "league": "羽·女单",
+      "leagues": [
+        "羽·女单"
+      ],
+      "rank": 15,
+      "country": "中国台北",
+      "name": "林湘缇",
+      "en": "LIN Hsiang Ti",
+      "aliases": [
+        "Lin Hsiangti",
+        "linhsiangti",
+        "中国台北"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1689666295/assets/players/thumbnail/96725.jpg"
+    },
+    {
+      "key": "badminton:rikogunji",
+      "category": "badminton",
+      "sub_category": "bwf_ws",
+      "league": "羽·女单",
+      "leagues": [
+        "羽·女单"
+      ],
+      "rank": 16,
+      "country": "日本",
+      "name": "郡司莉子",
+      "en": "Riko GUNJI",
+      "aliases": [
+        "GUNJI Riko",
+        "rikogunji",
+        "日本"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1604897768/assets/players/thumbnail/76079.jpg"
+    },
+    {
+      "key": "badminton:hinaakechi",
+      "category": "badminton",
+      "sub_category": "bwf_ws",
+      "league": "羽·女单",
+      "leagues": [
+        "羽·女单"
+      ],
+      "rank": 17,
+      "country": "日本",
+      "name": "明地阳菜",
+      "en": "Hina AKECHI",
+      "aliases": [
+        "AKECHI Hina",
+        "hinaakechi",
+        "日本"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/assets/players/thumbnail/profile_female.jpg"
+    },
+    {
+      "key": "badminton:linehjmarkkjaersfeldt",
+      "category": "badminton",
+      "sub_category": "bwf_ws",
+      "league": "羽·女单",
+      "leagues": [
+        "羽·女单"
+      ],
+      "rank": 18,
+      "country": "丹麦",
+      "name": "莱恩",
+      "en": "Line Højmark KJAERSFELDT",
+      "aliases": [
+        "Line KJAERSFELDT",
+        "KJAERSFELDT Line",
+        "杰克斯菲德",
+        "凯尔斯菲尔特",
+        "linehjmarkkjaersfeldt",
+        "丹麦"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1634092546/assets/players/thumbnail/63437.jpg"
+    },
+    {
+      "key": "badminton:sharmatanvi",
+      "category": "badminton",
+      "sub_category": "bwf_ws",
+      "league": "羽·女单",
+      "leagues": [
+        "羽·女单"
+      ],
+      "rank": 19,
+      "country": "印度",
+      "name": "Tanvi SHARMA",
+      "en": "Tanvi SHARMA",
+      "aliases": [
+        "tanvisharma",
+        "印度"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1728625354/assets/players/thumbnail/99042.jpg"
+    },
+    {
+      "key": "badminton:miablichfeldt",
+      "category": "badminton",
+      "sub_category": "bwf_ws",
+      "league": "羽·女单",
+      "leagues": [
+        "羽·女单"
+      ],
+      "rank": 20,
+      "country": "丹麦",
+      "name": "米娅",
+      "en": "Mia BLICHFELDT",
+      "aliases": [
+        "BLICHFELDT Mia",
+        "布里西费尔特",
+        "布利希费尔特",
+        "miablichfeldt",
+        "丹麦"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1721630981/assets/players/thumbnail/91224.jpg"
+    },
+    {
+      "key": "badminton:pitchamonopatniputh",
+      "category": "badminton",
+      "sub_category": "bwf_ws",
+      "league": "羽·女单",
+      "leagues": [
+        "羽·女单"
+      ],
+      "rank": 21,
+      "country": "泰国",
+      "name": "碧查梦",
+      "en": "Pitchamon OPATNIPUTH",
+      "aliases": [
+        "OPATNIPUTH Pitchamon",
+        "欧帕妮普",
+        "pitchamonopatniputh",
+        "泰国"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1689667791/assets/players/thumbnail/69463.jpg"
+    },
+    {
+      "key": "badminton:supanidakatethong",
+      "category": "badminton",
+      "sub_category": "bwf_ws",
+      "league": "羽·女单",
+      "leagues": [
+        "羽·女单"
+      ],
+      "rank": 22,
+      "country": "泰国",
+      "name": "革通",
+      "en": "Supanida KATETHONG",
+      "aliases": [
+        "KATETHONG Supanida",
+        "苏帕尼达",
+        "卡特通",
+        "supanidakatethong",
+        "泰国"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1620708318/assets/players/thumbnail/91422.tif"
+    },
+    {
+      "key": "badminton:chiupinchian",
+      "category": "badminton",
+      "sub_category": "bwf_ws",
+      "league": "羽·女单",
+      "leagues": [
+        "羽·女单"
+      ],
+      "rank": 23,
+      "country": "中国台北",
+      "name": "邱品蒨",
+      "en": "CHIU Pin-Chian",
+      "aliases": [
+        "CHIU Pin Chian",
+        "chiupinchian",
+        "中国台北"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/assets/players/thumbnail/profile_female.jpg"
+    },
+    {
+      "key": "badminton:huangyuhsun",
+      "category": "badminton",
+      "sub_category": "bwf_ws",
+      "league": "羽·女单",
+      "leagues": [
+        "羽·女单"
+      ],
+      "rank": 24,
+      "country": "中国台北",
+      "name": "黄宥薰",
+      "en": "HUANG Yu-Hsun",
+      "aliases": [
+        "HUANG Yu Hsun",
+        "huangyuhsun",
+        "中国台北"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/assets/players/thumbnail/profile_female.jpg"
+    },
+    {
+      "key": "badminton:hoodaunnati",
+      "category": "badminton",
+      "sub_category": "bwf_ws",
+      "league": "羽·女单",
+      "leagues": [
+        "羽·女单"
+      ],
+      "rank": 25,
+      "country": "印度",
+      "name": "Unnati HOODA",
+      "en": "Unnati HOODA",
+      "aliases": [
+        "unnatihooda",
+        "印度"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/assets/players/thumbnail/profile_female.jpg"
+    },
+    {
+      "key": "badminton:hanqianxi",
+      "category": "badminton",
+      "sub_category": "bwf_ws",
+      "league": "羽·女单",
+      "leagues": [
+        "羽·女单"
+      ],
+      "rank": 26,
+      "country": "中国",
+      "name": "韩千禧",
+      "en": "HAN Qian Xi",
+      "aliases": [
+        "Han Qianxi",
+        "hanqianxi",
+        "中国"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/assets/players/thumbnail/profile_female.jpg"
+    },
+    {
+      "key": "badminton:nguyenthuylinh",
+      "category": "badminton",
+      "sub_category": "bwf_ws",
+      "league": "羽·女单",
+      "leagues": [
+        "羽·女单"
+      ],
+      "rank": 27,
+      "country": "越南",
+      "name": "阮翠玲",
+      "en": "NGUYEN Thuy Linh",
+      "aliases": [
+        "Thuy Linh NGUYEN",
+        "nguyenthuylinh",
+        "越南"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1721630859/assets/players/thumbnail/75678.jpg"
+    },
+    {
+      "key": "badminton:karupathevanletshanaa",
+      "category": "badminton",
+      "sub_category": "bwf_ws",
+      "league": "羽·女单",
+      "leagues": [
+        "羽·女单"
+      ],
+      "rank": 28,
+      "country": "马来西亚",
+      "name": "Karupathevan LETSHANAA",
+      "en": "Karupathevan LETSHANAA",
+      "aliases": [
+        "karupathevanletshanaa",
+        "马来西亚"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1634280949/assets/players/thumbnail/59367.jpg"
+    },
+    {
+      "key": "badminton:ashmitachaliha",
+      "category": "badminton",
+      "sub_category": "bwf_ws",
+      "league": "羽·女单",
+      "leagues": [
+        "羽·女单"
+      ],
+      "rank": 29,
+      "country": "印度",
+      "name": "Ashmita CHALIHA",
+      "en": "Ashmita CHALIHA",
+      "aliases": [
+        "ashmitachaliha",
+        "印度"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1786418232/assets/players/thumbnail/75628.jpg"
+    },
+    {
+      "key": "badminton:busananongbamrungphan",
+      "category": "badminton",
+      "sub_category": "bwf_ws",
+      "league": "羽·女单",
+      "leagues": [
+        "羽·女单"
+      ],
+      "rank": 30,
+      "country": "泰国",
+      "name": "布桑南",
+      "en": "Busanan ONGBAMRUNGPHAN",
+      "aliases": [
+        "ONGBAMRUNGPHAN Busanan",
+        "布桑兰",
+        "翁巴本攀",
+        "busananongbamrungphan",
+        "泰国"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1669169509/assets/players/thumbnail/58271.jpg"
+    },
+    {
+      "key": "badminton:natsukinidaira",
+      "category": "badminton",
+      "sub_category": "bwf_ws",
+      "league": "羽·女单",
+      "leagues": [
+        "羽·女单"
+      ],
+      "rank": 31,
+      "country": "日本",
+      "name": "仁平菜月",
+      "en": "Natsuki NIDAIRA",
+      "aliases": [
+        "NIDAIRA Natsuki",
+        "natsukinidaira",
+        "日本"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1604895698/assets/players/thumbnail/91896.jpg"
+    },
+    {
+      "key": "badminton:kaloyananalbantova",
+      "category": "badminton",
+      "sub_category": "bwf_ws",
+      "league": "羽·女单",
+      "leagues": [
+        "羽·女单"
+      ],
+      "rank": 32,
+      "country": "保加利亚",
+      "name": "Kaloyana NALBANTOVA",
+      "en": "Kaloyana NALBANTOVA",
+      "aliases": [
+        "kaloyananalbantova",
+        "保加利亚"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1719889947/assets/players/thumbnail/87112.jpg"
+    },
+    {
+      "key": "badminton:kirstygilmour",
+      "category": "badminton",
+      "sub_category": "bwf_ws",
+      "league": "羽·女单",
+      "leagues": [
+        "羽·女单"
+      ],
+      "rank": 33,
+      "country": "苏格兰",
+      "name": "吉尔莫",
+      "en": "Kirsty GILMOUR",
+      "aliases": [
+        "GILMOUR Kirsty",
+        "克里斯蒂·吉尔莫",
+        "kirstygilmour",
+        "苏格兰"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1721630927/assets/players/thumbnail/48528.jpg"
+    },
+    {
+      "key": "badminton:devikasihag",
+      "category": "badminton",
+      "sub_category": "bwf_ws",
+      "league": "羽·女单",
+      "leagues": [
+        "羽·女单"
+      ],
+      "rank": 34,
+      "country": "印度",
+      "name": "Devika SIHAG",
+      "en": "Devika SIHAG",
+      "aliases": [
+        "devikasihag",
+        "印度"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/assets/players/thumbnail/profile_female.jpg"
+    },
+    {
+      "key": "badminton:anmolkharb",
+      "category": "badminton",
+      "sub_category": "bwf_ws",
+      "league": "羽·女单",
+      "leagues": [
+        "羽·女单"
+      ],
+      "rank": 35,
+      "country": "印度",
+      "name": "Anmol KHARB",
+      "en": "Anmol KHARB",
+      "aliases": [
+        "anmolkharb",
+        "印度"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/assets/players/thumbnail/profile_female.jpg"
+    },
+    {
+      "key": "badminton:xuwenjing",
+      "category": "badminton",
+      "sub_category": "bwf_ws",
+      "league": "羽·女单",
+      "leagues": [
+        "羽·女单"
+      ],
+      "rank": 36,
+      "country": "中国",
+      "name": "徐文婧",
+      "en": "XU Wen Jing",
+      "aliases": [
+        "Xu Wenjing",
+        "xuwenjing",
+        "中国"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1696904597/assets/players/thumbnail/60915.jpg"
+    },
+    {
+      "key": "badminton:baruahisharani",
+      "category": "badminton",
+      "sub_category": "bwf_ws",
+      "league": "羽·女单",
+      "leagues": [
+        "羽·女单"
+      ],
+      "rank": 37,
+      "country": "印度",
+      "name": "Isharani BARUAH",
+      "en": "Isharani BARUAH",
+      "aliases": [
+        "isharanibaruah",
+        "印度"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1753839317/assets/players/thumbnail/76851.jpg"
+    },
+    {
+      "key": "badminton:beiwenzhang",
+      "category": "badminton",
+      "sub_category": "bwf_ws",
+      "league": "羽·女单",
+      "leagues": [
+        "羽·女单"
+      ],
+      "rank": 38,
+      "country": "美国",
+      "name": "张蓓雯",
+      "en": "Beiwen ZHANG",
+      "aliases": [
+        "ZHANG Beiwen",
+        "beiwenzhang",
+        "美国"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1697439497/assets/players/thumbnail/53806.jpg"
+    },
+    {
+      "key": "badminton:rakshitharamrajsanthoshsree",
+      "category": "badminton",
+      "sub_category": "bwf_ws",
+      "league": "羽·女单",
+      "leagues": [
+        "羽·女单"
+      ],
+      "rank": 39,
+      "country": "印度",
+      "name": "Rakshitha Sree SANTHOSH RAMRAJ",
+      "en": "Rakshitha Sree SANTHOSH RAMRAJ",
+      "aliases": [
+        "rakshithasreesanthoshramraj",
+        "印度"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/assets/players/thumbnail/profile_female.jpg"
+    },
+    {
+      "key": "badminton:amalieschulz",
+      "category": "badminton",
+      "sub_category": "bwf_ws",
+      "league": "羽·女单",
+      "leagues": [
+        "羽·女单"
+      ],
+      "rank": 40,
+      "country": "丹麦",
+      "name": "Amalie SCHULZ",
+      "en": "Amalie SCHULZ",
+      "aliases": [
+        "amalieschulz",
+        "丹麦"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1604896473/assets/players/thumbnail/70651.jpg"
+    },
+    {
+      "key": "badminton:arinneslihan",
+      "category": "badminton",
+      "sub_category": "bwf_ws",
+      "league": "羽·女单",
+      "leagues": [
+        "羽·女单"
+      ],
+      "rank": 41,
+      "country": "土耳其",
+      "name": "Neslihan ARIN",
+      "en": "Neslihan ARIN",
+      "aliases": [
+        "neslihanarin",
+        "土耳其"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1604897368/assets/players/thumbnail/87885.jpg"
+    },
+    {
+      "key": "badminton:chinglingwong",
+      "category": "badminton",
+      "sub_category": "bwf_ws",
+      "league": "羽·女单",
+      "leagues": [
+        "羽·女单"
+      ],
+      "rank": 42,
+      "country": "马来西亚",
+      "name": "WONG Ling Ching",
+      "en": "WONG Ling Ching",
+      "aliases": [
+        "wonglingching",
+        "马来西亚"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/assets/players/thumbnail/profile_female.jpg"
+    },
+    {
+      "key": "badminton:sungshuoyun",
+      "category": "badminton",
+      "sub_category": "bwf_ws",
+      "league": "羽·女单",
+      "leagues": [
+        "羽·女单"
+      ],
+      "rank": 43,
+      "country": "中国台北",
+      "name": "宋硕芸",
+      "en": "SUNG Shuo Yun",
+      "aliases": [
+        "Sung Shuoyun",
+        "sungshuoyun",
+        "中国台北"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1658730956/assets/players/thumbnail/88807.jpg"
+    },
+    {
+      "key": "badminton:liyvonne",
+      "category": "badminton",
+      "sub_category": "bwf_ws",
+      "league": "羽·女单",
+      "leagues": [
+        "羽·女单"
+      ],
+      "rank": 44,
+      "country": "德国",
+      "name": "Yvonne LI",
+      "en": "Yvonne LI",
+      "aliases": [
+        "yvonneli",
+        "德国"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1719991926/assets/players/thumbnail/91106.jpg"
+    },
+    {
+      "key": "badminton:wenyuzhang",
+      "category": "badminton",
+      "sub_category": "bwf_ws",
+      "league": "羽·女单",
+      "leagues": [
+        "羽·女单"
+      ],
+      "rank": 45,
+      "country": "加拿大",
+      "name": "Wen Yu ZHANG",
+      "en": "Wen Yu ZHANG",
+      "aliases": [
+        "wenyuzhang",
+        "加拿大"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1604896559/assets/players/thumbnail/91560.jpg"
+    },
+    {
+      "key": "badminton:bansodmalvika",
+      "category": "badminton",
+      "sub_category": "bwf_ws",
+      "league": "羽·女单",
+      "leagues": [
+        "羽·女单"
+      ],
+      "rank": 46,
+      "country": "印度",
+      "name": "Malvika BANSOD",
+      "en": "Malvika BANSOD",
+      "aliases": [
+        "malvikabansod",
+        "印度"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1604896460/assets/players/thumbnail/88471.jpg"
+    },
+    {
+      "key": "badminton:buhrovapolina",
+      "category": "badminton",
+      "sub_category": "bwf_ws",
+      "league": "羽·女单",
+      "leagues": [
+        "羽·女单"
+      ],
+      "rank": 47,
+      "country": "乌克兰",
+      "name": "Polina BUHROVA",
+      "en": "Polina BUHROVA",
+      "aliases": [
+        "polinabuhrova",
+        "乌克兰"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1719896346/assets/players/thumbnail/96877.jpg"
+    },
+    {
+      "key": "badminton:chanrachel",
+      "category": "badminton",
+      "sub_category": "bwf_ws",
+      "league": "羽·女单",
+      "leagues": [
+        "羽·女单"
+      ],
+      "rank": 48,
+      "country": "加拿大",
+      "name": "Rachel CHAN",
+      "en": "Rachel CHAN",
+      "aliases": [
+        "rachelchan",
+        "加拿大"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1634100089/assets/players/thumbnail/78208.jpg"
+    },
+    {
+      "key": "badminton:yeojiamin",
+      "category": "badminton",
+      "sub_category": "bwf_ws",
+      "league": "羽·女单",
+      "leagues": [
+        "羽·女单"
+      ],
+      "rank": 49,
+      "country": "新加坡",
+      "name": "杨佳敏",
+      "en": "YEO Jia Min",
+      "aliases": [
+        "Yeo Jiamin",
+        "yeojiamin",
+        "新加坡"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1671091660/assets/players/thumbnail/83822.jpg"
+    },
+    {
+      "key": "badminton:tungcioutong",
+      "category": "badminton",
+      "sub_category": "bwf_ws",
+      "league": "羽·女单",
+      "leagues": [
+        "羽·女单"
+      ],
+      "rank": 50,
+      "country": "中国台北",
+      "name": "董秋彤",
+      "en": "TUNG Ciou-Tong",
+      "aliases": [
+        "TUNG Ciou Tong",
+        "tungcioutong",
+        "中国台北"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1604896734/assets/players/thumbnail/61614.jpg"
+    },
+    {
+      "key": "badminton:gaofangjie",
+      "category": "badminton",
+      "sub_category": "bwf_ws",
+      "league": "羽·女单",
+      "leagues": [
+        "羽·女单"
+      ],
+      "rank": 99,
+      "country": "中国",
+      "name": "高昉洁",
+      "en": "GAO Fang Jie",
+      "aliases": [
+        "Gao Fangjie",
+        "gaofangjie",
+        "中国"
+      ],
+      "logo": ""
+    },
+    {
+      "key": "badminton:gregoriamariskatunjung",
+      "category": "badminton",
+      "sub_category": "bwf_ws",
+      "league": "羽·女单",
+      "leagues": [
+        "羽·女单"
+      ],
+      "rank": 99,
+      "country": "印尼",
+      "name": "玛丽斯卡",
+      "en": "Gregoria Mariska TUNJUNG",
+      "aliases": [
+        "TUNJUNG Gregoria Mariska",
+        "Gregoria TUNJUNG",
+        "东宗",
+        "图恩琼",
+        "玛莉丝卡",
+        "gregoriamariskatunjung",
+        "印尼"
+      ],
+      "logo": ""
+    },
+    {
+      "key": "badminton:hanyue",
+      "category": "badminton",
+      "sub_category": "bwf_ws",
+      "league": "羽·女单",
+      "leagues": [
+        "羽·女单"
+      ],
+      "rank": 99,
+      "country": "中国",
+      "name": "韩悦",
+      "en": "HAN Yue",
+      "aliases": [
+        "Han Yue",
+        "hanyue",
+        "中国"
+      ],
+      "logo": ""
+    },
+    {
+      "key": "badminton:taitzuying",
+      "category": "badminton",
+      "sub_category": "bwf_ws",
+      "league": "羽·女单",
+      "leagues": [
+        "羽·女单"
+      ],
+      "rank": 99,
+      "country": "中国台北",
+      "name": "戴资颖",
+      "en": "TAI Tzu Ying",
+      "aliases": [
+        "Tai Tzuying",
+        "小戴",
+        "taitzuying",
+        "中国台北"
+      ],
+      "logo": ""
+    },
+    {
+      "key": "badminton:kimwonho+seoseungjae",
+      "category": "badminton",
+      "sub_category": "bwf_md",
+      "league": "羽·男双",
+      "leagues": [
+        "羽·男双"
+      ],
+      "rank": 1,
+      "country": "韩国",
+      "name": "金元昊 / 徐承宰",
+      "en": "KIM Won Ho / SEO Seung Jae",
+      "aliases": [
+        "KIM Won Ho",
+        "Kim Wonho",
+        "Won Ho Kim",
+        "金元浩",
+        "金元昊",
+        "kimwonho",
+        "SEO Seung Jae",
+        "Seo Seungjae",
+        "Seung Jae Seo",
+        "徐承载",
+        "徐承宰",
+        "seoseungjae",
+        "金徐",
+        "金徐组合",
+        "韩国"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1604895351/assets/players/thumbnail/61444.jpg"
+    },
+    {
+      "key": "badminton:fajaralfian+muhammadshohibulfikri",
+      "category": "badminton",
+      "sub_category": "bwf_md",
+      "league": "羽·男双",
+      "leagues": [
+        "羽·男双"
+      ],
+      "rank": 2,
+      "country": "印尼",
+      "name": "阿尔菲安 / 菲克里",
+      "en": "Fajar ALFIAN / Muhammad Shohibul FIKRI",
+      "aliases": [
+        "Fajar ALFIAN",
+        "ALFIAN Fajar",
+        "法加尔",
+        "法贾尔",
+        "阿尔菲安",
+        "fajaralfian",
+        "Muhammad Shohibul FIKRI",
+        "FIKRI Muhammad Shohibul",
+        "菲克里",
+        "muhammadshohibulfikri",
+        "双阿",
+        "印尼"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1689648880/assets/players/thumbnail/88876.jpg"
+    },
+    {
+      "key": "badminton:liangweikeng+wangchang",
+      "category": "badminton",
+      "sub_category": "bwf_md",
+      "league": "羽·男双",
+      "leagues": [
+        "羽·男双"
+      ],
+      "rank": 3,
+      "country": "中国",
+      "name": "梁伟铿 / 王昶",
+      "en": "LIANG Wei Keng / WANG Chang",
+      "aliases": [
+        "LIANG Wei Keng",
+        "Liang Weikeng",
+        "肥仔",
+        "梁伟铿",
+        "liangweikeng",
+        "WANG Chang",
+        "王昶",
+        "wangchang",
+        "梁王",
+        "梁王组合",
+        "中国"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1604896511/assets/players/thumbnail/90531.jpg"
+    },
+    {
+      "key": "badminton:aaronchia+sohwooiyik",
+      "category": "badminton",
+      "sub_category": "bwf_md",
+      "league": "羽·男双",
+      "leagues": [
+        "羽·男双"
+      ],
+      "rank": 4,
+      "country": "马来西亚",
+      "name": "谢定峰 / 苏伟译",
+      "en": "Aaron CHIA / SOH Wooi Yik",
+      "aliases": [
+        "Aaron CHIA",
+        "CHIA Aaron",
+        "谢定峰",
+        "aaronchia",
+        "SOH Wooi Yik",
+        "Soh Wooiyik",
+        "苏伟译",
+        "sohwooiyik",
+        "谢苏",
+        "谢苏组合",
+        "马来西亚"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1627949889/assets/players/thumbnail/56203.jpg"
+    },
+    {
+      "key": "badminton:gohszefei+nurizzuddin",
+      "category": "badminton",
+      "sub_category": "bwf_md",
+      "league": "羽·男双",
+      "leagues": [
+        "羽·男双"
+      ],
+      "rank": 5,
+      "country": "马来西亚",
+      "name": "吴世飞 / 伊祖丁",
+      "en": "GOH Sze Fei / Nur IZZUDDIN",
+      "aliases": [
+        "GOH Sze Fei",
+        "Goh Szefei",
+        "吴世飞",
+        "gohszefei",
+        "Nur IZZUDDIN",
+        "IZZUDDIN Nur",
+        "努尔·伊祖丁",
+        "伊祖丁",
+        "nurizzuddin",
+        "飞丁",
+        "飞丁组合",
+        "马来西亚"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1636512672/assets/players/thumbnail/90768.jpg"
+    },
+    {
+      "key": "badminton:chiragshetty+satwiksairajrankireddy",
+      "category": "badminton",
+      "sub_category": "bwf_md",
+      "league": "羽·男双",
+      "leagues": [
+        "羽·男双"
+      ],
+      "rank": 6,
+      "country": "印度",
+      "name": "兰基雷迪 / 谢提",
+      "en": "Satwiksairaj RANKIREDDY / Chirag SHETTY",
+      "aliases": [
+        "Satwiksairaj RANKIREDDY",
+        "RANKIREDDY Satwiksairaj",
+        "萨特维克",
+        "黑塔",
+        "兰基雷迪",
+        "satwiksairajrankireddy",
+        "Chirag SHETTY",
+        "SHETTY Chirag",
+        "奇拉格·谢提",
+        "谢提",
+        "chiragshetty",
+        "印度双塔",
+        "印度"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1697771308/assets/players/thumbnail/72435.jpg"
+    },
+    {
+      "key": "badminton:benlane+seanvendy",
+      "category": "badminton",
+      "sub_category": "bwf_md",
+      "league": "羽·男双",
+      "leagues": [
+        "羽·男双"
+      ],
+      "rank": 7,
+      "country": "英格兰",
+      "name": "本·莱恩 / 文迪",
+      "en": "Ben LANE / Sean VENDY",
+      "aliases": [
+        "Ben LANE",
+        "LANE Ben",
+        "莱恩",
+        "本·莱恩",
+        "benlane",
+        "Sean VENDY",
+        "VENDY Sean",
+        "肖恩·文迪",
+        "文迪",
+        "seanvendy",
+        "英格兰"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1604895527/assets/players/thumbnail/76278.jpg"
+    },
+    {
+      "key": "badminton:chenboyang+liuyi",
+      "category": "badminton",
+      "sub_category": "bwf_md",
+      "league": "羽·男双",
+      "leagues": [
+        "羽·男双"
+      ],
+      "rank": 8,
+      "country": "中国",
+      "name": "陈柏阳 / 刘毅",
+      "en": "CHEN Bo Yang / LIU Yi",
+      "aliases": [
+        "CHEN Bo Yang",
+        "Chen Boyang",
+        "陈柏阳",
+        "chenboyang",
+        "LIU Yi",
+        "刘毅",
+        "liuyi",
+        "一百分",
+        "一百分组合",
+        "中国"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1690181900/assets/players/thumbnail/93130.jpg"
+    },
+    {
+      "key": "badminton:takurohoki+yugokobayashi",
+      "category": "badminton",
+      "sub_category": "bwf_md",
+      "league": "羽·男双",
+      "leagues": [
+        "羽·男双"
+      ],
+      "rank": 9,
+      "country": "日本",
+      "name": "保木卓朗 / 小林优吾",
+      "en": "Takuro HOKI / Yugo KOBAYASHI",
+      "aliases": [
+        "Takuro HOKI",
+        "HOKI Takuro",
+        "保木卓朗",
+        "takurohoki",
+        "Yugo KOBAYASHI",
+        "KOBAYASHI Yugo",
+        "小林优吾",
+        "yugokobayashi",
+        "保木小林",
+        "小保姆",
+        "日本"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1604895591/assets/players/thumbnail/81657.jpg"
+    },
+    {
+      "key": "badminton:daniellundgaard+madsvestergaard",
+      "category": "badminton",
+      "sub_category": "bwf_md",
+      "league": "羽·男双",
+      "leagues": [
+        "羽·男双"
+      ],
+      "rank": 10,
+      "country": "丹麦",
+      "name": "Daniel LUNDGAARD / Mads VESTERGAARD",
+      "en": "Daniel LUNDGAARD / Mads VESTERGAARD",
+      "aliases": [
+        "Daniel LUNDGAARD",
+        "daniellundgaard",
+        "Mads VESTERGAARD",
+        "madsvestergaard",
+        "丹麦"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1604896020/assets/players/thumbnail/68134.jpg"
+    },
+    {
+      "key": "badminton:manweichong+teekaiwun",
+      "category": "badminton",
+      "sub_category": "bwf_md",
+      "league": "羽·男双",
+      "leagues": [
+        "羽·男双"
+      ],
+      "rank": 11,
+      "country": "马来西亚",
+      "name": "万炜聪 / 郑凯文",
+      "en": "MAN Wei Chong / TEE Kai Wun",
+      "aliases": [
+        "MAN Wei Chong",
+        "Man Weichong",
+        "聪文",
+        "万炜聪",
+        "manweichong",
+        "TEE Kai Wun",
+        "Tee Kaiwun",
+        "郑凯文",
+        "teekaiwun",
+        "聪文组合",
+        "马来西亚"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1697420743/assets/players/thumbnail/78409.jpg"
+    },
+    {
+      "key": "badminton:indraraymond+joaquinnikolaus",
+      "category": "badminton",
+      "sub_category": "bwf_md",
+      "league": "羽·男双",
+      "leagues": [
+        "羽·男双"
+      ],
+      "rank": 12,
+      "country": "印尼",
+      "name": "Raymond INDRA / Nikolaus JOAQUIN",
+      "en": "Raymond INDRA / Nikolaus JOAQUIN",
+      "aliases": [
+        "Raymond INDRA",
+        "raymondindra",
+        "Nikolaus JOAQUIN",
+        "nikolausjoaquin",
+        "印尼"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1784013460/assets/players/thumbnail/99781.jpg"
+    },
+    {
+      "key": "badminton:kangminhyuk+kidongju",
+      "category": "badminton",
+      "sub_category": "bwf_md",
+      "league": "羽·男双",
+      "leagues": [
+        "羽·男双"
+      ],
+      "rank": 13,
+      "country": "韩国",
+      "name": "姜珉赫 / 奇东柱",
+      "en": "KANG Min Hyuk / KI Dong Ju",
+      "aliases": [
+        "KANG Min Hyuk",
+        "Kang Minhyuk",
+        "姜敏赫",
+        "姜珉赫",
+        "kangminhyuk",
+        "KI Dong Ju",
+        "Ki Dongju",
+        "奇东柱",
+        "kidongju",
+        "韩国"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1604896028/assets/players/thumbnail/77262.jpg"
+    },
+    {
+      "key": "badminton:mohrezapahleviisfahani+sabarkaryamangutama",
+      "category": "badminton",
+      "sub_category": "bwf_md",
+      "league": "羽·男双",
+      "leagues": [
+        "羽·男双"
+      ],
+      "rank": 14,
+      "country": "印尼",
+      "name": "古塔马 / 伊斯法哈尼",
+      "en": "Sabar Karyaman GUTAMA / Moh Reza Pahlevi ISFAHANI",
+      "aliases": [
+        "Sabar Karyaman GUTAMA",
+        "GUTAMA Sabar Karyaman",
+        "萨巴尔",
+        "古塔马",
+        "sabarkaryamangutama",
+        "Moh Reza Pahlevi ISFAHANI",
+        "ISFAHANI Moh Reza Pahlevi",
+        "雷扎",
+        "伊斯法哈尼",
+        "mohrezapahleviisfahani",
+        "印尼"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/assets/players/thumbnail/profile_male.jpg"
+    },
+    {
+      "key": "badminton:danielmarthin+leorollycarnando",
+      "category": "badminton",
+      "sub_category": "bwf_md",
+      "league": "羽·男双",
+      "leagues": [
+        "羽·男双"
+      ],
+      "rank": 15,
+      "country": "印尼",
+      "name": "卡尔南多 / 马丁",
+      "en": "Leo Rolly CARNANDO / Daniel MARTHIN",
+      "aliases": [
+        "Leo Rolly CARNANDO",
+        "CARNANDO Leo Rolly",
+        "卡南多",
+        "卡尔南多",
+        "leorollycarnando",
+        "Daniel MARTHIN",
+        "MARTHIN Daniel",
+        "马丁",
+        "danielmarthin",
+        "印尼"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1604896458/assets/players/thumbnail/68633.jpg"
+    },
+    {
+      "key": "badminton:leejhehuei+yangpohsuan",
+      "category": "badminton",
+      "sub_category": "bwf_md",
+      "league": "羽·男双",
+      "leagues": [
+        "羽·男双"
+      ],
+      "rank": 16,
+      "country": "中国台北",
+      "name": "李哲辉 / 杨博轩",
+      "en": "LEE Jhe-Huei / YANG Po-Hsuan",
+      "aliases": [
+        "LEE Jhe-Huei",
+        "LEE Jhe Huei",
+        "李哲辉",
+        "leejhehuei",
+        "YANG Po-Hsuan",
+        "YANG Po Hsuan",
+        "杨博轩",
+        "yangpohsuan",
+        "中国台北"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1604896182/assets/players/thumbnail/99102.jpg"
+    },
+    {
+      "key": "badminton:hukeyuan+linxiangyi",
+      "category": "badminton",
+      "sub_category": "bwf_md",
+      "league": "羽·男双",
+      "leagues": [
+        "羽·男双"
+      ],
+      "rank": 17,
+      "country": "中国",
+      "name": "胡珂源 / 林祥毅",
+      "en": "HU Ke Yuan / LIN Xiang Yi",
+      "aliases": [
+        "HU Ke Yuan",
+        "Hu Keyuan",
+        "胡珂源",
+        "hukeyuan",
+        "LIN Xiang Yi",
+        "Lin Xiangyi",
+        "林祥毅",
+        "linxiangyi",
+        "中国"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/assets/players/thumbnail/profile_male.jpg"
+    },
+    {
+      "key": "badminton:hirokinishi+kakerukumagai",
+      "category": "badminton",
+      "sub_category": "bwf_md",
+      "league": "羽·男双",
+      "leagues": [
+        "羽·男双"
+      ],
+      "rank": 18,
+      "country": "日本",
+      "name": "Kakeru KUMAGAI / Hiroki NISHI",
+      "en": "Kakeru KUMAGAI / Hiroki NISHI",
+      "aliases": [
+        "Kakeru KUMAGAI",
+        "kakerukumagai",
+        "Hiroki NISHI",
+        "hirokinishi",
+        "日本"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1784012833/assets/players/thumbnail/79906.jpg"
+    },
+    {
+      "key": "badminton:hejiting+renxiangyu",
+      "category": "badminton",
+      "sub_category": "bwf_md",
+      "league": "羽·男双",
+      "leagues": [
+        "羽·男双"
+      ],
+      "rank": 19,
+      "country": "中国",
+      "name": "何济霆 / 任翔宇",
+      "en": "HE Ji Ting / REN Xiang Yu",
+      "aliases": [
+        "HE Ji Ting",
+        "He Jiting",
+        "何济霆",
+        "hejiting",
+        "REN Xiang Yu",
+        "Ren Xiangyu",
+        "任翔宇",
+        "renxiangyu",
+        "任何",
+        "任何组合",
+        "中国"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1633594425/assets/players/thumbnail/59673.jpg"
+    },
+    {
+      "key": "badminton:christianfaustkjr+kjrrasmus",
+      "category": "badminton",
+      "sub_category": "bwf_md",
+      "league": "羽·男双",
+      "leagues": [
+        "羽·男双"
+      ],
+      "rank": 20,
+      "country": "丹麦",
+      "name": "Christian Faust KJÆR / Rasmus KJÆR",
+      "en": "Christian Faust KJÆR / Rasmus KJÆR",
+      "aliases": [
+        "Christian Faust KJÆR",
+        "christianfaustkjr",
+        "Rasmus KJÆR",
+        "rasmuskjr",
+        "丹麦"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/assets/players/thumbnail/profile_male.jpg"
+    },
+    {
+      "key": "badminton:fangchihlee+fangjenlee",
+      "category": "badminton",
+      "sub_category": "bwf_md",
+      "league": "羽·男双",
+      "leagues": [
+        "羽·男双"
+      ],
+      "rank": 21,
+      "country": "中国台北",
+      "name": "李芳至 / 李芳任",
+      "en": "Fang-Chih LEE / Fang-Jen LEE",
+      "aliases": [
+        "Fang-Chih LEE",
+        "LEE Fang-Chih",
+        "LEE Fang Chih",
+        "李芳至",
+        "fangchihlee",
+        "Fang-Jen LEE",
+        "LEE Fang-Jen",
+        "LEE Fang Jen",
+        "李芳任",
+        "fangjenlee",
+        "中国台北"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1696985623/assets/players/thumbnail/57424.jpg"
+    },
+    {
+      "key": "badminton:hirokiokamura+kyoheiyamashita",
+      "category": "badminton",
+      "sub_category": "bwf_md",
+      "league": "羽·男双",
+      "leagues": [
+        "羽·男双"
+      ],
+      "rank": 22,
+      "country": "日本",
+      "name": "Hiroki OKAMURA / Kyohei YAMASHITA",
+      "en": "Hiroki OKAMURA / Kyohei YAMASHITA",
+      "aliases": [
+        "Hiroki OKAMURA",
+        "hirokiokamura",
+        "Kyohei YAMASHITA",
+        "kyoheiyamashita",
+        "日本"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1604895639/assets/players/thumbnail/86479.jpg"
+    },
+    {
+      "key": "badminton:christopopov+tomajuniorpopov",
+      "category": "badminton",
+      "sub_category": "bwf_md",
+      "league": "羽·男双",
+      "leagues": [
+        "羽·男双"
+      ],
+      "rank": 23,
+      "country": "法国",
+      "name": "小波波夫 / 大波波夫",
+      "en": "Christo POPOV / Toma Junior POPOV",
+      "aliases": [
+        "Christo POPOV",
+        "POPOV Christo",
+        "克里斯托·波波夫",
+        "波波夫",
+        "小波波夫",
+        "christopopov",
+        "Toma Junior POPOV",
+        "POPOV Toma Junior",
+        "托马·波波夫",
+        "大波波夫",
+        "tomajuniorpopov",
+        "法国"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1719991249/assets/players/thumbnail/72885.jpg"
+    },
+    {
+      "key": "badminton:andersskaaruprasmussen+kimastrup",
+      "category": "badminton",
+      "sub_category": "bwf_md",
+      "league": "羽·男双",
+      "leagues": [
+        "羽·男双"
+      ],
+      "rank": 24,
+      "country": "丹麦",
+      "name": "阿斯特鲁普 / 拉斯姆森",
+      "en": "Kim ASTRUP / Anders Skaarup RASMUSSEN",
+      "aliases": [
+        "Kim ASTRUP",
+        "ASTRUP Kim",
+        "金·阿斯特鲁普",
+        "阿斯特鲁普",
+        "kimastrup",
+        "Anders Skaarup RASMUSSEN",
+        "RASMUSSEN Anders Skaarup",
+        "Anders RASMUSSEN",
+        "安德斯·拉斯姆森",
+        "拉斯姆森",
+        "andersskaaruprasmussen",
+        "小黄人",
+        "丹麦"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1636531494/assets/players/thumbnail/92980.jpg"
+    },
+    {
+      "key": "badminton:pakkaponteeraratsakul+peeratchaisukphun",
+      "category": "badminton",
+      "sub_category": "bwf_md",
+      "league": "羽·男双",
+      "leagues": [
+        "羽·男双"
+      ],
+      "rank": 25,
+      "country": "泰国",
+      "name": "Peeratchai SUKPHUN / 帕克卡波",
+      "en": "Peeratchai SUKPHUN / Pakkapon TEERARATSAKUL",
+      "aliases": [
+        "Peeratchai SUKPHUN",
+        "peeratchaisukphun",
+        "Pakkapon TEERARATSAKUL",
+        "TEERARATSAKUL Pakkapon",
+        "帕卡蓬",
+        "帕克卡波",
+        "pakkaponteeraratsakul",
+        "泰国"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/assets/players/thumbnail/profile_male.jpg"
+    },
+    {
+      "key": "badminton:chiuhsiangchieh+wangchilin",
+      "category": "badminton",
+      "sub_category": "bwf_md",
+      "league": "羽·男双",
+      "leagues": [
+        "羽·男双"
+      ],
+      "rank": 26,
+      "country": "中国台北",
+      "name": "邱相榤 / 王齐麟",
+      "en": "CHIU Hsiang Chieh / WANG Chi-Lin",
+      "aliases": [
+        "CHIU Hsiang Chieh",
+        "Chiu Hsiangchieh",
+        "邱相榤",
+        "chiuhsiangchieh",
+        "WANG Chi-Lin",
+        "WANG Chi Lin",
+        "麟洋",
+        "王齐麟",
+        "wangchilin",
+        "中国台北"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1690182196/assets/players/thumbnail/92913.jpg"
+    },
+    {
+      "key": "badminton:arifjunaidi+kingroyyap",
+      "category": "badminton",
+      "sub_category": "bwf_md",
+      "league": "羽·男双",
+      "leagues": [
+        "羽·男双"
+      ],
+      "rank": 27,
+      "country": "马来西亚",
+      "name": "Junaidi ARIF / YAP Roy King",
+      "en": "Junaidi ARIF / YAP Roy King",
+      "aliases": [
+        "Junaidi ARIF",
+        "junaidiarif",
+        "YAP Roy King",
+        "yaproyking",
+        "马来西亚"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1654675738/assets/players/thumbnail/67949.jpg"
+    },
+    {
+      "key": "badminton:ayubazriynazriynmohdnur+kiongtanwee",
+      "category": "badminton",
+      "sub_category": "bwf_md",
+      "league": "羽·男双",
+      "leagues": [
+        "羽·男双"
+      ],
+      "rank": 28,
+      "country": "马来西亚",
+      "name": "Nur Mohd Azriyn Ayub AZRIYN / TAN Wee Kiong",
+      "en": "Nur Mohd Azriyn Ayub AZRIYN / TAN Wee Kiong",
+      "aliases": [
+        "Nur Mohd Azriyn Ayub AZRIYN",
+        "nurmohdazriynayubazriyn",
+        "TAN Wee Kiong",
+        "tanweekiong",
+        "马来西亚"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1604895472/assets/players/thumbnail/70443.jpg"
+    },
+    {
+      "key": "badminton:chenrayzhi+chiehlinyu",
+      "category": "badminton",
+      "sub_category": "bwf_md",
+      "league": "羽·男双",
+      "leagues": [
+        "羽·男双"
+      ],
+      "rank": 29,
+      "country": "中国台北",
+      "name": "CHEN Zhi Ray / LIN Yu Chieh",
+      "en": "CHEN Zhi Ray / LIN Yu Chieh",
+      "aliases": [
+        "CHEN Zhi Ray",
+        "chenzhiray",
+        "LIN Yu Chieh",
+        "linyuchieh",
+        "中国台北"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/assets/players/thumbnail/profile_male.jpg"
+    },
+    {
+      "key": "badminton:amsakarunanhariharan+arjunmr",
+      "category": "badminton",
+      "sub_category": "bwf_md",
+      "league": "羽·男双",
+      "leagues": [
+        "羽·男双"
+      ],
+      "rank": 30,
+      "country": "印度",
+      "name": "Hariharan AMSAKARUNAN / M.R. ARJUN",
+      "en": "Hariharan AMSAKARUNAN / M.R. ARJUN",
+      "aliases": [
+        "Hariharan AMSAKARUNAN",
+        "hariharanamsakarunan",
+        "M.R. ARJUN",
+        "mrarjun",
+        "印度"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/assets/players/thumbnail/profile_male.jpg"
+    },
+    {
+      "key": "badminton:chenyizhi+presleysmith",
+      "category": "badminton",
+      "sub_category": "bwf_md",
+      "league": "羽·男双",
+      "leagues": [
+        "羽·男双"
+      ],
+      "rank": 31,
+      "country": "美国",
+      "name": "CHEN ZHI YI / Presley SMITH",
+      "en": "CHEN ZHI YI / Presley SMITH",
+      "aliases": [
+        "CHEN ZHI YI",
+        "chenzhiyi",
+        "Presley SMITH",
+        "presleysmith",
+        "美国"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1720495043/assets/players/thumbnail/62618.jpg"
+    },
+    {
+      "key": "badminton:nomuratakumi+yuichishimogami",
+      "category": "badminton",
+      "sub_category": "bwf_md",
+      "league": "羽·男双",
+      "leagues": [
+        "羽·男双"
+      ],
+      "rank": 32,
+      "country": "日本",
+      "name": "Takumi NOMURA / 霜上雄一",
+      "en": "Takumi NOMURA / Yuichi SHIMOGAMI",
+      "aliases": [
+        "Takumi NOMURA",
+        "takuminomura",
+        "Yuichi SHIMOGAMI",
+        "SHIMOGAMI Yuichi",
+        "霜上雄一",
+        "yuichishimogami",
+        "日本"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/assets/players/thumbnail/profile_male.jpg"
+    },
+    {
+      "key": "badminton:aarontai+kingroyyap",
+      "category": "badminton",
+      "sub_category": "bwf_md",
+      "league": "羽·男双",
+      "leagues": [
+        "羽·男双"
+      ],
+      "rank": 33,
+      "country": "马来西亚",
+      "name": "Aaron TAI / YAP Roy King",
+      "en": "Aaron TAI / YAP Roy King",
+      "aliases": [
+        "Aaron TAI",
+        "aarontai",
+        "YAP Roy King",
+        "yaproyking",
+        "马来西亚"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1696905765/assets/players/thumbnail/57397.jpg"
+    },
+    {
+      "key": "badminton:julienmaio+villegerwilliam",
+      "category": "badminton",
+      "sub_category": "bwf_md",
+      "league": "羽·男双",
+      "leagues": [
+        "羽·男双"
+      ],
+      "rank": 34,
+      "country": "法国",
+      "name": "Julien MAIO / William VILLEGER",
+      "en": "Julien MAIO / William VILLEGER",
+      "aliases": [
+        "Julien MAIO",
+        "julienmaio",
+        "William VILLEGER",
+        "williamvilleger",
+        "法国"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1604895508/assets/players/thumbnail/73323.jpg"
+    },
+    {
+      "key": "badminton:chiaweijie+eeteoyi",
+      "category": "badminton",
+      "sub_category": "bwf_md",
+      "league": "羽·男双",
+      "leagues": [
+        "羽·男双"
+      ],
+      "rank": 35,
+      "country": "马来西亚",
+      "name": "CHIA Weijie / TEO Ee Yi",
+      "en": "CHIA Weijie / TEO Ee Yi",
+      "aliases": [
+        "CHIA Weijie",
+        "chiaweijie",
+        "TEO Ee Yi",
+        "teoeeyi",
+        "马来西亚"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1604895894/assets/players/thumbnail/79732.jpg"
+    },
+    {
+      "key": "badminton:christophergrimley+grimleymatthew",
+      "category": "badminton",
+      "sub_category": "bwf_md",
+      "league": "羽·男双",
+      "leagues": [
+        "羽·男双"
+      ],
+      "rank": 36,
+      "country": "苏格兰",
+      "name": "Christopher GRIMLEY / Matthew GRIMLEY",
+      "en": "Christopher GRIMLEY / Matthew GRIMLEY",
+      "aliases": [
+        "Christopher GRIMLEY",
+        "christophergrimley",
+        "Matthew GRIMLEY",
+        "matthewgrimley",
+        "苏格兰"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1604895885/assets/players/thumbnail/70028.jpg"
+    },
+    {
+      "key": "badminton:chaloemponcharoenkitamorn+ngathongsaworrapol",
+      "category": "badminton",
+      "sub_category": "bwf_md",
+      "league": "羽·男双",
+      "leagues": [
+        "羽·男双"
+      ],
+      "rank": 37,
+      "country": "泰国",
+      "name": "Chaloempon CHAROENKITAMORN / Worrapol THONGSA-NGA",
+      "en": "Chaloempon CHAROENKITAMORN / Worrapol THONGSA-NGA",
+      "aliases": [
+        "Chaloempon CHAROENKITAMORN",
+        "chaloemponcharoenkitamorn",
+        "Worrapol THONGSA-NGA",
+        "worrapolthongsanga",
+        "泰国"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1784010875/assets/players/thumbnail/88024.jpg"
+    },
+    {
+      "key": "badminton:chenchengkuan+liukuangheng",
+      "category": "badminton",
+      "sub_category": "bwf_md",
+      "league": "羽·男双",
+      "leagues": [
+        "羽·男双"
+      ],
+      "rank": 38,
+      "country": "中国台北",
+      "name": "CHEN Cheng Kuan / 刘广珩",
+      "en": "CHEN Cheng Kuan / LIU Kuang Heng",
+      "aliases": [
+        "CHEN Cheng Kuan",
+        "chenchengkuan",
+        "LIU Kuang Heng",
+        "Liu Kuangheng",
+        "刘广珩",
+        "liukuangheng",
+        "中国台北"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/assets/players/thumbnail/profile_male.jpg"
+    },
+    {
+      "key": "badminton:chengfutsai+laipoyu",
+      "category": "badminton",
+      "sub_category": "bwf_md",
+      "league": "羽·男双",
+      "leagues": [
+        "羽·男双"
+      ],
+      "rank": 39,
+      "country": "中国台北",
+      "name": "LAI Po Yu / TSAI Fu Cheng",
+      "en": "LAI Po Yu / TSAI Fu Cheng",
+      "aliases": [
+        "LAI Po Yu",
+        "laipoyu",
+        "TSAI Fu Cheng",
+        "tsaifucheng",
+        "中国台北"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1696905440/assets/players/thumbnail/84196.jpg"
+    },
+    {
+      "key": "badminton:aarontai+kangkhaixing",
+      "category": "badminton",
+      "sub_category": "bwf_md",
+      "league": "羽·男双",
+      "leagues": [
+        "羽·男双"
+      ],
+      "rank": 40,
+      "country": "马来西亚",
+      "name": "KANG Khai Xing / Aaron TAI",
+      "en": "KANG Khai Xing / Aaron TAI",
+      "aliases": [
+        "KANG Khai Xing",
+        "kangkhaixing",
+        "Aaron TAI",
+        "aarontai",
+        "马来西亚"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/assets/players/thumbnail/profile_male.jpg"
+    },
+    {
+      "key": "badminton:alexanderlindemanty+kevinlee",
+      "category": "badminton",
+      "sub_category": "bwf_md",
+      "league": "羽·男双",
+      "leagues": [
+        "羽·男双"
+      ],
+      "rank": 41,
+      "country": "加拿大",
+      "name": "Kevin LEE / Ty Alexander LINDEMAN",
+      "en": "Kevin LEE / Ty Alexander LINDEMAN",
+      "aliases": [
+        "Kevin LEE",
+        "kevinlee",
+        "Ty Alexander LINDEMAN",
+        "tyalexanderlindeman",
+        "加拿大"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1689668017/assets/players/thumbnail/58493.jpg"
+    },
+    {
+      "key": "badminton:heweizhi+hsuanhuangjui",
+      "category": "badminton",
+      "sub_category": "bwf_md",
+      "league": "羽·男双",
+      "leagues": [
+        "羽·男双"
+      ],
+      "rank": 42,
+      "country": "中国台北",
+      "name": "Zhi-Wei HE / HUANG Jui-Hsuan",
+      "en": "Zhi-Wei HE / HUANG Jui-Hsuan",
+      "aliases": [
+        "Zhi-Wei HE",
+        "zhiweihe",
+        "HUANG Jui-Hsuan",
+        "huangjuihsuan",
+        "中国台北"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/assets/players/thumbnail/profile_male.jpg"
+    },
+    {
+      "key": "badminton:alifaathirrayhan+arthadevinwahyudi",
+      "category": "badminton",
+      "sub_category": "bwf_md",
+      "league": "羽·男双",
+      "leagues": [
+        "羽·男双"
+      ],
+      "rank": 43,
+      "country": "印尼",
+      "name": "Ali Faathir RAYHAN / Devin Artha WAHYUDI",
+      "en": "Ali Faathir RAYHAN / Devin Artha WAHYUDI",
+      "aliases": [
+        "Ali Faathir RAYHAN",
+        "alifaathirrayhan",
+        "Devin Artha WAHYUDI",
+        "devinarthawahyudi",
+        "印尼"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1784012103/assets/players/thumbnail/72973.jpg"
+    },
+    {
+      "key": "badminton:chanwang+naseungsung",
+      "category": "badminton",
+      "sub_category": "bwf_md",
+      "league": "羽·男双",
+      "leagues": [
+        "羽·男双"
+      ],
+      "rank": 44,
+      "country": "韩国",
+      "name": "NA Sung Seung / WANG Chan",
+      "en": "NA Sung Seung / WANG Chan",
+      "aliases": [
+        "NA Sung Seung",
+        "nasungseung",
+        "WANG Chan",
+        "wangchan",
+        "韩国"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1604897813/assets/players/thumbnail/82502.jpg"
+    },
+    {
+      "key": "badminton:choigyusol+gohshemv",
+      "category": "badminton",
+      "sub_category": "bwf_md",
+      "league": "羽·男双",
+      "leagues": [
+        "羽·男双"
+      ],
+      "rank": 45,
+      "country": "韩国",
+      "name": "CHOI Sol Gyu / GOH V Shem",
+      "en": "CHOI Sol Gyu / GOH V Shem",
+      "aliases": [
+        "CHOI Sol Gyu",
+        "choisolgyu",
+        "GOH V Shem",
+        "gohvshem",
+        "韩国"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1604897583/assets/players/thumbnail/67810.jpg"
+    },
+    {
+      "key": "badminton:garagakrishnaprasad+krishnamurthypruthviroy",
+      "category": "badminton",
+      "sub_category": "bwf_md",
+      "league": "羽·男双",
+      "leagues": [
+        "羽·男双"
+      ],
+      "rank": 46,
+      "country": "印度",
+      "name": "Krishna Prasad GARAGA / Pruthvi KRISHNAMURTHY ROY",
+      "en": "Krishna Prasad GARAGA / Pruthvi KRISHNAMURTHY ROY",
+      "aliases": [
+        "Krishna Prasad GARAGA",
+        "krishnaprasadgaraga",
+        "Pruthvi KRISHNAMURTHY ROY",
+        "pruthvikrishnamurthyroy",
+        "印度"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1604896464/assets/players/thumbnail/74827.jpg"
+    },
+    {
+      "key": "badminton:jirikral+kralondrej",
+      "category": "badminton",
+      "sub_category": "bwf_md",
+      "league": "羽·男双",
+      "leagues": [
+        "羽·男双"
+      ],
+      "rank": 47,
+      "country": "捷克",
+      "name": "Jiří KRÁL / Ondřej KRÁL",
+      "en": "Jiří KRÁL / Ondřej KRÁL",
+      "aliases": [
+        "Jiří KRÁL",
+        "jirikral",
+        "Ondřej KRÁL",
+        "ondrejkral",
+        "捷克"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1784011509/assets/players/thumbnail/91710.jpg"
+    },
+    {
+      "key": "badminton:engkeatkohwesley+junsukekubo",
+      "category": "badminton",
+      "sub_category": "bwf_md",
+      "league": "羽·男双",
+      "leagues": [
+        "羽·男双"
+      ],
+      "rank": 48,
+      "country": "新加坡",
+      "name": "Eng Keat Wesley KOH / Junsuke KUBO",
+      "en": "Eng Keat Wesley KOH / Junsuke KUBO",
+      "aliases": [
+        "Eng Keat Wesley KOH",
+        "engkeatwesleykoh",
+        "Junsuke KUBO",
+        "junsukekubo",
+        "新加坡"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1671093461/assets/players/thumbnail/70185.jpg"
+    },
+    {
+      "key": "badminton:alexgreen+russzach",
+      "category": "badminton",
+      "sub_category": "bwf_md",
+      "league": "羽·男双",
+      "leagues": [
+        "羽·男双"
+      ],
+      "rank": 49,
+      "country": "英格兰",
+      "name": "Alex GREEN / Zach RUSS",
+      "en": "Alex GREEN / Zach RUSS",
+      "aliases": [
+        "Alex GREEN",
+        "alexgreen",
+        "Zach RUSS",
+        "zachruss",
+        "英格兰"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1784009309/assets/players/thumbnail/69360.jpg"
+    },
+    {
+      "key": "badminton:harukikawabe+kentamatsukawa",
+      "category": "badminton",
+      "sub_category": "bwf_md",
+      "league": "羽·男双",
+      "leagues": [
+        "羽·男双"
+      ],
+      "rank": 50,
+      "country": "日本",
+      "name": "Haruki KAWABE / Kenta MATSUKAWA",
+      "en": "Haruki KAWABE / Kenta MATSUKAWA",
+      "aliases": [
+        "Haruki KAWABE",
+        "harukikawabe",
+        "Kenta MATSUKAWA",
+        "kentamatsukawa",
+        "日本"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1784008825/assets/players/thumbnail/76165.jpg"
+    },
+    {
+      "key": "badminton:liushengshu+tanning",
+      "category": "badminton",
+      "sub_category": "bwf_wd",
+      "league": "羽·女双",
+      "leagues": [
+        "羽·女双"
+      ],
+      "rank": 1,
+      "country": "中国",
+      "name": "刘圣书 / 谭宁",
+      "en": "LIU Sheng Shu / TAN Ning",
+      "aliases": [
+        "LIU Sheng Shu",
+        "Liu Shengshu",
+        "刘圣书",
+        "liushengshu",
+        "TAN Ning",
+        "谭宁",
+        "tanning",
+        "圣坛",
+        "圣坛组合",
+        "中国"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1667177004/assets/players/thumbnail/81599.jpg"
+    },
+    {
+      "key": "badminton:baekhana+leesohee",
+      "category": "badminton",
+      "sub_category": "bwf_wd",
+      "league": "羽·女双",
+      "leagues": [
+        "羽·女双"
+      ],
+      "rank": 2,
+      "country": "韩国",
+      "name": "白荷娜 / 李昭希",
+      "en": "BAEK Ha Na / LEE So Hee",
+      "aliases": [
+        "BAEK Ha Na",
+        "Baek Hana",
+        "白荷娜",
+        "baekhana",
+        "LEE So Hee",
+        "Lee Sohee",
+        "李绍希",
+        "李昭希",
+        "leesohee",
+        "白李",
+        "白李组合",
+        "韩国"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1604897799/assets/players/thumbnail/56706.jpg"
+    },
+    {
+      "key": "badminton:mayumatsumoto+yukifukushima",
+      "category": "badminton",
+      "sub_category": "bwf_wd",
+      "league": "羽·女双",
+      "leagues": [
+        "羽·女双"
+      ],
+      "rank": 3,
+      "country": "日本",
+      "name": "福岛由纪 / 松本麻佑",
+      "en": "Yuki FUKUSHIMA / Mayu MATSUMOTO",
+      "aliases": [
+        "Yuki FUKUSHIMA",
+        "FUKUSHIMA Yuki",
+        "福岛由纪",
+        "yukifukushima",
+        "Mayu MATSUMOTO",
+        "MATSUMOTO Mayu",
+        "松本麻佑",
+        "mayumatsumoto",
+        "福松",
+        "日本"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1657872319/assets/players/thumbnail/71023.jpg"
+    },
+    {
+      "key": "badminton:pearlytan+thinaahmuralitharan",
+      "category": "badminton",
+      "sub_category": "bwf_wd",
+      "league": "羽·女双",
+      "leagues": [
+        "羽·女双"
+      ],
+      "rank": 4,
+      "country": "马来西亚",
+      "name": "陈康乐 / 蒂娜",
+      "en": "Pearly TAN / THINAAH Muralitharan",
+      "aliases": [
+        "Pearly TAN",
+        "TAN Pearly",
+        "陈康乐",
+        "pearlytan",
+        "THINAAH Muralitharan",
+        "Muralitharan THINAAH",
+        "THINAAH",
+        "穆拉利塔兰",
+        "蒂娜",
+        "thinaahmuralitharan",
+        "乐蒂",
+        "乐蒂组合",
+        "马来西亚"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1657779588/assets/players/thumbnail/85551.jpg"
+    },
+    {
+      "key": "badminton:kienakanishi+riniwanaga",
+      "category": "badminton",
+      "sub_category": "bwf_wd",
+      "league": "羽·女双",
+      "leagues": [
+        "羽·女双"
+      ],
+      "rank": 5,
+      "country": "日本",
+      "name": "岩永铃 / 中西贵映",
+      "en": "Rin IWANAGA / Kie NAKANISHI",
+      "aliases": [
+        "Rin IWANAGA",
+        "IWANAGA Rin",
+        "岩永铃",
+        "riniwanaga",
+        "Kie NAKANISHI",
+        "NAKANISHI Kie",
+        "中西贵映",
+        "kienakanishi",
+        "日本"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1636436056/assets/players/thumbnail/88135.jpg"
+    },
+    {
+      "key": "badminton:hsuyinhui+linjhihyun",
+      "category": "badminton",
+      "sub_category": "bwf_wd",
+      "league": "羽·女双",
+      "leagues": [
+        "羽·女双"
+      ],
+      "rank": 6,
+      "country": "中国台北",
+      "name": "许尹鏸 / 林芝昀",
+      "en": "HSU Yin-Hui / LIN Jhih Yun",
+      "aliases": [
+        "HSU Yin-Hui",
+        "HSU Yin Hui",
+        "许尹鏸",
+        "hsuyinhui",
+        "LIN Jhih Yun",
+        "Lin Jhihyun",
+        "林芝昀",
+        "linjhihyun",
+        "中国台北"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1690356124/assets/players/thumbnail/96973.jpg"
+    },
+    {
+      "key": "badminton:amalliacahayapratiwi+sitifadiasilvaramadhanti",
+      "category": "badminton",
+      "sub_category": "bwf_wd",
+      "league": "羽·女双",
+      "leagues": [
+        "羽·女双"
+      ],
+      "rank": 7,
+      "country": "印尼",
+      "name": "普拉蒂维 / 拉马丹蒂",
+      "en": "Amallia Cahaya PRATIWI / Siti Fadia Silva RAMADHANTI",
+      "aliases": [
+        "Amallia Cahaya PRATIWI",
+        "PRATIWI Amallia Cahaya",
+        "阿玛莉亚",
+        "普拉蒂维",
+        "amalliacahayapratiwi",
+        "Siti Fadia Silva RAMADHANTI",
+        "RAMADHANTI Siti Fadia Silva",
+        "法迪亚",
+        "拉玛丹蒂",
+        "拉马丹蒂",
+        "sitifadiasilvaramadhanti",
+        "印尼"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1604897780/assets/players/thumbnail/67761.jpg"
+    },
+    {
+      "key": "badminton:allessyarachelrose+febisetianingrum",
+      "category": "badminton",
+      "sub_category": "bwf_wd",
+      "league": "羽·女双",
+      "leagues": [
+        "羽·女双"
+      ],
+      "rank": 8,
+      "country": "印尼",
+      "name": "Rachel Allessya ROSE / Febi SETIANINGRUM",
+      "en": "Rachel Allessya ROSE / Febi SETIANINGRUM",
+      "aliases": [
+        "Rachel Allessya ROSE",
+        "rachelallessyarose",
+        "Febi SETIANINGRUM",
+        "febisetianingrum",
+        "印尼"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1667177307/assets/players/thumbnail/94567.png"
+    },
+    {
+      "key": "badminton:gabrielastoeva+stefanistoeva",
+      "category": "badminton",
+      "sub_category": "bwf_wd",
+      "league": "羽·女双",
+      "leagues": [
+        "羽·女双"
+      ],
+      "rank": 9,
+      "country": "保加利亚",
+      "name": "斯托伊娃姐妹 / Stefani STOEVA",
+      "en": "Gabriela STOEVA / Stefani STOEVA",
+      "aliases": [
+        "Gabriela STOEVA",
+        "STOEWA Gabriela",
+        "加布里埃拉·斯托伊娃",
+        "斯托伊娃姐妹",
+        "gabrielastoeva",
+        "Stefani STOEVA",
+        "stefanistoeva",
+        "保加利亚"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1604896208/assets/players/thumbnail/43840.jpg"
+    },
+    {
+      "key": "badminton:miyutakahashi+nakadesumire",
+      "category": "badminton",
+      "sub_category": "bwf_wd",
+      "league": "羽·女双",
+      "leagues": [
+        "羽·女双"
+      ],
+      "rank": 10,
+      "country": "日本",
+      "name": "Sumire NAKADE / Miyu TAKAHASHI",
+      "en": "Sumire NAKADE / Miyu TAKAHASHI",
+      "aliases": [
+        "Sumire NAKADE",
+        "sumirenakade",
+        "Miyu TAKAHASHI",
+        "miyutakahashi",
+        "日本"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1784077390/assets/players/thumbnail/19726.jpg"
+    },
+    {
+      "key": "badminton:dwipujifebrianakusuma+meilysapuspitasaritrias",
+      "category": "badminton",
+      "sub_category": "bwf_wd",
+      "league": "羽·女双",
+      "leagues": [
+        "羽·女双"
+      ],
+      "rank": 11,
+      "country": "印尼",
+      "name": "Febriana Dwipuji KUSUMA / Meilysa Trias PUSPITASARI",
+      "en": "Febriana Dwipuji KUSUMA / Meilysa Trias PUSPITASARI",
+      "aliases": [
+        "Febriana Dwipuji KUSUMA",
+        "febrianadwipujikusuma",
+        "Meilysa Trias PUSPITASARI",
+        "meilysatriaspuspitasari",
+        "印尼"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1604897782/assets/players/thumbnail/79664.jpg"
+    },
+    {
+      "key": "badminton:allisonleequynh+lamlauren",
+      "category": "badminton",
+      "sub_category": "bwf_wd",
+      "league": "羽·女双",
+      "leagues": [
+        "羽·女双"
+      ],
+      "rank": 12,
+      "country": "美国",
+      "name": "Lauren LAM / Allison Quynh LEE",
+      "en": "Lauren LAM / Allison Quynh LEE",
+      "aliases": [
+        "Lauren LAM",
+        "laurenlam",
+        "Allison Quynh LEE",
+        "allisonquynhlee",
+        "美国"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1675735492/assets/players/thumbnail/69091.jpg"
+    },
+    {
+      "key": "badminton:ruihirokami+sayakahobara",
+      "category": "badminton",
+      "sub_category": "bwf_wd",
+      "league": "羽·女双",
+      "leagues": [
+        "羽·女双"
+      ],
+      "rank": 13,
+      "country": "日本",
+      "name": "广上瑠依 / 保原彩夏",
+      "en": "Rui HIROKAMI / Sayaka HOBARA",
+      "aliases": [
+        "Rui HIROKAMI",
+        "HIROKAMI Rui",
+        "广上瑠依",
+        "ruihirokami",
+        "Sayaka HOBARA",
+        "HOBARA Sayaka",
+        "保原彩夏",
+        "sayakahobara",
+        "日本"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1658500458/assets/players/thumbnail/84159.jpg"
+    },
+    {
+      "key": "badminton:ayakosakuramoto+sayakahirota",
+      "category": "badminton",
+      "sub_category": "bwf_wd",
+      "league": "羽·女双",
+      "leagues": [
+        "羽·女双"
+      ],
+      "rank": 14,
+      "country": "日本",
+      "name": "广田彩花 / 樱本绚子",
+      "en": "Sayaka HIROTA / Ayako SAKURAMOTO",
+      "aliases": [
+        "Sayaka HIROTA",
+        "HIROTA Sayaka",
+        "广田彩花",
+        "sayakahirota",
+        "Ayako SAKURAMOTO",
+        "SAKURAMOTO Ayako",
+        "樱本绚子",
+        "ayakosakuramoto",
+        "日本"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1633938972/assets/players/thumbnail/94519.jpg"
+    },
+    {
+      "key": "badminton:baolijing+caozihan",
+      "category": "badminton",
+      "sub_category": "bwf_wd",
+      "league": "羽·女双",
+      "leagues": [
+        "羽·女双"
+      ],
+      "rank": 15,
+      "country": "中国",
+      "name": "鲍骊婧 / 曹梓涵",
+      "en": "BAO Li Jing / CAO Zi Han",
+      "aliases": [
+        "BAO Li Jing",
+        "Bao Lijing",
+        "鲍骊婧",
+        "baolijing",
+        "CAO Zi Han",
+        "Cao Zihan",
+        "曹梓涵",
+        "caozihan",
+        "中国"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1784016344/assets/players/thumbnail/62277.jpg"
+    },
+    {
+      "key": "badminton:hinatasuzuki+naoyamakita",
+      "category": "badminton",
+      "sub_category": "bwf_wd",
+      "league": "羽·女双",
+      "leagues": [
+        "羽·女双"
+      ],
+      "rank": 16,
+      "country": "日本",
+      "name": "Hinata SUZUKI / Nao YAMAKITA",
+      "en": "Hinata SUZUKI / Nao YAMAKITA",
+      "aliases": [
+        "Hinata SUZUKI",
+        "hinatasuzuki",
+        "Nao YAMAKITA",
+        "naoyamakita",
+        "日本"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1658731499/assets/players/thumbnail/76295.jpg"
+    },
+    {
+      "key": "badminton:hsiehpeishan+hungentzu",
+      "category": "badminton",
+      "sub_category": "bwf_wd",
+      "league": "羽·女双",
+      "leagues": [
+        "羽·女双"
+      ],
+      "rank": 17,
+      "country": "中国台北",
+      "name": "谢沛珊 / 洪恩慈",
+      "en": "HSIEH Pei Shan / HUNG En-Tzu",
+      "aliases": [
+        "HSIEH Pei Shan",
+        "Hsieh Peishan",
+        "谢沛珊",
+        "hsiehpeishan",
+        "HUNG En-Tzu",
+        "HUNG En Tzu",
+        "洪恩慈",
+        "hungentzu",
+        "中国台北"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1696987227/assets/players/thumbnail/95062.jpg"
+    },
+    {
+      "key": "badminton:hsuyaching+sungyuhsuan",
+      "category": "badminton",
+      "sub_category": "bwf_wd",
+      "league": "羽·女双",
+      "leagues": [
+        "羽·女双"
+      ],
+      "rank": 18,
+      "country": "中国台北",
+      "name": "许雅晴 / 宋祐媗",
+      "en": "HSU Ya Ching / SUNG Yu-Hsuan",
+      "aliases": [
+        "HSU Ya Ching",
+        "Hsu Yaching",
+        "许雅晴",
+        "hsuyaching",
+        "SUNG Yu-Hsuan",
+        "SUNG Yu Hsuan",
+        "宋祐媗",
+        "sungyuhsuan",
+        "中国台北"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1604897535/assets/players/thumbnail/74561.jpg"
+    },
+    {
+      "key": "badminton:yeungngating+yeungpuilam",
+      "category": "badminton",
+      "sub_category": "bwf_wd",
+      "league": "羽·女双",
+      "leagues": [
+        "羽·女双"
+      ],
+      "rank": 19,
+      "country": "中国香港",
+      "name": "杨雅婷 / 杨霈霖",
+      "en": "YEUNG Nga Ting / YEUNG Pui Lam",
+      "aliases": [
+        "YEUNG Nga Ting",
+        "Yeung Ngating",
+        "杨雅婷",
+        "yeungngating",
+        "YEUNG Pui Lam",
+        "Yeung Puilam",
+        "杨霈霖",
+        "yeungpuilam",
+        "中国香港"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1604895439/assets/players/thumbnail/68015.jpg"
+    },
+    {
+      "key": "badminton:gayatrigopichandpullela+jollytreesa",
+      "category": "badminton",
+      "sub_category": "bwf_wd",
+      "league": "羽·女双",
+      "leagues": [
+        "羽·女双"
+      ],
+      "rank": 20,
+      "country": "印度",
+      "name": "Treesa JOLLY / GAYATRI GOPICHAND PULLELA",
+      "en": "Treesa JOLLY / GAYATRI GOPICHAND PULLELA",
+      "aliases": [
+        "Treesa JOLLY",
+        "treesajolly",
+        "GAYATRI GOPICHAND PULLELA",
+        "gayatrigopichandpullela",
+        "印度"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1648717096/assets/players/thumbnail/71612.jpg"
+    },
+    {
+      "key": "badminton:liyijing+luoxumin",
+      "category": "badminton",
+      "sub_category": "bwf_wd",
+      "league": "羽·女双",
+      "leagues": [
+        "羽·女双"
+      ],
+      "rank": 21,
+      "country": "中国",
+      "name": "李怡婧 / 罗徐敏",
+      "en": "LI Yi Jing / LUO Xu Min",
+      "aliases": [
+        "LI Yi Jing",
+        "Li Yijing",
+        "李怡婧",
+        "liyijing",
+        "LUO Xu Min",
+        "Luo Xumin",
+        "罗徐敏",
+        "luoxumin",
+        "中国"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1604897785/assets/players/thumbnail/85540.jpg"
+    },
+    {
+      "key": "badminton:luoyi+wangtingge",
+      "category": "badminton",
+      "sub_category": "bwf_wd",
+      "league": "羽·女双",
+      "leagues": [
+        "羽·女双"
+      ],
+      "rank": 22,
+      "country": "中国",
+      "name": "罗意 / 王汀戈",
+      "en": "LUO Yi / WANG Ting Ge",
+      "aliases": [
+        "LUO Yi",
+        "罗意",
+        "luoyi",
+        "WANG Ting Ge",
+        "Wang Tingge",
+        "王汀戈",
+        "wangtingge",
+        "中国"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1784086070/assets/players/thumbnail/97313.jpg"
+    },
+    {
+      "key": "badminton:corbettfrancesca+gaijennie",
+      "category": "badminton",
+      "sub_category": "bwf_wd",
+      "league": "羽·女双",
+      "leagues": [
+        "羽·女双"
+      ],
+      "rank": 23,
+      "country": "美国",
+      "name": "Francesca CORBETT / Jennie GAI",
+      "en": "Francesca CORBETT / Jennie GAI",
+      "aliases": [
+        "Francesca CORBETT",
+        "francescacorbett",
+        "Jennie GAI",
+        "jenniegai",
+        "美国"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1675735711/assets/players/thumbnail/61882.jpg"
+    },
+    {
+      "key": "badminton:kimyujung+leeyulim",
+      "category": "badminton",
+      "sub_category": "bwf_wd",
+      "league": "羽·女双",
+      "leagues": [
+        "羽·女双"
+      ],
+      "rank": 24,
+      "country": "韩国",
+      "name": "金裕贞 / 李幽琳",
+      "en": "KIM Yu Jung / LEE Yu Lim",
+      "aliases": [
+        "KIM Yu Jung",
+        "Kim Yujung",
+        "金裕贞",
+        "kimyujung",
+        "LEE Yu Lim",
+        "Lee Yulim",
+        "李幽琳",
+        "leeyulim",
+        "韩国"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1784076763/assets/players/thumbnail/73838.jpg"
+    },
+    {
+      "key": "badminton:chihchunlin+chuyangyun",
+      "category": "badminton",
+      "sub_category": "bwf_wd",
+      "league": "羽·女双",
+      "leagues": [
+        "羽·女双"
+      ],
+      "rank": 25,
+      "country": "中国台北",
+      "name": "LIN Chih-Chun / YANG Chu Yun",
+      "en": "LIN Chih-Chun / YANG Chu Yun",
+      "aliases": [
+        "LIN Chih-Chun",
+        "linchihchun",
+        "YANG Chu Yun",
+        "yangchuyun",
+        "中国台北"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1784084839/assets/players/thumbnail/85808.jpg"
+    },
+    {
+      "key": "badminton:kahoosawa+maitanabe",
+      "category": "badminton",
+      "sub_category": "bwf_wd",
+      "league": "羽·女双",
+      "leagues": [
+        "羽·女双"
+      ],
+      "rank": 26,
+      "country": "日本",
+      "name": "Kaho OSAWA / Mai TANABE",
+      "en": "Kaho OSAWA / Mai TANABE",
+      "aliases": [
+        "Kaho OSAWA",
+        "kahoosawa",
+        "Mai TANABE",
+        "maitanabe",
+        "日本"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1604897787/assets/players/thumbnail/67816.jpg"
+    },
+    {
+      "key": "badminton:buhrovapolina+kantemyryevheniia",
+      "category": "badminton",
+      "sub_category": "bwf_wd",
+      "league": "羽·女双",
+      "leagues": [
+        "羽·女双"
+      ],
+      "rank": 27,
+      "country": "乌克兰",
+      "name": "Polina BUHROVA / Yevheniia KANTEMYR",
+      "en": "Polina BUHROVA / Yevheniia KANTEMYR",
+      "aliases": [
+        "Polina BUHROVA",
+        "polinabuhrova",
+        "Yevheniia KANTEMYR",
+        "yevheniiakantemyr",
+        "乌克兰"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1719896346/assets/players/thumbnail/96877.jpg"
+    },
+    {
+      "key": "badminton:hathaithipmijad+napapakorntungkasatan",
+      "category": "badminton",
+      "sub_category": "bwf_wd",
+      "league": "羽·女双",
+      "leagues": [
+        "羽·女双"
+      ],
+      "rank": 28,
+      "country": "泰国",
+      "name": "Hathaithip MIJAD / Napapakorn TUNGKASATAN",
+      "en": "Hathaithip MIJAD / Napapakorn TUNGKASATAN",
+      "aliases": [
+        "Hathaithip MIJAD",
+        "hathaithipmijad",
+        "Napapakorn TUNGKASATAN",
+        "napapakorntungkasatan",
+        "泰国"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1784085713/assets/players/thumbnail/76091.jpg"
+    },
+    {
+      "key": "badminton:carmenting+ongxinyee",
+      "category": "badminton",
+      "sub_category": "bwf_wd",
+      "league": "羽·女双",
+      "leagues": [
+        "羽·女双"
+      ],
+      "rank": 29,
+      "country": "马来西亚",
+      "name": "ONG Xin Yee / Carmen TING",
+      "en": "ONG Xin Yee / Carmen TING",
+      "aliases": [
+        "ONG Xin Yee",
+        "ongxinyee",
+        "Carmen TING",
+        "carmenting",
+        "马来西亚"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1784087077/assets/players/thumbnail/80386.jpg"
+    },
+    {
+      "key": "badminton:bengisuercetin+incinazlcan",
+      "category": "badminton",
+      "sub_category": "bwf_wd",
+      "league": "羽·女双",
+      "leagues": [
+        "羽·女双"
+      ],
+      "rank": 30,
+      "country": "土耳其",
+      "name": "Bengisu ERCETIN / Nazlıcan INCI",
+      "en": "Bengisu ERCETIN / Nazlıcan INCI",
+      "aliases": [
+        "Bengisu ERCETIN",
+        "bengisuercetin",
+        "Nazlıcan INCI",
+        "nazlcaninci",
+        "土耳其"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1604896034/assets/players/thumbnail/62426.jpg"
+    },
+    {
+      "key": "badminton:isyanameidasyahira+kwinnaranastinerinjani",
+      "category": "badminton",
+      "sub_category": "bwf_wd",
+      "league": "羽·女双",
+      "leagues": [
+        "羽·女双"
+      ],
+      "rank": 31,
+      "country": "印尼",
+      "name": "Isyana Syahira MEIDA / Rinjani Kwinnara NASTINE",
+      "en": "Isyana Syahira MEIDA / Rinjani Kwinnara NASTINE",
+      "aliases": [
+        "Isyana Syahira MEIDA",
+        "isyanasyahirameida",
+        "Rinjani Kwinnara NASTINE",
+        "rinjanikwinnaranastine",
+        "印尼"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1784085980/assets/players/thumbnail/80653.jpg"
+    },
+    {
+      "key": "badminton:lowyuzi+maisarahnoraqilah",
+      "category": "badminton",
+      "sub_category": "bwf_wd",
+      "league": "羽·女双",
+      "leagues": [
+        "羽·女双"
+      ],
+      "rank": 32,
+      "country": "马来西亚",
+      "name": "Zi Yu LOW / Noraqilah MAISARAH",
+      "en": "Zi Yu LOW / Noraqilah MAISARAH",
+      "aliases": [
+        "Zi Yu LOW",
+        "ziyulow",
+        "Noraqilah MAISARAH",
+        "noraqilahmaisarah",
+        "马来西亚"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1784079668/assets/players/thumbnail/23008.jpg"
+    },
+    {
+      "key": "badminton:luiloklok+tsanghiuyan",
+      "category": "badminton",
+      "sub_category": "bwf_wd",
+      "league": "羽·女双",
+      "leagues": [
+        "羽·女双"
+      ],
+      "rank": 33,
+      "country": "中国香港",
+      "name": "吕乐乐 / 曾晓昕",
+      "en": "LUI Lok Lok / TSANG Hiu Yan",
+      "aliases": [
+        "LUI Lok Lok",
+        "Lui Loklok",
+        "吕乐乐",
+        "luiloklok",
+        "TSANG Hiu Yan",
+        "Tsang Hiuyan",
+        "曾晓昕",
+        "tsanghiuyan",
+        "中国香港"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1784086479/assets/players/thumbnail/87893.jpg"
+    },
+    {
+      "key": "badminton:camillepognante+lambertmargot",
+      "category": "badminton",
+      "sub_category": "bwf_wd",
+      "league": "羽·女双",
+      "leagues": [
+        "羽·女双"
+      ],
+      "rank": 34,
+      "country": "法国",
+      "name": "Margot LAMBERT / Camille POGNANTE",
+      "en": "Margot LAMBERT / Camille POGNANTE",
+      "aliases": [
+        "Margot LAMBERT",
+        "margotlambert",
+        "Camille POGNANTE",
+        "camillepognante",
+        "法国"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1604896594/assets/players/thumbnail/99891.jpg"
+    },
+    {
+      "key": "badminton:changchinghui+chingtunyang",
+      "category": "badminton",
+      "sub_category": "bwf_wd",
+      "league": "羽·女双",
+      "leagues": [
+        "羽·女双"
+      ],
+      "rank": 35,
+      "country": "中国台北",
+      "name": "CHANG Ching Hui / YANG Ching Tun",
+      "en": "CHANG Ching Hui / YANG Ching Tun",
+      "aliases": [
+        "CHANG Ching Hui",
+        "changchinghui",
+        "YANG Ching Tun",
+        "yangchingtun",
+        "中国台北"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1604895520/assets/players/thumbnail/75270.jpg"
+    },
+    {
+      "key": "badminton:chiehjhengyu+hulingfang",
+      "category": "badminton",
+      "sub_category": "bwf_wd",
+      "league": "羽·女双",
+      "leagues": [
+        "羽·女双"
+      ],
+      "rank": 36,
+      "country": "中国台北",
+      "name": "胡绫芳 / JHENG Yu Chieh",
+      "en": "HU Ling Fang / JHENG Yu Chieh",
+      "aliases": [
+        "HU Ling Fang",
+        "Hu Lingfang",
+        "胡绫芳",
+        "hulingfang",
+        "JHENG Yu Chieh",
+        "jhengyuchieh",
+        "中国台北"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1657773544/assets/players/thumbnail/87176.jpg"
+    },
+    {
+      "key": "badminton:hiramotoririna+ishikawakokona",
+      "category": "badminton",
+      "sub_category": "bwf_wd",
+      "league": "羽·女双",
+      "leagues": [
+        "羽·女双"
+      ],
+      "rank": 37,
+      "country": "日本",
+      "name": "Ririna HIRAMOTO / Kokona ISHIKAWA",
+      "en": "Ririna HIRAMOTO / Kokona ISHIKAWA",
+      "aliases": [
+        "Ririna HIRAMOTO",
+        "ririnahiramoto",
+        "Kokona ISHIKAWA",
+        "kokonaishikawa",
+        "日本"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1696906548/assets/players/thumbnail/86778.jpg"
+    },
+    {
+      "key": "badminton:aimsaardbenyapa+aimsaardnuntakarn",
+      "category": "badminton",
+      "sub_category": "bwf_wd",
+      "league": "羽·女双",
+      "leagues": [
+        "羽·女双"
+      ],
+      "rank": 38,
+      "country": "泰国",
+      "name": "Benyapa AIMSAARD / Nuntakarn AIMSAARD",
+      "en": "Benyapa AIMSAARD / Nuntakarn AIMSAARD",
+      "aliases": [
+        "Benyapa AIMSAARD",
+        "benyapaaimsaard",
+        "Nuntakarn AIMSAARD",
+        "nuntakarnaimsaard",
+        "泰国"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1620708349/assets/players/thumbnail/80871.tif"
+    },
+    {
+      "key": "badminton:crystallai+dentjackie",
+      "category": "badminton",
+      "sub_category": "bwf_wd",
+      "league": "羽·女双",
+      "leagues": [
+        "羽·女双"
+      ],
+      "rank": 39,
+      "country": "加拿大",
+      "name": "Jackie DENT / Crystal LAI",
+      "en": "Jackie DENT / Crystal LAI",
+      "aliases": [
+        "Jackie DENT",
+        "jackiedent",
+        "Crystal LAI",
+        "crystallai",
+        "加拿大"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1784085462/assets/players/thumbnail/56934.jpg"
+    },
+    {
+      "key": "badminton:liaolixi+shenshiyao",
+      "category": "badminton",
+      "sub_category": "bwf_wd",
+      "league": "羽·女双",
+      "leagues": [
+        "羽·女双"
+      ],
+      "rank": 40,
+      "country": "中国",
+      "name": "廖立曦 / 沈诗瑶",
+      "en": "LIAO Li Xi / SHEN Shi Yao",
+      "aliases": [
+        "LIAO Li Xi",
+        "Liao Lixi",
+        "廖立曦",
+        "liaolixi",
+        "SHEN Shi Yao",
+        "Shen Shiyao",
+        "沈诗瑶",
+        "shenshiyao",
+        "中国"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/assets/players/thumbnail/profile_female.jpg"
+    },
+    {
+      "key": "badminton:kimhyejeong+kongheeyong",
+      "category": "badminton",
+      "sub_category": "bwf_wd",
+      "league": "羽·女双",
+      "leagues": [
+        "羽·女双"
+      ],
+      "rank": 41,
+      "country": "韩国",
+      "name": "金慧贞 / 孔熙容",
+      "en": "KIM Hye Jeong / KONG Hee Yong",
+      "aliases": [
+        "KIM Hye Jeong",
+        "Kim Hyejeong",
+        "金慧贞",
+        "kimhyejeong",
+        "KONG Hee Yong",
+        "Kong Heeyong",
+        "孔熙容",
+        "kongheeyong",
+        "韩国"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1657778970/assets/players/thumbnail/83419.jpg"
+    },
+    {
+      "key": "badminton:chenfanshutian+luoxumin",
+      "category": "badminton",
+      "sub_category": "bwf_wd",
+      "league": "羽·女双",
+      "leagues": [
+        "羽·女双"
+      ],
+      "rank": 42,
+      "country": "中国",
+      "name": "陈樊淑湉 / 罗徐敏",
+      "en": "CHEN Fan Shu Tian / LUO Xu Min",
+      "aliases": [
+        "CHEN Fan Shu Tian",
+        "Chen Fanshutian",
+        "陈樊淑湉",
+        "chenfanshutian",
+        "LUO Xu Min",
+        "Luo Xumin",
+        "罗徐敏",
+        "luoxumin",
+        "中国"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/assets/players/thumbnail/profile_female.jpg"
+    },
+    {
+      "key": "badminton:arisaigarashi+chiharushida",
+      "category": "badminton",
+      "sub_category": "bwf_wd",
+      "league": "羽·女双",
+      "leagues": [
+        "羽·女双"
+      ],
+      "rank": 43,
+      "country": "日本",
+      "name": "五十岚有纱 / 志田千阳",
+      "en": "Arisa IGARASHI / Chiharu SHIDA",
+      "aliases": [
+        "Arisa IGARASHI",
+        "IGARASHI Arisa",
+        "Arisa HIGASHINO",
+        "HIGASHINO Arisa",
+        "东野有纱",
+        "五十岚有纱",
+        "arisaigarashi",
+        "Chiharu SHIDA",
+        "SHIDA Chiharu",
+        "志田",
+        "志田千阳",
+        "chiharushida",
+        "志田东野",
+        "五十岚志田",
+        "日本"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1627952966/assets/players/thumbnail/79558.jpg"
+    },
+    {
+      "key": "badminton:kavipriyaselvam+simransinghi",
+      "category": "badminton",
+      "sub_category": "bwf_wd",
+      "league": "羽·女双",
+      "leagues": [
+        "羽·女双"
+      ],
+      "rank": 44,
+      "country": "印度",
+      "name": "Kavipriya SELVAM / Simran SINGHI",
+      "en": "Kavipriya SELVAM / Simran SINGHI",
+      "aliases": [
+        "Kavipriya SELVAM",
+        "kavipriyaselvam",
+        "Simran SINGHI",
+        "simransinghi",
+        "印度"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1784085256/assets/players/thumbnail/81727.jpg"
+    },
+    {
+      "key": "badminton:chenfeiyan+chingliangsun",
+      "category": "badminton",
+      "sub_category": "bwf_wd",
+      "league": "羽·女双",
+      "leagues": [
+        "羽·女双"
+      ],
+      "rank": 45,
+      "country": "中国台北",
+      "name": "Yan Fei CHEN / Liang Ching SUN",
+      "en": "Yan Fei CHEN / Liang Ching SUN",
+      "aliases": [
+        "Yan Fei CHEN",
+        "yanfeichen",
+        "Liang Ching SUN",
+        "liangchingsun",
+        "中国台北"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1786337923/assets/players/thumbnail/71848.jpg"
+    },
+    {
+      "key": "badminton:aiamvareesrisakulphattharin+janpengsarisa",
+      "category": "badminton",
+      "sub_category": "bwf_wd",
+      "league": "羽·女双",
+      "leagues": [
+        "羽·女双"
+      ],
+      "rank": 46,
+      "country": "泰国",
+      "name": "Phattharin AIAMVAREESRISAKUL / Sarisa JANPENG",
+      "en": "Phattharin AIAMVAREESRISAKUL / Sarisa JANPENG",
+      "aliases": [
+        "Phattharin AIAMVAREESRISAKUL",
+        "phattharinaiamvareesrisakul",
+        "Sarisa JANPENG",
+        "sarisajanpeng",
+        "泰国"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1784082793/assets/players/thumbnail/99375.jpg"
+    },
+    {
+      "key": "badminton:kathrinevang+mettewerge",
+      "category": "badminton",
+      "sub_category": "bwf_wd",
+      "league": "羽·女双",
+      "leagues": [
+        "羽·女双"
+      ],
+      "rank": 47,
+      "country": "丹麦",
+      "name": "Kathrine VANG / Mette WERGE",
+      "en": "Kathrine VANG / Mette WERGE",
+      "aliases": [
+        "Kathrine VANG",
+        "kathrinevang",
+        "Mette WERGE",
+        "mettewerge",
+        "丹麦"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1784082294/assets/players/thumbnail/61633.jpg"
+    },
+    {
+      "key": "badminton:abbygaelharris+estelleleeuwenvan",
+      "category": "badminton",
+      "sub_category": "bwf_wd",
+      "league": "羽·女双",
+      "leagues": [
+        "羽·女双"
+      ],
+      "rank": 48,
+      "country": "英格兰",
+      "name": "Abbygael HARRIS / Estelle VAN LEEUWEN",
+      "en": "Abbygael HARRIS / Estelle VAN LEEUWEN",
+      "aliases": [
+        "Abbygael HARRIS",
+        "abbygaelharris",
+        "Estelle VAN LEEUWEN",
+        "estellevanleeuwen",
+        "英格兰"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1604896479/assets/players/thumbnail/61095.jpg"
+    },
+    {
+      "key": "badminton:ciaratorrance+juliemacpherson",
+      "category": "badminton",
+      "sub_category": "bwf_wd",
+      "league": "羽·女双",
+      "leagues": [
+        "羽·女双"
+      ],
+      "rank": 49,
+      "country": "苏格兰",
+      "name": "Julie MACPHERSON / Ciara TORRANCE",
+      "en": "Julie MACPHERSON / Ciara TORRANCE",
+      "aliases": [
+        "Julie MACPHERSON",
+        "juliemacpherson",
+        "Ciara TORRANCE",
+        "ciaratorrance",
+        "苏格兰"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1634281746/assets/players/thumbnail/91715.jpg"
+    },
+    {
+      "key": "badminton:ashwinibhatk+gautamshikha",
+      "category": "badminton",
+      "sub_category": "bwf_wd",
+      "league": "羽·女双",
+      "leagues": [
+        "羽·女双"
+      ],
+      "rank": 50,
+      "country": "印度",
+      "name": "Ashwini BHAT K. / Shikha GAUTAM",
+      "en": "Ashwini BHAT K. / Shikha GAUTAM",
+      "aliases": [
+        "Ashwini BHAT K.",
+        "ashwinibhatk",
+        "Shikha GAUTAM",
+        "shikhagautam",
+        "印度"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1654675678/assets/players/thumbnail/97171.jpg"
+    },
+    {
+      "key": "badminton:chenqingchen+jiayifan",
+      "category": "badminton",
+      "sub_category": "bwf_wd",
+      "league": "羽·女双",
+      "leagues": [
+        "羽·女双"
+      ],
+      "rank": 99,
+      "country": "中国",
+      "name": "陈清晨 / 贾一凡",
+      "en": "CHEN Qing Chen / JIA Yi Fan",
+      "aliases": [
+        "CHEN Qing Chen",
+        "Chen Qingchen",
+        "陈清晨",
+        "chenqingchen",
+        "JIA Yi Fan",
+        "Jia Yifan",
+        "贾一凡",
+        "jiayifan",
+        "凡尘",
+        "凡尘组合",
+        "中国"
+      ],
+      "logo": ""
+    },
+    {
+      "key": "badminton:chiharushida+namimatsuyama",
+      "category": "badminton",
+      "sub_category": "bwf_wd",
+      "league": "羽·女双",
+      "leagues": [
+        "羽·女双"
+      ],
+      "rank": 99,
+      "country": "日本",
+      "name": "松山奈未 / 志田千阳",
+      "en": "Nami MATSUYAMA / Chiharu SHIDA",
+      "aliases": [
+        "Nami MATSUYAMA",
+        "MATSUYAMA Nami",
+        "松山奈未",
+        "namimatsuyama",
+        "Chiharu SHIDA",
+        "SHIDA Chiharu",
+        "志田",
+        "志田千阳",
+        "chiharushida",
+        "山羊",
+        "山羊组合",
+        "日本"
+      ],
+      "logo": ""
+    },
+    {
+      "key": "badminton:fengyanzhe+huangdongping",
+      "category": "badminton",
+      "sub_category": "bwf_xd",
+      "league": "羽·混双",
+      "leagues": [
+        "羽·混双"
+      ],
+      "rank": 1,
+      "country": "中国",
+      "name": "冯彦哲 / 黄东萍",
+      "en": "FENG Yan Zhe / HUANG Dong Ping",
+      "aliases": [
+        "FENG Yan Zhe",
+        "Feng Yanzhe",
+        "冯彦哲",
+        "fengyanzhe",
+        "HUANG Dong Ping",
+        "Huang Dongping",
+        "东萍",
+        "黄东萍",
+        "huangdongping",
+        "凤凰",
+        "凤凰组合",
+        "中国"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1697420441/assets/players/thumbnail/65267.jpg"
+    },
+    {
+      "key": "badminton:jiangzhenbang+weiyaxin",
+      "category": "badminton",
+      "sub_category": "bwf_xd",
+      "league": "羽·混双",
+      "leagues": [
+        "羽·混双"
+      ],
+      "rank": 2,
+      "country": "中国",
+      "name": "蒋振邦 / 魏雅欣",
+      "en": "JIANG Zhen Bang / WEI Ya Xin",
+      "aliases": [
+        "JIANG Zhen Bang",
+        "Jiang Zhenbang",
+        "蒋振邦",
+        "jiangzhenbang",
+        "WEI Ya Xin",
+        "Wei Yaxin",
+        "魏雅欣",
+        "weiyaxin",
+        "酱板鸭",
+        "丫邦",
+        "邦丫",
+        "中国"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1604897791/assets/players/thumbnail/63029.jpg"
+    },
+    {
+      "key": "badminton:delphinedelrue+thomgicquel",
+      "category": "badminton",
+      "sub_category": "bwf_xd",
+      "league": "羽·混双",
+      "leagues": [
+        "羽·混双"
+      ],
+      "rank": 3,
+      "country": "法国",
+      "name": "吉凯尔 / 德尔吕",
+      "en": "Thom GICQUEL / Delphine DELRUE",
+      "aliases": [
+        "Thom GICQUEL",
+        "GICQUEL Thom",
+        "汤姆·吉凯尔",
+        "吉奎尔",
+        "吉凯尔",
+        "thomgicquel",
+        "Delphine DELRUE",
+        "DELRUE Delphine",
+        "德尔鲁",
+        "德尔吕",
+        "delphinedelrue",
+        "法国"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1604895451/assets/players/thumbnail/68544.jpg"
+    },
+    {
+      "key": "badminton:alexandrabje+mathiaschristiansen",
+      "category": "badminton",
+      "sub_category": "bwf_xd",
+      "league": "羽·混双",
+      "leagues": [
+        "羽·混双"
+      ],
+      "rank": 4,
+      "country": "丹麦",
+      "name": "克里斯蒂安森 / 博尔",
+      "en": "Mathias CHRISTIANSEN / Alexandra BØJE",
+      "aliases": [
+        "Mathias CHRISTIANSEN",
+        "CHRISTIANSEN Mathias",
+        "马蒂亚斯",
+        "克里斯蒂安森",
+        "mathiaschristiansen",
+        "Alexandra BØJE",
+        "Alexandra BOJE",
+        "BOJE Alexandra",
+        "博耶",
+        "亚历山德拉·博尔",
+        "博尔",
+        "alexandrabje",
+        "丹麦"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1604896070/assets/players/thumbnail/99521.jpg"
+    },
+    {
+      "key": "badminton:chenfanghui+guoxinwa",
+      "category": "badminton",
+      "sub_category": "bwf_xd",
+      "league": "羽·混双",
+      "leagues": [
+        "羽·混双"
+      ],
+      "rank": 5,
+      "country": "中国",
+      "name": "郭新娃 / 陈芳卉",
+      "en": "GUO Xin Wa / CHEN Fang Hui",
+      "aliases": [
+        "GUO Xin Wa",
+        "Guo Xinwa",
+        "郭新娃",
+        "guoxinwa",
+        "CHEN Fang Hui",
+        "Chen Fanghui",
+        "陈芳卉",
+        "chenfanghui",
+        "中国"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1604896470/assets/players/thumbnail/81844.jpg"
+    },
+    {
+      "key": "badminton:dechapolpuavaranukroh+supissarapaewsampran",
+      "category": "badminton",
+      "sub_category": "bwf_xd",
+      "league": "羽·混双",
+      "leagues": [
+        "羽·混双"
+      ],
+      "rank": 6,
+      "country": "泰国",
+      "name": "德差波 / 苏皮萨拉",
+      "en": "Dechapol PUAVARANUKROH / Supissara PAEWSAMPRAN",
+      "aliases": [
+        "Dechapol PUAVARANUKROH",
+        "PUAVARANUKROH Dechapol",
+        "德查波",
+        "德差波尔",
+        "德差波",
+        "dechapolpuavaranukroh",
+        "Supissara PAEWSAMPRAN",
+        "PAEWSAMPRAN Supissara",
+        "素比莎拉",
+        "苏皮萨拉",
+        "supissarapaewsampran",
+        "泰国"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1636447436/assets/players/thumbnail/61731.jpg"
+    },
+    {
+      "key": "badminton:nicolegonzaleschan+yehongwei",
+      "category": "badminton",
+      "sub_category": "bwf_xd",
+      "league": "羽·混双",
+      "leagues": [
+        "羽·混双"
+      ],
+      "rank": 7,
+      "country": "中国台北",
+      "name": "叶宏蔚 / 詹又蓁",
+      "en": "YE Hong Wei / Nicole Gonzales CHAN",
+      "aliases": [
+        "YE Hong Wei",
+        "Ye Hongwei",
+        "叶宏蔚",
+        "yehongwei",
+        "Nicole Gonzales CHAN",
+        "CHAN Nicole Gonzales",
+        "詹又蓁",
+        "nicolegonzaleschan",
+        "中国台北"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1670203491/assets/players/thumbnail/81108.jpg"
+    },
+    {
+      "key": "badminton:chengxing+zhangchi",
+      "category": "badminton",
+      "sub_category": "bwf_xd",
+      "league": "羽·混双",
+      "leagues": [
+        "羽·混双"
+      ],
+      "rank": 8,
+      "country": "中国",
+      "name": "程星 / 张驰",
+      "en": "CHENG Xing / ZHANG Chi",
+      "aliases": [
+        "CHENG Xing",
+        "程星",
+        "chengxing",
+        "ZHANG Chi",
+        "张驰",
+        "zhangchi",
+        "星驰",
+        "星驰组合",
+        "中国"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1690356982/assets/players/thumbnail/58931.jpg"
+    },
+    {
+      "key": "badminton:mayataguchi+yutawatanabe",
+      "category": "badminton",
+      "sub_category": "bwf_xd",
+      "league": "羽·混双",
+      "leagues": [
+        "羽·混双"
+      ],
+      "rank": 9,
+      "country": "日本",
+      "name": "渡边勇大 / 田口真彩",
+      "en": "Yuta WATANABE / Maya TAGUCHI",
+      "aliases": [
+        "Yuta WATANABE",
+        "WATANABE Yuta",
+        "东渡",
+        "渡边勇大",
+        "yutawatanabe",
+        "Maya TAGUCHI",
+        "TAGUCHI Maya",
+        "田口真彩",
+        "mayataguchi",
+        "日本"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1627952995/assets/players/thumbnail/58240.jpg"
+    },
+    {
+      "key": "badminton:akirakoga+natsusaito",
+      "category": "badminton",
+      "sub_category": "bwf_xd",
+      "league": "羽·混双",
+      "leagues": [
+        "羽·混双"
+      ],
+      "rank": 10,
+      "country": "日本",
+      "name": "古贺辉 / 斋藤夏",
+      "en": "Akira KOGA / Natsu SAITO",
+      "aliases": [
+        "Akira KOGA",
+        "KOGA Akira",
+        "古贺辉",
+        "akirakoga",
+        "Natsu SAITO",
+        "SAITO Natsu",
+        "斋藤夏",
+        "natsusaito",
+        "日本"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1784099807/assets/players/thumbnail/88405.jpg"
+    },
+    {
+      "key": "badminton:amrisyahnawi+marwahnitaviolina",
+      "category": "badminton",
+      "sub_category": "bwf_xd",
+      "league": "羽·混双",
+      "leagues": [
+        "羽·混双"
+      ],
+      "rank": 11,
+      "country": "印尼",
+      "name": "Amri SYAHNAWI / Nita Violina MARWAH",
+      "en": "Amri SYAHNAWI / Nita Violina MARWAH",
+      "aliases": [
+        "Amri SYAHNAWI",
+        "amrisyahnawi",
+        "Nita Violina MARWAH",
+        "nitaviolinamarwah",
+        "印尼"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1604897653/assets/players/thumbnail/76281.jpg"
+    },
+    {
+      "key": "badminton:hulingfang+yangpohsuan",
+      "category": "badminton",
+      "sub_category": "bwf_xd",
+      "league": "羽·混双",
+      "leagues": [
+        "羽·混双"
+      ],
+      "rank": 12,
+      "country": "中国台北",
+      "name": "杨博轩 / 胡绫芳",
+      "en": "YANG Po-Hsuan / HU Ling Fang",
+      "aliases": [
+        "YANG Po-Hsuan",
+        "YANG Po Hsuan",
+        "杨博轩",
+        "yangpohsuan",
+        "HU Ling Fang",
+        "Hu Lingfang",
+        "胡绫芳",
+        "hulingfang",
+        "中国台北"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1657773412/assets/players/thumbnail/76275.jpg"
+    },
+    {
+      "key": "badminton:hoopangron+laipeijing",
+      "category": "badminton",
+      "sub_category": "bwf_xd",
+      "league": "羽·混双",
+      "leagues": [
+        "羽·混双"
+      ],
+      "rank": 13,
+      "country": "马来西亚",
+      "name": "许邦荣 / 赖沛君",
+      "en": "HOO Pang Ron / LAI Pei Jing",
+      "aliases": [
+        "HOO Pang Ron",
+        "Hoo Pangron",
+        "许邦荣",
+        "hoopangron",
+        "LAI Pei Jing",
+        "Lai Peijing",
+        "赖沛君",
+        "laipeijing",
+        "马来西亚"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1604897655/assets/players/thumbnail/72675.jpg"
+    },
+    {
+      "key": "badminton:gohsoonhuat+laishevonjemie",
+      "category": "badminton",
+      "sub_category": "bwf_xd",
+      "league": "羽·混双",
+      "leagues": [
+        "羽·混双"
+      ],
+      "rank": 14,
+      "country": "马来西亚",
+      "name": "吴埙阀 / 赖洁敏",
+      "en": "GOH Soon Huat / LAI Shevon Jemie",
+      "aliases": [
+        "GOH Soon Huat",
+        "Goh Soonhuat",
+        "吴埙阀",
+        "gohsoonhuat",
+        "LAI Shevon Jemie",
+        "Shevon Jemie LAI",
+        "赖洁敏",
+        "laishevonjemie",
+        "阀敏",
+        "夫妻档",
+        "马来西亚"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1604896123/assets/players/thumbnail/92593.jpg"
+    },
+    {
+      "key": "badminton:gaojiaxuan+wumengying",
+      "category": "badminton",
+      "sub_category": "bwf_xd",
+      "league": "羽·混双",
+      "leagues": [
+        "羽·混双"
+      ],
+      "rank": 15,
+      "country": "中国",
+      "name": "高家炫 / 吴梦莹",
+      "en": "GAO Jia Xuan / WU Meng Ying",
+      "aliases": [
+        "GAO Jia Xuan",
+        "Gao Jiaxuan",
+        "高家炫",
+        "gaojiaxuan",
+        "WU Meng Ying",
+        "Wu Mengying",
+        "吴梦莹",
+        "wumengying",
+        "中国"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1784097224/assets/players/thumbnail/57943.jpg"
+    },
+    {
+      "key": "badminton:tangchunman+tseyingsuet",
+      "category": "badminton",
+      "sub_category": "bwf_xd",
+      "league": "羽·混双",
+      "leagues": [
+        "羽·混双"
+      ],
+      "rank": 16,
+      "country": "中国香港",
+      "name": "邓俊文 / 谢影雪",
+      "en": "TANG Chun Man / TSE Ying Suet",
+      "aliases": [
+        "TANG Chun Man",
+        "Tang Chunman",
+        "邓俊文",
+        "tangchunman",
+        "TSE Ying Suet",
+        "Tse Yingsuet",
+        "谢影雪",
+        "tseyingsuet",
+        "邓谢",
+        "邓谢组合",
+        "中国香港"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1658733477/assets/players/thumbnail/77689.jpg"
+    },
+    {
+      "key": "badminton:liqian+zhuyijun",
+      "category": "badminton",
+      "sub_category": "bwf_xd",
+      "league": "羽·混双",
+      "leagues": [
+        "羽·混双"
+      ],
+      "rank": 17,
+      "country": "中国",
+      "name": "朱一珺 / 李茜",
+      "en": "ZHU Yi Jun / LI Qian",
+      "aliases": [
+        "ZHU Yi Jun",
+        "Zhu Yijun",
+        "朱一珺",
+        "zhuyijun",
+        "LI Qian",
+        "李茜",
+        "liqian",
+        "中国"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1667175488/assets/players/thumbnail/82167.png"
+    },
+    {
+      "key": "badminton:sayakahobara+yuichishimogami",
+      "category": "badminton",
+      "sub_category": "bwf_xd",
+      "league": "羽·混双",
+      "leagues": [
+        "羽·混双"
+      ],
+      "rank": 18,
+      "country": "日本",
+      "name": "霜上雄一 / 保原彩夏",
+      "en": "Yuichi SHIMOGAMI / Sayaka HOBARA",
+      "aliases": [
+        "Yuichi SHIMOGAMI",
+        "SHIMOGAMI Yuichi",
+        "霜上雄一",
+        "yuichishimogami",
+        "Sayaka HOBARA",
+        "HOBARA Sayaka",
+        "保原彩夏",
+        "sayakahobara",
+        "日本"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/assets/players/thumbnail/profile_male.jpg"
+    },
+    {
+      "key": "badminton:gaijennie+presleysmith",
+      "category": "badminton",
+      "sub_category": "bwf_xd",
+      "league": "羽·混双",
+      "leagues": [
+        "羽·混双"
+      ],
+      "rank": 19,
+      "country": "美国",
+      "name": "Presley SMITH / Jennie GAI",
+      "en": "Presley SMITH / Jennie GAI",
+      "aliases": [
+        "Presley SMITH",
+        "presleysmith",
+        "Jennie GAI",
+        "jenniegai",
+        "美国"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1696986069/assets/players/thumbnail/63739.jpg"
+    },
+    {
+      "key": "badminton:pakkaponteeraratsakul+sapsireetaerattanachai",
+      "category": "badminton",
+      "sub_category": "bwf_xd",
+      "league": "羽·混双",
+      "leagues": [
+        "羽·混双"
+      ],
+      "rank": 20,
+      "country": "泰国",
+      "name": "帕克卡波 / 沙西丽",
+      "en": "Pakkapon TEERARATSAKUL / Sapsiree TAERATTANACHAI",
+      "aliases": [
+        "Pakkapon TEERARATSAKUL",
+        "TEERARATSAKUL Pakkapon",
+        "帕卡蓬",
+        "帕克卡波",
+        "pakkaponteeraratsakul",
+        "Sapsiree TAERATTANACHAI",
+        "TAERATTANACHAI Sapsiree",
+        "萨普斯莉",
+        "莎西丽",
+        "沙西丽",
+        "sapsireetaerattanachai",
+        "泰国"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1796686240/assets/players/thumbnail/65674.jpg"
+    },
+    {
+      "key": "badminton:hsuyinhui+liukuangheng",
+      "category": "badminton",
+      "sub_category": "bwf_xd",
+      "league": "羽·混双",
+      "leagues": [
+        "羽·混双"
+      ],
+      "rank": 21,
+      "country": "中国台北",
+      "name": "刘广珩 / 许尹鏸",
+      "en": "LIU Kuang Heng / HSU Yin-Hui",
+      "aliases": [
+        "LIU Kuang Heng",
+        "Liu Kuangheng",
+        "刘广珩",
+        "liukuangheng",
+        "HSU Yin-Hui",
+        "HSU Yin Hui",
+        "许尹鏸",
+        "hsuyinhui",
+        "中国台北"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1791956677/assets/players/thumbnail/59609.jpg"
+    },
+    {
+      "key": "badminton:janghajeong+kimjaehyeon",
+      "category": "badminton",
+      "sub_category": "bwf_xd",
+      "league": "羽·混双",
+      "leagues": [
+        "羽·混双"
+      ],
+      "rank": 22,
+      "country": "韩国",
+      "name": "金载贤 / 张河静",
+      "en": "KIM Jae Hyeon / JANG Ha Jeong",
+      "aliases": [
+        "KIM Jae Hyeon",
+        "Kim Jaehyeon",
+        "金载贤",
+        "kimjaehyeon",
+        "JANG Ha Jeong",
+        "Jang Hajeong",
+        "张河静",
+        "janghajeong",
+        "韩国"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1784098171/assets/players/thumbnail/80293.jpg"
+    },
+    {
+      "key": "badminton:crastotanisha+dhruvkapila",
+      "category": "badminton",
+      "sub_category": "bwf_xd",
+      "league": "羽·混双",
+      "leagues": [
+        "羽·混双"
+      ],
+      "rank": 23,
+      "country": "印度",
+      "name": "DHRUV KAPILA / Tanisha CRASTO",
+      "en": "DHRUV KAPILA / Tanisha CRASTO",
+      "aliases": [
+        "DHRUV KAPILA",
+        "dhruvkapila",
+        "Tanisha CRASTO",
+        "tanishacrasto",
+        "印度"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1604895867/assets/players/thumbnail/57372.jpg"
+    },
+    {
+      "key": "badminton:chanyinchak+ngtszyau",
+      "category": "badminton",
+      "sub_category": "bwf_xd",
+      "league": "羽·混双",
+      "leagues": [
+        "羽·混双"
+      ],
+      "rank": 24,
+      "country": "中国香港",
+      "name": "陈延泽 / 吴芷柔",
+      "en": "CHAN Yin Chak / NG Tsz Yau",
+      "aliases": [
+        "CHAN Yin Chak",
+        "Chan Yinchak",
+        "陈延泽",
+        "chanyinchak",
+        "NG Tsz Yau",
+        "Ng Tszyau",
+        "吴芷柔",
+        "ngtszyau",
+        "中国香港"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1693968011/assets/players/thumbnail/57924.jpg"
+    },
+    {
+      "key": "badminton:callumhemming+estelleleeuwenvan",
+      "category": "badminton",
+      "sub_category": "bwf_xd",
+      "league": "羽·混双",
+      "leagues": [
+        "羽·混双"
+      ],
+      "rank": 25,
+      "country": "英格兰",
+      "name": "Callum HEMMING / Estelle VAN LEEUWEN",
+      "en": "Callum HEMMING / Estelle VAN LEEUWEN",
+      "aliases": [
+        "Callum HEMMING",
+        "callumhemming",
+        "Estelle VAN LEEUWEN",
+        "estellevanleeuwen",
+        "英格兰"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1604897764/assets/players/thumbnail/86756.jpg"
+    },
+    {
+      "key": "badminton:marvinseidel+nguyenphuongthuc",
+      "category": "badminton",
+      "sub_category": "bwf_xd",
+      "league": "羽·混双",
+      "leagues": [
+        "羽·混双"
+      ],
+      "rank": 26,
+      "country": "德国",
+      "name": "Marvin SEIDEL / Thuc Phuong NGUYEN",
+      "en": "Marvin SEIDEL / Thuc Phuong NGUYEN",
+      "aliases": [
+        "Marvin SEIDEL",
+        "marvinseidel",
+        "Thuc Phuong NGUYEN",
+        "thucphuongnguyen",
+        "德国"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1636522316/assets/players/thumbnail/64909.jpg"
+    },
+    {
+      "key": "badminton:chiahsinlee+guanwuxun",
+      "category": "badminton",
+      "sub_category": "bwf_xd",
+      "league": "羽·混双",
+      "leagues": [
+        "羽·混双"
+      ],
+      "rank": 27,
+      "country": "中国台北",
+      "name": "WU Guan Xun / LEE Chia Hsin",
+      "en": "WU Guan Xun / LEE Chia Hsin",
+      "aliases": [
+        "WU Guan Xun",
+        "wuguanxun",
+        "LEE Chia Hsin",
+        "leechiahsin",
+        "中国台北"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/assets/players/thumbnail/profile_male.jpg"
+    },
+    {
+      "key": "badminton:jhenichasudjaipraparat+oupthongruttanapak",
+      "category": "badminton",
+      "sub_category": "bwf_xd",
+      "league": "羽·混双",
+      "leagues": [
+        "羽·混双"
+      ],
+      "rank": 28,
+      "country": "泰国",
+      "name": "Ruttanapak OUPTHONG / Jhenicha SUDJAIPRAPARAT",
+      "en": "Ruttanapak OUPTHONG / Jhenicha SUDJAIPRAPARAT",
+      "aliases": [
+        "Ruttanapak OUPTHONG",
+        "ruttanapakoupthong",
+        "Jhenicha SUDJAIPRAPARAT",
+        "jhenichasudjaipraparat",
+        "泰国"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1604895803/assets/players/thumbnail/75904.jpg"
+    },
+    {
+      "key": "badminton:chuyangyun+hsuanwuyi",
+      "category": "badminton",
+      "sub_category": "bwf_xd",
+      "league": "羽·混双",
+      "leagues": [
+        "羽·混双"
+      ],
+      "rank": 29,
+      "country": "中国台北",
+      "name": "WU Hsuan-Yi / YANG Chu Yun",
+      "en": "WU Hsuan-Yi / YANG Chu Yun",
+      "aliases": [
+        "WU Hsuan-Yi",
+        "wuhsuanyi",
+        "YANG Chu Yun",
+        "yangchuyun",
+        "中国台北"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1784098251/assets/players/thumbnail/97737.jpg"
+    },
+    {
+      "key": "badminton:chentangjie+toheewei",
+      "category": "badminton",
+      "sub_category": "bwf_xd",
+      "league": "羽·混双",
+      "leagues": [
+        "羽·混双"
+      ],
+      "rank": 30,
+      "country": "马来西亚",
+      "name": "陈堂杰 / 杜颐沩",
+      "en": "CHEN Tang Jie / TOH Ee Wei",
+      "aliases": [
+        "CHEN Tang Jie",
+        "Chen Tangjie",
+        "陈堂杰",
+        "chentangjie",
+        "TOH Ee Wei",
+        "Toh Eewei",
+        "杜依蔚",
+        "杜颐沩",
+        "toheewei",
+        "杰蔚",
+        "杰蔚组合",
+        "马来西亚"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1604896192/assets/players/thumbnail/91090.jpg"
+    },
+    {
+      "key": "badminton:garciaruben+luciarodriguez",
+      "category": "badminton",
+      "sub_category": "bwf_xd",
+      "league": "羽·混双",
+      "leagues": [
+        "羽·混双"
+      ],
+      "rank": 31,
+      "country": "西班牙",
+      "name": "Ruben GARCIA / Lucia RODRIGUEZ",
+      "en": "Ruben GARCIA / Lucia RODRIGUEZ",
+      "aliases": [
+        "Ruben GARCIA",
+        "rubengarcia",
+        "Lucia RODRIGUEZ",
+        "luciarodriguez",
+        "西班牙"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1783993972/assets/players/thumbnail/94156.jpg"
+    },
+    {
+      "key": "badminton:alexanderdunn+juliemacpherson",
+      "category": "badminton",
+      "sub_category": "bwf_xd",
+      "league": "羽·混双",
+      "leagues": [
+        "羽·混双"
+      ],
+      "rank": 32,
+      "country": "苏格兰",
+      "name": "Alexander DUNN / Julie MACPHERSON",
+      "en": "Alexander DUNN / Julie MACPHERSON",
+      "aliases": [
+        "Alexander DUNN",
+        "alexanderdunn",
+        "Julie MACPHERSON",
+        "juliemacpherson",
+        "苏格兰"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1604895434/assets/players/thumbnail/67922.jpg"
+    },
+    {
+      "key": "badminton:chengsuyin+jimmywong",
+      "category": "badminton",
+      "sub_category": "bwf_xd",
+      "league": "羽·混双",
+      "leagues": [
+        "羽·混双"
+      ],
+      "rank": 33,
+      "country": "马来西亚",
+      "name": "Jimmy WONG / CHENG Su Yin",
+      "en": "Jimmy WONG / CHENG Su Yin",
+      "aliases": [
+        "Jimmy WONG",
+        "jimmywong",
+        "CHENG Su Yin",
+        "chengsuyin",
+        "马来西亚"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1784099005/assets/players/thumbnail/84340.jpg"
+    },
+    {
+      "key": "badminton:gobivannee+hernweeyee",
+      "category": "badminton",
+      "sub_category": "bwf_xd",
+      "league": "羽·混双",
+      "leagues": [
+        "羽·混双"
+      ],
+      "rank": 34,
+      "country": "马来西亚",
+      "name": "WEE Yee Hern / Vannee GOBI",
+      "en": "WEE Yee Hern / Vannee GOBI",
+      "aliases": [
+        "WEE Yee Hern",
+        "weeyeehern",
+        "Vannee GOBI",
+        "vanneegobi",
+        "马来西亚"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1797399492/assets/players/thumbnail/99413.jpg"
+    },
+    {
+      "key": "badminton:julienmaio+leapalermo",
+      "category": "badminton",
+      "sub_category": "bwf_xd",
+      "league": "羽·混双",
+      "leagues": [
+        "羽·混双"
+      ],
+      "rank": 35,
+      "country": "法国",
+      "name": "Julien MAIO / Lea PALERMO",
+      "en": "Julien MAIO / Lea PALERMO",
+      "aliases": [
+        "Julien MAIO",
+        "julienmaio",
+        "Lea PALERMO",
+        "leapalermo",
+        "法国"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1604895508/assets/players/thumbnail/73323.jpg"
+    },
+    {
+      "key": "badminton:albertafelishanathanielpasaribu+hidayatullahjafar",
+      "category": "badminton",
+      "sub_category": "bwf_xd",
+      "league": "羽·混双",
+      "leagues": [
+        "羽·混双"
+      ],
+      "rank": 36,
+      "country": "印尼",
+      "name": "Jafar HIDAYATULLAH / Felisha Alberta Nathaniel PASARIBU",
+      "en": "Jafar HIDAYATULLAH / Felisha Alberta Nathaniel PASARIBU",
+      "aliases": [
+        "Jafar HIDAYATULLAH",
+        "jafarhidayatullah",
+        "Felisha Alberta Nathaniel PASARIBU",
+        "felishaalbertanathanielpasaribu",
+        "印尼"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1784100143/assets/players/thumbnail/65854.jpg"
+    },
+    {
+      "key": "badminton:davisilva+limasania",
+      "category": "badminton",
+      "sub_category": "bwf_xd",
+      "league": "羽·混双",
+      "leagues": [
+        "羽·混双"
+      ],
+      "rank": 37,
+      "country": "巴西",
+      "name": "Davi SILVA / Sania LIMA",
+      "en": "Davi SILVA / Sania LIMA",
+      "aliases": [
+        "Davi SILVA",
+        "davisilva",
+        "Sania LIMA",
+        "sanialima",
+        "巴西"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1690181440/assets/players/thumbnail/78948.jpg"
+    },
+    {
+      "key": "badminton:chenyizhi+corbettfrancesca",
+      "category": "badminton",
+      "sub_category": "bwf_xd",
+      "league": "羽·混双",
+      "leagues": [
+        "羽·混双"
+      ],
+      "rank": 38,
+      "country": "美国",
+      "name": "CHEN ZHI YI / Francesca CORBETT",
+      "en": "CHEN ZHI YI / Francesca CORBETT",
+      "aliases": [
+        "CHEN ZHI YI",
+        "chenzhiyi",
+        "Francesca CORBETT",
+        "francescacorbett",
+        "美国"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1720495043/assets/players/thumbnail/62618.jpg"
+    },
+    {
+      "key": "badminton:dhruvrawat+kmaneesha",
+      "category": "badminton",
+      "sub_category": "bwf_xd",
+      "league": "羽·混双",
+      "leagues": [
+        "羽·混双"
+      ],
+      "rank": 39,
+      "country": "印度",
+      "name": "Dhruv RAWAT / MANEESHA K",
+      "en": "Dhruv RAWAT / MANEESHA K",
+      "aliases": [
+        "Dhruv RAWAT",
+        "dhruvrawat",
+        "MANEESHA K",
+        "maneeshak",
+        "印度"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/assets/players/thumbnail/profile_male.jpg"
+    },
+    {
+      "key": "badminton:jonessamuel+lizzietolman",
+      "category": "badminton",
+      "sub_category": "bwf_xd",
+      "league": "羽·混双",
+      "leagues": [
+        "羽·混双"
+      ],
+      "rank": 40,
+      "country": "英格兰",
+      "name": "Samuel JONES / Lizzie TOLMAN",
+      "en": "Samuel JONES / Lizzie TOLMAN",
+      "aliases": [
+        "Samuel JONES",
+        "samueljones",
+        "Lizzie TOLMAN",
+        "lizzietolman",
+        "英格兰"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1784010035/assets/players/thumbnail/63421.jpg"
+    },
+    {
+      "key": "badminton:chiewlimsien+citienwong",
+      "category": "badminton",
+      "sub_category": "bwf_xd",
+      "league": "羽·混双",
+      "leagues": [
+        "羽·混双"
+      ],
+      "rank": 41,
+      "country": "马来西亚",
+      "name": "WONG Tien Ci / LIM Chiew Sien",
+      "en": "WONG Tien Ci / LIM Chiew Sien",
+      "aliases": [
+        "WONG Tien Ci",
+        "wongtienci",
+        "LIM Chiew Sien",
+        "limchiewsien",
+        "马来西亚"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1658498863/assets/players/thumbnail/71294.jpg"
+    },
+    {
+      "key": "badminton:adnanmaulana+cahyaindahjamilsari",
+      "category": "badminton",
+      "sub_category": "bwf_xd",
+      "league": "羽·混双",
+      "leagues": [
+        "羽·混双"
+      ],
+      "rank": 42,
+      "country": "印尼",
+      "name": "Adnan MAULANA / Indah Cahya Sari JAMIL",
+      "en": "Adnan MAULANA / Indah Cahya Sari JAMIL",
+      "aliases": [
+        "Adnan MAULANA",
+        "adnanmaulana",
+        "Indah Cahya Sari JAMIL",
+        "indahcahyasarijamil",
+        "印尼"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1604895891/assets/players/thumbnail/63571.jpg"
+    },
+    {
+      "key": "badminton:koldingkristoffer+mettewerge",
+      "category": "badminton",
+      "sub_category": "bwf_xd",
+      "league": "羽·混双",
+      "leagues": [
+        "羽·混双"
+      ],
+      "rank": 43,
+      "country": "丹麦",
+      "name": "Kristoffer KOLDING / Mette WERGE",
+      "en": "Kristoffer KOLDING / Mette WERGE",
+      "aliases": [
+        "Kristoffer KOLDING",
+        "kristofferkolding",
+        "Mette WERGE",
+        "mettewerge",
+        "丹麦"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1784097696/assets/players/thumbnail/68337.jpg"
+    },
+    {
+      "key": "badminton:huangkexin+lihongyi",
+      "category": "badminton",
+      "sub_category": "bwf_xd",
+      "league": "羽·混双",
+      "leagues": [
+        "羽·混双"
+      ],
+      "rank": 44,
+      "country": "中国",
+      "name": "李泓毅 / 黄可欣",
+      "en": "LI Hong Yi / HUANG Ke Xin",
+      "aliases": [
+        "LI Hong Yi",
+        "Li Hongyi",
+        "李泓毅",
+        "lihongyi",
+        "HUANG Ke Xin",
+        "Huang Kexin",
+        "黄可欣",
+        "huangkexin",
+        "中国"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/assets/players/thumbnail/profile_male.jpg"
+    },
+    {
+      "key": "badminton:gadderuthvikashivani+kapoorrohan",
+      "category": "badminton",
+      "sub_category": "bwf_xd",
+      "league": "羽·混双",
+      "leagues": [
+        "羽·混双"
+      ],
+      "rank": 45,
+      "country": "印度",
+      "name": "Rohan KAPOOR / GADDE Ruthvika Shivani",
+      "en": "Rohan KAPOOR / GADDE Ruthvika Shivani",
+      "aliases": [
+        "Rohan KAPOOR",
+        "rohankapoor",
+        "GADDE Ruthvika Shivani",
+        "gadderuthvikashivani",
+        "印度"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1690357182/assets/players/thumbnail/60980.jpg"
+    },
+    {
+      "key": "badminton:jomkohsupak+jongsathapornparnornnicha",
+      "category": "badminton",
+      "sub_category": "bwf_xd",
+      "league": "羽·混双",
+      "leagues": [
+        "羽·混双"
+      ],
+      "rank": 46,
+      "country": "泰国",
+      "name": "Supak JOMKOH / Ornnicha JONGSATHAPORNPARN",
+      "en": "Supak JOMKOH / Ornnicha JONGSATHAPORNPARN",
+      "aliases": [
+        "Supak JOMKOH",
+        "supakjomkoh",
+        "Ornnicha JONGSATHAPORNPARN",
+        "ornnichajongsathapornparn",
+        "泰国"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1721631017/assets/players/thumbnail/73936.jpg"
+    },
+    {
+      "key": "badminton:maxixiang+qinhuizhi",
+      "category": "badminton",
+      "sub_category": "bwf_xd",
+      "league": "羽·混双",
+      "leagues": [
+        "羽·混双"
+      ],
+      "rank": 47,
+      "country": "中国",
+      "name": "马曦翔 / 秦慧芷",
+      "en": "MA Xi Xiang / QIN Hui Zhi",
+      "aliases": [
+        "MA Xi Xiang",
+        "Ma Xixiang",
+        "马曦翔",
+        "maxixiang",
+        "QIN Hui Zhi",
+        "Qin Huizhi",
+        "秦慧芷",
+        "qinhuizhi",
+        "中国"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/assets/players/thumbnail/profile_male.jpg"
+    },
+    {
+      "key": "badminton:chenchengkuan+hsuyinhui",
+      "category": "badminton",
+      "sub_category": "bwf_xd",
+      "league": "羽·混双",
+      "leagues": [
+        "羽·混双"
+      ],
+      "rank": 48,
+      "country": "中国台北",
+      "name": "CHEN Cheng Kuan / 许尹鏸",
+      "en": "CHEN Cheng Kuan / HSU Yin-Hui",
+      "aliases": [
+        "CHEN Cheng Kuan",
+        "chenchengkuan",
+        "HSU Yin-Hui",
+        "HSU Yin Hui",
+        "许尹鏸",
+        "hsuyinhui",
+        "中国台北"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/assets/players/thumbnail/profile_male.jpg"
+    },
+    {
+      "key": "badminton:jeppesby+rjkjrsofie",
+      "category": "badminton",
+      "sub_category": "bwf_xd",
+      "league": "羽·混双",
+      "leagues": [
+        "羽·混双"
+      ],
+      "rank": 49,
+      "country": "丹麦",
+      "name": "Jeppe SØBY / Sofie RØJKJÆR",
+      "en": "Jeppe SØBY / Sofie RØJKJÆR",
+      "aliases": [
+        "Jeppe SØBY",
+        "jeppesby",
+        "Sofie RØJKJÆR",
+        "sofierjkjr",
+        "丹麦"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/assets/players/thumbnail/profile_male.jpg"
+    },
+    {
+      "key": "badminton:buschchristine+madsvestergaard",
+      "category": "badminton",
+      "sub_category": "bwf_xd",
+      "league": "羽·混双",
+      "leagues": [
+        "羽·混双"
+      ],
+      "rank": 50,
+      "country": "丹麦",
+      "name": "Mads VESTERGAARD / Christine BUSCH",
+      "en": "Mads VESTERGAARD / Christine BUSCH",
+      "aliases": [
+        "Mads VESTERGAARD",
+        "madsvestergaard",
+        "Christine BUSCH",
+        "christinebusch",
+        "丹麦"
+      ],
+      "logo": "https://img.bwfbadminton.com/image/upload/v1724635601/assets/players/thumbnail/60507.jpg"
+    },
+    {
+      "key": "badminton:huangyaqiong+zhengsiwei",
+      "category": "badminton",
+      "sub_category": "bwf_xd",
+      "league": "羽·混双",
+      "leagues": [
+        "羽·混双"
+      ],
+      "rank": 99,
+      "country": "中国",
+      "name": "郑思维 / 黄雅琼",
+      "en": "ZHENG Si Wei / HUANG Ya Qiong",
+      "aliases": [
+        "ZHENG Si Wei",
+        "Zheng Siwei",
+        "郑思维",
+        "zhengsiwei",
+        "HUANG Ya Qiong",
+        "Huang Yaqiong",
+        "黄雅琼",
+        "huangyaqiong",
+        "中国"
+      ],
       "logo": ""
     }
   ],

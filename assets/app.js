@@ -127,7 +127,10 @@
 
   function normalizeSearchText(str) {
     return String(str ?? "")
+      .normalize("NFKD")
+      .replace(/[\u0300-\u036f]/g, "")
       .toLowerCase()
+      .replace(/[·•\-_.]+/g, " ")
       .replace(/\s+/g, " ")
       .trim();
   }
@@ -248,7 +251,7 @@
 
   function getMatchTeamKey(match, side) {
     if (!match || match.is_tournament_preview) return "";
-    if (match.category !== "football" && match.category !== "cs2") return "";
+    if (match.category !== "football" && match.category !== "cs2" && match.category !== "badminton") return "";
     const team = match[side];
     if (!team) return "";
     if (team.key) return team.key;
@@ -256,9 +259,26 @@
       .trim()
       .replace(/\s+/g, " ")
       .toLowerCase();
-    if (!cleaned || cleaned === "tbd" || cleaned === "待定") return "";
+    if (!cleaned || cleaned === "tbd" || cleaned === "待定" || cleaned === "具体对阵待开赛公布") return "";
     if (match.category === "cs2" && CS2_TEAM_CANONICAL_MAP[cleaned]) {
       cleaned = CS2_TEAM_CANONICAL_MAP[cleaned];
+    }
+    if (match.category === "badminton") {
+      const parts = cleaned
+        .split(/\s*\/\s*/)
+        .map((p) =>
+          p
+            .normalize("NFKD")
+            .replace(/[\u0300-\u036f]/g, "")
+            .replace(/[^a-z0-9\u4e00-\u9fff]+/g, " ")
+            .trim()
+            .split(/\s+/)
+            .sort()
+            .join("")
+        )
+        .filter(Boolean)
+        .sort();
+      return parts.length ? `badminton:${parts.join("+")}` : "";
     }
     return `${match.category}:${cleaned}`;
   }
@@ -287,6 +307,8 @@
           sub_category: t.sub_category || "",
           league: t.league || "",
           leagues: Array.isArray(t.leagues) && t.leagues.length ? [...t.leagues] : t.league ? [t.league] : [],
+          rank: typeof t.rank === "number" ? t.rank : null,
+          country: t.country || "",
           name: t.name || t.en || "",
           en: t.en || t.name || "",
           aliases: Array.isArray(t.aliases) ? [...t.aliases] : [],
@@ -298,6 +320,10 @@
         const existing = map.get(t.key);
         if (!existing.logo && t.logo) existing.logo = t.logo;
         if (t.league && !existing.leagues.includes(t.league)) existing.leagues.push(t.league);
+        if (typeof t.rank === "number" && (existing.rank === null || t.rank < existing.rank)) {
+          existing.rank = t.rank;
+        }
+        if (!existing.country && t.country) existing.country = t.country;
       }
     };
 
@@ -305,9 +331,10 @@
       rawTeams.forEach(addOrMerge);
     }
 
-    // 兜底：若比赛中有未出现在 teams 目录中的球队（例如旧缓存），自动补全
+    // 兜底：若比赛中有未出现在 teams 目录中的球队/选手（例如旧缓存），自动补全
     for (const m of matches) {
-      if (m.category !== "football" && m.category !== "cs2") continue;
+      if (m.category !== "football" && m.category !== "cs2" && m.category !== "badminton") continue;
+      if (m.is_tournament_preview) continue;
       for (const side of ["home", "away"]) {
         const key = getMatchTeamKey(m, side);
         if (!key || map.has(key)) continue;
@@ -346,6 +373,7 @@
     const q = normalizeSearchText(rawQuery);
     if (!q) return 1;
     const qNoSpace = q.replace(/\s+/g, "");
+    const qTokens = q.split(/\s+/).filter(Boolean);
     const candidates = [
       team.name,
       team.en,
@@ -360,9 +388,13 @@
       if (c === q || cNoSpace === qNoSpace) best = Math.max(best, 100);
       else if (c.startsWith(q) || cNoSpace.startsWith(qNoSpace)) best = Math.max(best, 80);
       else if (c.includes(q) || cNoSpace.includes(qNoSpace)) best = Math.max(best, 60);
+      else if (qTokens.length >= 2 && qTokens.every((tk) => c.includes(tk))) {
+        // 兼容姓名颠倒或双打拆词搜索（如 "yuqi shi" 匹配 "shi yu qi"）
+        best = Math.max(best, 65);
+      }
     }
     if (best === 0) {
-      const leagueText = normalizeSearchText([team.league, ...(team.leagues || [])].join(" "));
+      const leagueText = normalizeSearchText([team.league, team.country, ...(team.leagues || [])].join(" "));
       if (leagueText.includes(q)) best = 25;
     }
     return best;
@@ -497,8 +529,9 @@
   function teamIconHtml(team) {
     if (!team?.logo) return teamBadgeHtml(team, false);
     const fallback = teamBadgeHtml(team, true);
+    const isAvatar = team.category === "badminton" || /\/players\/thumbnail\//.test(team.logo);
     return (
-      `<span class="team-logo-wrap">` +
+      `<span class="team-logo-wrap${isAvatar ? " is-avatar" : ""}">` +
       `<img class="team-logo" src="${escapeHtml(team.logo)}" alt="" loading="lazy" referrerpolicy="no-referrer" ` +
       `onerror="this.parentElement.style.display='none';this.parentElement.nextElementSibling.style.display='inline-flex';" />` +
       `</span>${fallback}`
@@ -553,6 +586,10 @@
     closeTeamPopover();
     if (defaultLeague) {
       state.teamModalLeague = defaultLeague;
+    } else if (state.category === "badminton") {
+      state.teamModalLeague = "bwf_ms";
+    } else if (state.category === "cs2") {
+      state.teamModalLeague = "cs2";
     } else if (state.footballSub !== "all") {
       state.teamModalLeague = state.footballSub;
     } else {
@@ -575,7 +612,7 @@
   function renderTeamModal() {
     const nowMs = Date.now();
     const q = state.teamModalSearch.trim();
-    els.teamModalFollowedCount.textContent = `已关注 ${state.followedTeams.size} 支`;
+    els.teamModalFollowedCount.textContent = `已关注 ${state.followedTeams.size} 项`;
 
     let list = state.teams.filter((t) => {
       if (state.teamModalLeague === "followed") {
@@ -599,7 +636,10 @@
           if (b.score !== a.score) return b.score - a.score;
           const aF = state.followedTeams.has(a.team.key) ? 1 : 0;
           const bF = state.followedTeams.has(b.team.key) ? 1 : 0;
-          return bF - aF;
+          if (bF !== aF) return bF - aF;
+          const aR = typeof a.team.rank === "number" ? a.team.rank : 999;
+          const bR = typeof b.team.rank === "number" ? b.team.rank : 999;
+          return aR - bR;
         })
         .map((x) => x.team);
     }
@@ -609,8 +649,8 @@
         state.teamModalLeague === "followed" && !q && state.followedTeams.size === 0;
       els.teamModalGrid.innerHTML = `
         <div class="empty-state" style="grid-column:1/-1;padding:28px 12px;">
-          <p>${emptyFollowList ? "你还没有关注任何球队" : "没有找到匹配的球队"}</p>
-          <p style="margin-top:6px;font-size:0.78rem;">试试输入球队中文名、英文名或简称（如 皇马、巴萨、枪手、拜仁、国米、大巴黎）</p>
+          <p>${emptyFollowList ? "你还没有关注任何球队或选手" : "没有找到匹配的球队或选手"}</p>
+          <p style="margin-top:6px;font-size:0.78rem;">试试输入中文名、英文名、绰号或音译（如 皇马、石宇奇、安洗莹、安赛龙、梁王、小蜜蜂）</p>
         </div>
       `;
       return;
@@ -621,7 +661,10 @@
         const isFollowing = state.followedTeams.has(t.key);
         const upcomingCount = getUpcomingMatchCountForTeam(t.key, nowMs);
         const leagueLabel = (t.leagues || []).join(" / ") || t.league;
-        const subText = `${leagueLabel}${upcomingCount > 0 ? ` · 近期 ${upcomingCount} 场` : ""}`;
+        const rankBadge = t.category === "badminton" && typeof t.rank === "number" && t.rank <= 50 ? ` #${t.rank}` : "";
+        const countryPart = t.category === "badminton" && t.country ? ` · ${t.country}` : "";
+        const upcomingPart = upcomingCount > 0 ? ` · 近期 ${upcomingCount} 场` : "";
+        const subText = `${leagueLabel}${rankBadge}${countryPart}${upcomingPart}`;
         return `
           <div class="team-picker-card ${isFollowing ? "following" : ""}">
             <div class="team-picker-info" data-select-team="${escapeHtml(t.key)}" title="点击查看 ${escapeHtml(t.name)} 的全部赛程">
@@ -802,8 +845,8 @@
     els.followedTeamsToggle.classList.toggle("expanded", state.followedTeamsExpanded);
     els.followedTeamsToggle.setAttribute("aria-expanded", state.followedTeamsExpanded ? "true" : "false");
     els.followedToggleText.textContent = state.followedTeamsExpanded
-      ? `⭐ 已关注 ${keys.length} 支 · 点击收起`
-      : `⭐ 已关注 ${keys.length} 支 · 点击展开`;
+      ? `⭐ 已关注 ${keys.length} 项 · 点击收起`
+      : `⭐ 已关注 ${keys.length} 项 · 点击展开`;
 
     els.followedTeamsList.classList.toggle("hidden", !state.followedTeamsExpanded);
 
@@ -898,7 +941,7 @@
       .join("");
 
     els.searchTeamSuggestions.innerHTML = `
-      <span class="suggestion-label">匹配球队：</span>
+      <span class="suggestion-label">匹配球队/选手：</span>
       ${pillsHtml}
     `;
     els.searchTeamSuggestions.classList.remove("hidden");
@@ -1246,7 +1289,7 @@
                   <span class="sport-tag ${escapeHtml(m.category)}">${catLabel}</span>
                   <span class="league-name">${escapeHtml(m.league)}</span>
                   ${m.round ? `<span class="round-tag">${escapeHtml(m.round)}</span>` : ""}
-                  ${isTeamFollowedMatch ? `<span class="followed-match-badge">⭐ 关注球队</span>` : ""}
+                  ${isTeamFollowedMatch ? `<span class="followed-match-badge">${m.category === "badminton" ? "⭐ 关注选手" : "⭐ 关注球队"}</span>` : ""}
                   ${m.highlight ? `<span class="highlight-star" title="焦点赛事">★ 焦点</span>` : ""}
                 </div>
                 ${matchupHtml}
