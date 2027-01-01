@@ -1,13 +1,13 @@
 {
-  "updated_at_utc": "2027-01-01T19:19:25Z",
-  "updated_at_bjt": "2027-01-02 03:19:25",
+  "updated_at_utc": "2027-01-01T20:18:29Z",
+  "updated_at_bjt": "2027-01-02 04:18:29",
   "timezone": "Asia/Shanghai (UTC+8)",
   "counts": {
-    "total": 249,
-    "football": 236,
+    "total": 243,
+    "football": 230,
     "badminton": 7,
     "cs2": 6,
-    "live": 0,
+    "live": 1,
     "teams": 442,
     "finished": 40
   },
@@ -10453,383 +10453,6 @@
   ],
   "matches": [
     {
-      "id": "fb-epl-2026-175",
-      "category": "football",
-      "sub_category": "epl",
-      "league": "英超",
-      "round": "第 18 轮",
-      "title": "富勒姆 vs 阿森纳",
-      "home": {
-        "key": "football:富勒姆",
-        "name": "富勒姆",
-        "en": "Fulham",
-        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Fulham%20FC.png"
-      },
-      "away": {
-        "key": "football:阿森纳",
-        "name": "阿森纳",
-        "en": "Arsenal",
-        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/history/2021-22/England%20-%20Premier%20League/Arsenal.png"
-      },
-      "venue": "Craven Cottage",
-      "status": "finished",
-      "score": "1 - 2",
-      "highlight": true,
-      "tags": [
-        "英超",
-        "枪手",
-        "兵工厂"
-      ],
-      "watch_links": [
-        {
-          "label": "咪咕视频（英超）",
-          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
-        },
-        {
-          "label": "爱奇艺体育",
-          "url": "https://sports.iqiyi.com/search?key=%E5%AF%8C%E5%8B%92%E5%A7%86%20%E9%98%BF%E6%A3%AE%E7%BA%B3"
-        }
-      ],
-      "review_links": [
-        {
-          "label": "虎扑赛后热议",
-          "url": "https://bbs.hupu.com/search?q=%E5%AF%8C%E5%8B%92%E5%A7%86%20%E9%98%BF%E6%A3%AE%E7%BA%B3"
-        },
-        {
-          "label": "B站赛后评论",
-          "url": "https://search.bilibili.com/all?keyword=%E5%AF%8C%E5%8B%92%E5%A7%86%20%E9%98%BF%E6%A3%AE%E7%BA%B3"
-        }
-      ],
-      "source": "FixtureDownload",
-      "start_time_utc": "2026-12-30T19:30:00Z",
-      "start_time_bjt": "2026-12-31 03:30",
-      "date_bjt": "2026-12-31",
-      "time_bjt": "03:30"
-    },
-    {
-      "id": "fb-epl-2026-178",
-      "category": "football",
-      "sub_category": "epl",
-      "league": "英超",
-      "round": "第 18 轮",
-      "title": "曼联 vs 桑德兰",
-      "home": {
-        "key": "football:曼联",
-        "name": "曼联",
-        "en": "Man Utd",
-        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Manchester%20United.png"
-      },
-      "away": {
-        "key": "football:桑德兰",
-        "name": "桑德兰",
-        "en": "Sunderland",
-        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Sunderland%20AFC.png"
-      },
-      "venue": "Old Trafford",
-      "status": "finished",
-      "score": "2 - 0",
-      "highlight": true,
-      "tags": [
-        "英超",
-        "红魔",
-        "曼彻斯特联"
-      ],
-      "watch_links": [
-        {
-          "label": "咪咕视频（英超）",
-          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
-        },
-        {
-          "label": "爱奇艺体育",
-          "url": "https://sports.iqiyi.com/search?key=%E6%9B%BC%E8%81%94%20%E6%A1%91%E5%BE%B7%E5%85%B0"
-        }
-      ],
-      "review_links": [
-        {
-          "label": "虎扑赛后热议",
-          "url": "https://bbs.hupu.com/search?q=%E6%9B%BC%E8%81%94%20%E6%A1%91%E5%BE%B7%E5%85%B0"
-        },
-        {
-          "label": "B站赛后评论",
-          "url": "https://search.bilibili.com/all?keyword=%E6%9B%BC%E8%81%94%20%E6%A1%91%E5%BE%B7%E5%85%B0"
-        }
-      ],
-      "source": "FixtureDownload",
-      "start_time_utc": "2026-12-30T19:30:00Z",
-      "start_time_bjt": "2026-12-31 03:30",
-      "date_bjt": "2026-12-31",
-      "time_bjt": "03:30"
-    },
-    {
-      "id": "fb-epl-2026-173",
-      "category": "football",
-      "sub_category": "epl",
-      "league": "英超",
-      "round": "第 18 轮",
-      "title": "水晶宫 vs 伯恩茅斯",
-      "home": {
-        "key": "football:水晶宫",
-        "name": "水晶宫",
-        "en": "Crystal Palace",
-        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Crystal%20Palace.png"
-      },
-      "away": {
-        "key": "football:伯恩茅斯",
-        "name": "伯恩茅斯",
-        "en": "Bournemouth",
-        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/AFC%20Bournemouth.png"
-      },
-      "venue": "Selhurst Park",
-      "status": "finished",
-      "score": "0 - 2",
-      "highlight": false,
-      "tags": [
-        "英超"
-      ],
-      "watch_links": [
-        {
-          "label": "咪咕视频（英超）",
-          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
-        },
-        {
-          "label": "爱奇艺体育",
-          "url": "https://sports.iqiyi.com/search?key=%E6%B0%B4%E6%99%B6%E5%AE%AB%20%E4%BC%AF%E6%81%A9%E8%8C%85%E6%96%AF"
-        }
-      ],
-      "review_links": [
-        {
-          "label": "虎扑赛后热议",
-          "url": "https://bbs.hupu.com/search?q=%E6%B0%B4%E6%99%B6%E5%AE%AB%20%E4%BC%AF%E6%81%A9%E8%8C%85%E6%96%AF"
-        },
-        {
-          "label": "B站赛后评论",
-          "url": "https://search.bilibili.com/all?keyword=%E6%B0%B4%E6%99%B6%E5%AE%AB%20%E4%BC%AF%E6%81%A9%E8%8C%85%E6%96%AF"
-        }
-      ],
-      "source": "FixtureDownload",
-      "start_time_utc": "2026-12-30T19:30:00Z",
-      "start_time_bjt": "2026-12-31 03:30",
-      "date_bjt": "2026-12-31",
-      "time_bjt": "03:30"
-    },
-    {
-      "id": "fb-epl-2026-179",
-      "category": "football",
-      "sub_category": "epl",
-      "league": "英超",
-      "round": "第 18 轮",
-      "title": "纽卡斯尔联 vs 诺丁汉森林",
-      "home": {
-        "key": "football:纽卡斯尔联",
-        "name": "纽卡斯尔联",
-        "en": "Newcastle",
-        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Newcastle%20United.png"
-      },
-      "away": {
-        "key": "football:诺丁汉森林",
-        "name": "诺丁汉森林",
-        "en": "Nott'm Forest",
-        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Nottingham%20Forest.png"
-      },
-      "venue": "St. James' Park",
-      "status": "finished",
-      "score": "2 - 2",
-      "highlight": false,
-      "tags": [
-        "英超",
-        "喜鹊",
-        "纽卡",
-        "森林"
-      ],
-      "watch_links": [
-        {
-          "label": "咪咕视频（英超）",
-          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
-        },
-        {
-          "label": "爱奇艺体育",
-          "url": "https://sports.iqiyi.com/search?key=%E7%BA%BD%E5%8D%A1%E6%96%AF%E5%B0%94%E8%81%94%20%E8%AF%BA%E4%B8%81%E6%B1%89%E6%A3%AE%E6%9E%97"
-        }
-      ],
-      "review_links": [
-        {
-          "label": "虎扑赛后热议",
-          "url": "https://bbs.hupu.com/search?q=%E7%BA%BD%E5%8D%A1%E6%96%AF%E5%B0%94%E8%81%94%20%E8%AF%BA%E4%B8%81%E6%B1%89%E6%A3%AE%E6%9E%97"
-        },
-        {
-          "label": "B站赛后评论",
-          "url": "https://search.bilibili.com/all?keyword=%E7%BA%BD%E5%8D%A1%E6%96%AF%E5%B0%94%E8%81%94%20%E8%AF%BA%E4%B8%81%E6%B1%89%E6%A3%AE%E6%9E%97"
-        }
-      ],
-      "source": "FixtureDownload",
-      "start_time_utc": "2026-12-30T19:30:00Z",
-      "start_time_bjt": "2026-12-31 03:30",
-      "date_bjt": "2026-12-31",
-      "time_bjt": "03:30"
-    },
-    {
-      "id": "fb-epl-2026-172",
-      "category": "football",
-      "sub_category": "epl",
-      "league": "英超",
-      "round": "第 18 轮",
-      "title": "考文垂 vs 布伦特福德",
-      "home": {
-        "key": "football:考文垂",
-        "name": "考文垂",
-        "en": "Coventry",
-        "logo": "https://crests.football-data.org/1076.png"
-      },
-      "away": {
-        "key": "football:布伦特福德",
-        "name": "布伦特福德",
-        "en": "Brentford",
-        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Brentford%20FC.png"
-      },
-      "venue": "Coventry Building Society Arena",
-      "status": "finished",
-      "score": "1 - 3",
-      "highlight": false,
-      "tags": [
-        "英超"
-      ],
-      "watch_links": [
-        {
-          "label": "咪咕视频（英超）",
-          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
-        },
-        {
-          "label": "爱奇艺体育",
-          "url": "https://sports.iqiyi.com/search?key=%E8%80%83%E6%96%87%E5%9E%82%20%E5%B8%83%E4%BC%A6%E7%89%B9%E7%A6%8F%E5%BE%B7"
-        }
-      ],
-      "review_links": [
-        {
-          "label": "虎扑赛后热议",
-          "url": "https://bbs.hupu.com/search?q=%E8%80%83%E6%96%87%E5%9E%82%20%E5%B8%83%E4%BC%A6%E7%89%B9%E7%A6%8F%E5%BE%B7"
-        },
-        {
-          "label": "B站赛后评论",
-          "url": "https://search.bilibili.com/all?keyword=%E8%80%83%E6%96%87%E5%9E%82%20%E5%B8%83%E4%BC%A6%E7%89%B9%E7%A6%8F%E5%BE%B7"
-        }
-      ],
-      "source": "FixtureDownload",
-      "start_time_utc": "2026-12-30T19:30:00Z",
-      "start_time_bjt": "2026-12-31 03:30",
-      "date_bjt": "2026-12-31",
-      "time_bjt": "03:30"
-    },
-    {
-      "id": "fb-epl-2026-177",
-      "category": "football",
-      "sub_category": "epl",
-      "league": "英超",
-      "round": "第 18 轮",
-      "title": "伊普斯维奇 vs 切尔西",
-      "home": {
-        "key": "football:伊普斯维奇",
-        "name": "伊普斯维奇",
-        "en": "Ipswich",
-        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/history/2024-25/England%20-%20Premier%20League/Ipswich%20Town.png"
-      },
-      "away": {
-        "key": "football:切尔西",
-        "name": "切尔西",
-        "en": "Chelsea",
-        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/history/2021-22/England%20-%20Premier%20League/Chelsea.png"
-      },
-      "venue": "Portman Road",
-      "status": "finished",
-      "score": "0 - 4",
-      "highlight": true,
-      "tags": [
-        "英超",
-        "蓝军",
-        "车子"
-      ],
-      "watch_links": [
-        {
-          "label": "咪咕视频（英超）",
-          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
-        },
-        {
-          "label": "爱奇艺体育",
-          "url": "https://sports.iqiyi.com/search?key=%E4%BC%8A%E6%99%AE%E6%96%AF%E7%BB%B4%E5%A5%87%20%E5%88%87%E5%B0%94%E8%A5%BF"
-        }
-      ],
-      "review_links": [
-        {
-          "label": "虎扑赛后热议",
-          "url": "https://bbs.hupu.com/search?q=%E4%BC%8A%E6%99%AE%E6%96%AF%E7%BB%B4%E5%A5%87%20%E5%88%87%E5%B0%94%E8%A5%BF"
-        },
-        {
-          "label": "B站赛后评论",
-          "url": "https://search.bilibili.com/all?keyword=%E4%BC%8A%E6%99%AE%E6%96%AF%E7%BB%B4%E5%A5%87%20%E5%88%87%E5%B0%94%E8%A5%BF"
-        }
-      ],
-      "source": "FixtureDownload",
-      "start_time_utc": "2026-12-30T20:15:00Z",
-      "start_time_bjt": "2026-12-31 04:15",
-      "date_bjt": "2026-12-31",
-      "time_bjt": "04:15"
-    },
-    {
-      "id": "fb-epl-2026-171",
-      "category": "football",
-      "sub_category": "epl",
-      "league": "英超",
-      "round": "第 18 轮",
-      "title": "阿斯顿维拉 vs 利物浦",
-      "home": {
-        "key": "football:阿斯顿维拉",
-        "name": "阿斯顿维拉",
-        "en": "Aston Villa",
-        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Aston%20Villa.png"
-      },
-      "away": {
-        "key": "football:利物浦",
-        "name": "利物浦",
-        "en": "Liverpool",
-        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Liverpool%20FC.png"
-      },
-      "venue": "Villa Park",
-      "status": "finished",
-      "score": "2 - 5",
-      "highlight": true,
-      "tags": [
-        "英超",
-        "维拉",
-        "AVL",
-        "红军",
-        "利村"
-      ],
-      "watch_links": [
-        {
-          "label": "咪咕视频（英超）",
-          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
-        },
-        {
-          "label": "爱奇艺体育",
-          "url": "https://sports.iqiyi.com/search?key=%E9%98%BF%E6%96%AF%E9%A1%BF%E7%BB%B4%E6%8B%89%20%E5%88%A9%E7%89%A9%E6%B5%A6"
-        }
-      ],
-      "review_links": [
-        {
-          "label": "虎扑赛后热议",
-          "url": "https://bbs.hupu.com/search?q=%E9%98%BF%E6%96%AF%E9%A1%BF%E7%BB%B4%E6%8B%89%20%E5%88%A9%E7%89%A9%E6%B5%A6"
-        },
-        {
-          "label": "B站赛后评论",
-          "url": "https://search.bilibili.com/all?keyword=%E9%98%BF%E6%96%AF%E9%A1%BF%E7%BB%B4%E6%8B%89%20%E5%88%A9%E7%89%A9%E6%B5%A6"
-        }
-      ],
-      "source": "FixtureDownload",
-      "start_time_utc": "2026-12-30T20:15:00Z",
-      "start_time_bjt": "2026-12-31 04:15",
-      "date_bjt": "2026-12-31",
-      "time_bjt": "04:15"
-    },
-    {
       "id": "fb-epl-2026-186",
       "category": "football",
       "sub_category": "epl",
@@ -10849,7 +10472,7 @@
         "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Everton%20FC.png"
       },
       "venue": "Elland Road",
-      "status": "upcoming",
+      "status": "live",
       "score": null,
       "highlight": false,
       "tags": [
@@ -23700,6 +23323,58 @@
       "start_time_bjt": "2027-01-28 04:00",
       "date_bjt": "2027-01-28",
       "time_bjt": "04:00"
+    },
+    {
+      "id": "fb-ligue1-2026-155",
+      "category": "football",
+      "sub_category": "ligue1",
+      "league": "法甲",
+      "round": "第 18 轮",
+      "title": "布雷斯特 vs 斯特拉斯堡",
+      "home": {
+        "key": "football:布雷斯特",
+        "name": "布雷斯特",
+        "en": "Stade Brestois 29",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/France%20-%20Ligue%201/Stade%20Brestois%2029.png"
+      },
+      "away": {
+        "key": "football:斯特拉斯堡",
+        "name": "斯特拉斯堡",
+        "en": "RC Strasbourg Alsace",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/France%20-%20Ligue%201/RC%20Strasbourg%20Alsace.png"
+      },
+      "venue": "Stade Francis-Le Blé",
+      "status": "upcoming",
+      "score": null,
+      "highlight": false,
+      "tags": [
+        "法甲"
+      ],
+      "watch_links": [
+        {
+          "label": "咪咕视频（法甲）",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "爱奇艺体育",
+          "url": "https://sports.iqiyi.com/search?key=%E5%B8%83%E9%9B%B7%E6%96%AF%E7%89%B9%20%E6%96%AF%E7%89%B9%E6%8B%89%E6%96%AF%E5%A0%A1"
+        }
+      ],
+      "review_links": [
+        {
+          "label": "虎扑赛后热议",
+          "url": "https://bbs.hupu.com/search?q=%E5%B8%83%E9%9B%B7%E6%96%AF%E7%89%B9%20%E6%96%AF%E7%89%B9%E6%8B%89%E6%96%AF%E5%A0%A1"
+        },
+        {
+          "label": "B站赛后评论",
+          "url": "https://search.bilibili.com/all?keyword=%E5%B8%83%E9%9B%B7%E6%96%AF%E7%89%B9%20%E6%96%AF%E7%89%B9%E6%8B%89%E6%96%AF%E5%A0%A1"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2027-01-29T19:45:00Z",
+      "start_time_bjt": "2027-01-30 03:45",
+      "date_bjt": "2027-01-30",
+      "time_bjt": "03:45"
     },
     {
       "id": "bwf-tmt-5947",
