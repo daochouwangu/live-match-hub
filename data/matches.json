@@ -1,13 +1,13 @@
 {
-  "updated_at_utc": "2027-01-01T21:18:57Z",
-  "updated_at_bjt": "2027-01-02 05:18:57",
+  "updated_at_utc": "2027-01-01T22:18:52Z",
+  "updated_at_bjt": "2027-01-02 06:18:52",
   "timezone": "Asia/Shanghai (UTC+8)",
   "counts": {
     "total": 243,
     "football": 230,
     "badminton": 7,
     "cs2": 6,
-    "live": 1,
+    "live": 0,
     "teams": 442,
     "finished": 40
   },
@@ -10472,7 +10472,7 @@
         "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Everton%20FC.png"
       },
       "venue": "Elland Road",
-      "status": "live",
+      "status": "finished",
       "score": null,
       "highlight": false,
       "tags": [
