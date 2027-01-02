@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2027-01-02T10:18:51Z",
-  "updated_at_bjt": "2027-01-02 18:18:51",
+  "updated_at_utc": "2027-01-02T11:18:58Z",
+  "updated_at_bjt": "2027-01-02 19:18:58",
   "timezone": "Asia/Shanghai (UTC+8)",
   "counts": {
     "total": 243,
@@ -10528,7 +10528,7 @@
       },
       "venue": "线上/线下赛",
       "status": "live",
-      "score": "0 - 0",
+      "score": "1 - 0",
       "highlight": true,
       "tier": "B",
       "tags": [
