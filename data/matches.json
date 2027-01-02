@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2027-01-02T08:20:28Z",
-  "updated_at_bjt": "2027-01-02 16:20:28",
+  "updated_at_utc": "2027-01-02T09:18:48Z",
+  "updated_at_bjt": "2027-01-02 17:18:48",
   "timezone": "Asia/Shanghai (UTC+8)",
   "counts": {
     "total": 243,
@@ -10573,10 +10573,10 @@
         }
       ],
       "source": "BO3.gg",
-      "start_time_utc": "2027-01-02T09:00:00Z",
-      "start_time_bjt": "2027-01-02 17:00",
+      "start_time_utc": "2027-01-02T10:00:00Z",
+      "start_time_bjt": "2027-01-02 18:00",
       "date_bjt": "2027-01-02",
-      "time_bjt": "17:00"
+      "time_bjt": "18:00"
     },
     {
       "id": "fb-seriea-2026-162",
