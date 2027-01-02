@@ -1,13 +1,13 @@
 {
-  "updated_at_utc": "2027-01-02T17:19:00Z",
-  "updated_at_bjt": "2027-01-03 01:19:00",
+  "updated_at_utc": "2027-01-02T18:19:32Z",
+  "updated_at_bjt": "2027-01-03 02:19:32",
   "timezone": "Asia/Shanghai (UTC+8)",
   "counts": {
-    "total": 256,
-    "football": 243,
+    "total": 257,
+    "football": 244,
     "badminton": 7,
     "cs2": 6,
-    "live": 3,
+    "live": 4,
     "teams": 441,
     "finished": 40
   },
@@ -11046,7 +11046,7 @@
         "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/Spain%20-%20LaLiga/Valencia%20CF.png"
       },
       "venue": "Estadio Ciutat de València",
-      "status": "upcoming",
+      "status": "finished",
       "score": null,
       "highlight": false,
       "tags": [
@@ -11098,7 +11098,7 @@
         "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/France%20-%20Ligue%201/Olympique%20Marseille.png"
       },
       "venue": "Stade Francis-Le Blé",
-      "status": "live",
+      "status": "finished",
       "score": null,
       "highlight": true,
       "tags": [
@@ -11170,8 +11170,8 @@
           "url": "https://www.twitch.tv/97zoner"
         },
         {
-          "label": "Twitch(RU)",
-          "url": "https://www.twitch.tv/i_am_handy"
+          "label": "Kick(PL)",
+          "url": "https://kick.com/majkibets"
         },
         {
           "label": "BO3.gg 赛事详情",
@@ -11275,7 +11275,7 @@
         "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Aston%20Villa.png"
       },
       "venue": "Vitality Stadium",
-      "status": "upcoming",
+      "status": "live",
       "score": null,
       "highlight": false,
       "tags": [
@@ -11329,7 +11329,7 @@
         "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/Spain%20-%20LaLiga/CA%20Osasuna.png"
       },
       "venue": "Anoeta",
-      "status": "upcoming",
+      "status": "live",
       "score": null,
       "highlight": false,
       "tags": [
@@ -24049,6 +24049,61 @@
       "start_time_bjt": "2027-01-31 00:15",
       "date_bjt": "2027-01-31",
       "time_bjt": "00:15"
+    },
+    {
+      "id": "fb-epl-2026-224",
+      "category": "football",
+      "sub_category": "epl",
+      "league": "英超",
+      "round": "第 23 轮",
+      "title": "切尔西 vs 诺丁汉森林",
+      "home": {
+        "key": "football:切尔西",
+        "name": "切尔西",
+        "en": "Chelsea",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/history/2021-22/England%20-%20Premier%20League/Chelsea.png"
+      },
+      "away": {
+        "key": "football:诺丁汉森林",
+        "name": "诺丁汉森林",
+        "en": "Nott'm Forest",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Nottingham%20Forest.png"
+      },
+      "venue": "Stamford Bridge",
+      "status": "upcoming",
+      "score": null,
+      "highlight": true,
+      "tags": [
+        "英超",
+        "蓝军",
+        "车子",
+        "森林"
+      ],
+      "watch_links": [
+        {
+          "label": "咪咕视频（英超）",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "爱奇艺体育",
+          "url": "https://sports.iqiyi.com/search?key=%E5%88%87%E5%B0%94%E8%A5%BF%20%E8%AF%BA%E4%B8%81%E6%B1%89%E6%A3%AE%E6%9E%97"
+        }
+      ],
+      "review_links": [
+        {
+          "label": "虎扑赛后热议",
+          "url": "https://bbs.hupu.com/search?q=%E5%88%87%E5%B0%94%E8%A5%BF%20%E8%AF%BA%E4%B8%81%E6%B1%89%E6%A3%AE%E6%9E%97"
+        },
+        {
+          "label": "B站赛后评论",
+          "url": "https://search.bilibili.com/all?keyword=%E5%88%87%E5%B0%94%E8%A5%BF%20%E8%AF%BA%E4%B8%81%E6%B1%89%E6%A3%AE%E6%9E%97"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2027-01-30T17:30:00Z",
+      "start_time_bjt": "2027-01-31 01:30",
+      "date_bjt": "2027-01-31",
+      "time_bjt": "01:30"
     },
     {
       "id": "bwf-tmt-5947",
