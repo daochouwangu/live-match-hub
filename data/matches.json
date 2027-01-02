@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2027-01-02T20:19:02Z",
-  "updated_at_bjt": "2027-01-03 04:19:02",
+  "updated_at_utc": "2027-01-02T21:19:09Z",
+  "updated_at_bjt": "2027-01-03 05:19:09",
   "timezone": "Asia/Shanghai (UTC+8)",
   "counts": {
     "total": 260,
@@ -11643,12 +11643,12 @@
           "url": "https://kick.com/rlgcs"
         },
         {
-          "label": "Twitch(RU)",
-          "url": "https://www.twitch.tv/betboom_cs_ru2"
+          "label": "Kick(ES)",
+          "url": "https://kick.com/forg1"
         },
         {
-          "label": "Kick(ES)",
-          "url": "https://kick.com/kronyii"
+          "label": "YouTube(PT)",
+          "url": "https://www.youtube.com/watch?v=Yz6nnVeFf5Y"
         },
         {
           "label": "BO3.gg 赛事详情",
@@ -11674,10 +11674,10 @@
         }
       ],
       "source": "BO3.gg",
-      "start_time_utc": "2027-01-02T21:00:00Z",
-      "start_time_bjt": "2027-01-03 05:00",
+      "start_time_utc": "2027-01-02T21:45:00Z",
+      "start_time_bjt": "2027-01-03 05:45",
       "date_bjt": "2027-01-03",
-      "time_bjt": "05:00"
+      "time_bjt": "05:45"
     },
     {
       "id": "cs2-bo3-136767",
