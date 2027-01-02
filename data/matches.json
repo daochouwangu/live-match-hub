@@ -1,13 +1,13 @@
 {
-  "updated_at_utc": "2027-01-02T19:18:55Z",
-  "updated_at_bjt": "2027-01-03 03:18:55",
+  "updated_at_utc": "2027-01-02T20:19:02Z",
+  "updated_at_bjt": "2027-01-03 04:19:02",
   "timezone": "Asia/Shanghai (UTC+8)",
   "counts": {
-    "total": 257,
-    "football": 244,
+    "total": 260,
+    "football": 248,
     "badminton": 7,
-    "cs2": 6,
-    "live": 3,
+    "cs2": 5,
+    "live": 6,
     "teams": 441,
     "finished": 40
   },
@@ -11132,77 +11132,6 @@
       "time_bjt": "00:00"
     },
     {
-      "id": "cs2-bo3-136655",
-      "category": "cs2",
-      "sub_category": "tier_b",
-      "league": "RES Showdown 5: Europe",
-      "round": "BO3 · B级",
-      "title": "Virtus.pro vs LUNTIKI",
-      "home": {
-        "key": "cs2:virtus.pro",
-        "name": "Virtus.pro",
-        "en": "Virtus.pro",
-        "logo": "https://files.bo3.gg/uploads/team/720/image/webp-7525554b927e72c3a4a5bea3ced72310.webp"
-      },
-      "away": {
-        "key": "cs2:luntiki",
-        "name": "LUNTIKI",
-        "en": "LUNTIKI",
-        "logo": "https://files.bo3.gg/uploads/team/25757/image/webp-8e79babe76259e3066764256fa8889d9.webp"
-      },
-      "venue": "线上/线下赛",
-      "status": "live",
-      "score": "1 - 1",
-      "highlight": true,
-      "tier": "B",
-      "tags": [
-        "BO3",
-        "B级赛事",
-        "关注战队"
-      ],
-      "watch_links": [
-        {
-          "label": "官方 Kick(EN)",
-          "url": "https://kick.com/rlgcs"
-        },
-        {
-          "label": "Twitch(RU)",
-          "url": "https://www.twitch.tv/97zoner"
-        },
-        {
-          "label": "Kick(PL)",
-          "url": "https://kick.com/majkibets"
-        },
-        {
-          "label": "BO3.gg 赛事详情",
-          "url": "https://bo3.gg/matches/virtus-pro-vs-luntiki-02-01-2027"
-        },
-        {
-          "label": "B站 CS2 直播",
-          "url": "https://live.bilibili.com/p/eden/area-tags?parentAreaId=2&areaId=89"
-        }
-      ],
-      "review_links": [
-        {
-          "label": "虎扑 CS2 热议",
-          "url": "https://bbs.hupu.com/search?q=CS2%20Virtus.pro%20LUNTIKI"
-        },
-        {
-          "label": "B站赛后复盘",
-          "url": "https://search.bilibili.com/all?keyword=CS2%20Virtus.pro%20LUNTIKI"
-        },
-        {
-          "label": "BO3.gg 赛后数据",
-          "url": "https://bo3.gg/matches/virtus-pro-vs-luntiki-02-01-2027"
-        }
-      ],
-      "source": "BO3.gg",
-      "start_time_utc": "2027-01-02T16:40:00Z",
-      "start_time_bjt": "2027-01-03 00:40",
-      "date_bjt": "2027-01-03",
-      "time_bjt": "00:40"
-    },
-    {
       "id": "fb-seriea-2026-168",
       "category": "football",
       "sub_category": "seriea",
@@ -11275,7 +11204,7 @@
         "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Aston%20Villa.png"
       },
       "venue": "Vitality Stadium",
-      "status": "live",
+      "status": "finished",
       "score": null,
       "highlight": false,
       "tags": [
@@ -11329,7 +11258,7 @@
         "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/Spain%20-%20LaLiga/CA%20Osasuna.png"
       },
       "venue": "Anoeta",
-      "status": "live",
+      "status": "finished",
       "score": null,
       "highlight": false,
       "tags": [
@@ -11382,7 +11311,7 @@
         "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/Italy%20-%20Serie%20A/AC%20Milan.png"
       },
       "venue": "Brianteo",
-      "status": "upcoming",
+      "status": "live",
       "score": null,
       "highlight": true,
       "tags": [
@@ -11436,7 +11365,7 @@
         "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/France%20-%20Ligue%201/Angers%20SCO.png"
       },
       "venue": "Stadium de Toulouse",
-      "status": "upcoming",
+      "status": "live",
       "score": null,
       "highlight": false,
       "tags": [
@@ -11488,7 +11417,7 @@
         "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/France%20-%20Ligue%201/OGC%20Nice.png"
       },
       "venue": "Stade Louis II",
-      "status": "upcoming",
+      "status": "live",
       "score": null,
       "highlight": true,
       "tags": [
@@ -11541,7 +11470,7 @@
         "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/France%20-%20Ligue%201/AJ%20Auxerre.png"
       },
       "venue": "Stade du Moustoir",
-      "status": "upcoming",
+      "status": "live",
       "score": null,
       "highlight": false,
       "tags": [
@@ -11593,7 +11522,7 @@
         "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/France%20-%20Ligue%201/Stade%20Rennais%20FC.png"
       },
       "venue": "Stade de l'Aube",
-      "status": "upcoming",
+      "status": "live",
       "score": null,
       "highlight": false,
       "tags": [
@@ -11645,7 +11574,7 @@
         "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/Spain%20-%20LaLiga/FC%20Barcelona.png"
       },
       "venue": "RCDE Stadium",
-      "status": "upcoming",
+      "status": "live",
       "score": null,
       "highlight": true,
       "tags": [
@@ -11714,20 +11643,20 @@
           "url": "https://kick.com/rlgcs"
         },
         {
+          "label": "Twitch(RU)",
+          "url": "https://www.twitch.tv/betboom_cs_ru2"
+        },
+        {
+          "label": "Kick(ES)",
+          "url": "https://kick.com/kronyii"
+        },
+        {
           "label": "BO3.gg 赛事详情",
           "url": "https://bo3.gg/matches/imperial-vs-dkr-02-01-2027"
         },
         {
           "label": "B站 CS2 直播",
           "url": "https://live.bilibili.com/p/eden/area-tags?parentAreaId=2&areaId=89"
-        },
-        {
-          "label": "虎牙 CS2 直播",
-          "url": "https://www.huya.com/g/862"
-        },
-        {
-          "label": "斗鱼 CS2 直播",
-          "url": "https://www.douyu.com/g_CSGO"
         }
       ],
       "review_links": [
@@ -12434,7 +12363,7 @@
       "sub_category": "tier_b",
       "league": "RES Showdown 5: Europe",
       "round": "BO3 · B级",
-      "title": "fnatic vs TBD",
+      "title": "fnatic vs LUNTIKI",
       "home": {
         "key": "cs2:fnatic",
         "name": "fnatic",
@@ -12442,10 +12371,10 @@
         "logo": "https://files.bo3.gg/uploads/team/786/image/ad89f7dc89e3fa6517672637f67cefb5.png"
       },
       "away": {
-        "key": "",
-        "name": "TBD",
-        "en": "TBD",
-        "logo": ""
+        "key": "cs2:luntiki",
+        "name": "LUNTIKI",
+        "en": "LUNTIKI",
+        "logo": "https://files.bo3.gg/uploads/team/25757/image/webp-8e79babe76259e3066764256fa8889d9.webp"
       },
       "venue": "线上/线下赛",
       "status": "upcoming",
@@ -12464,7 +12393,7 @@
         },
         {
           "label": "BO3.gg 赛事详情",
-          "url": "https://bo3.gg/matches/fnatic-vs-0d0aa789e9-03-01-2027"
+          "url": "https://bo3.gg/matches/fnatic-vs-luntiki-03-01-2027"
         },
         {
           "label": "B站 CS2 直播",
@@ -12479,7 +12408,20 @@
           "url": "https://www.douyu.com/g_CSGO"
         }
       ],
-      "review_links": [],
+      "review_links": [
+        {
+          "label": "虎扑 CS2 热议",
+          "url": "https://bbs.hupu.com/search?q=CS2%20fnatic%20LUNTIKI"
+        },
+        {
+          "label": "B站赛后复盘",
+          "url": "https://search.bilibili.com/all?keyword=CS2%20fnatic%20LUNTIKI"
+        },
+        {
+          "label": "BO3.gg 赛后数据",
+          "url": "https://bo3.gg/matches/fnatic-vs-luntiki-03-01-2027"
+        }
+      ],
       "source": "BO3.gg",
       "start_time_utc": "2027-01-03T17:00:00Z",
       "start_time_bjt": "2027-01-04 01:00",
@@ -24104,6 +24046,214 @@
       "start_time_bjt": "2027-01-31 01:30",
       "date_bjt": "2027-01-31",
       "time_bjt": "01:30"
+    },
+    {
+      "id": "fb-ligue1-2026-156",
+      "category": "football",
+      "sub_category": "ligue1",
+      "league": "法甲",
+      "round": "第 18 轮",
+      "title": "勒芒 vs 尼斯",
+      "home": {
+        "key": "football:勒芒",
+        "name": "勒芒",
+        "en": "Le Mans FC",
+        "logo": ""
+      },
+      "away": {
+        "key": "football:尼斯",
+        "name": "尼斯",
+        "en": "OGC Nice",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/France%20-%20Ligue%201/OGC%20Nice.png"
+      },
+      "venue": "Stade Marie-Marvingt",
+      "status": "upcoming",
+      "score": null,
+      "highlight": false,
+      "tags": [
+        "法甲"
+      ],
+      "watch_links": [
+        {
+          "label": "咪咕视频（法甲）",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "爱奇艺体育",
+          "url": "https://sports.iqiyi.com/search?key=%E5%8B%92%E8%8A%92%20%E5%B0%BC%E6%96%AF"
+        }
+      ],
+      "review_links": [
+        {
+          "label": "虎扑赛后热议",
+          "url": "https://bbs.hupu.com/search?q=%E5%8B%92%E8%8A%92%20%E5%B0%BC%E6%96%AF"
+        },
+        {
+          "label": "B站赛后评论",
+          "url": "https://search.bilibili.com/all?keyword=%E5%8B%92%E8%8A%92%20%E5%B0%BC%E6%96%AF"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2027-01-30T19:45:00Z",
+      "start_time_bjt": "2027-01-31 03:45",
+      "date_bjt": "2027-01-31",
+      "time_bjt": "03:45"
+    },
+    {
+      "id": "fb-ligue1-2026-162",
+      "category": "football",
+      "sub_category": "ligue1",
+      "league": "法甲",
+      "round": "第 18 轮",
+      "title": "图卢兹 vs 朗斯",
+      "home": {
+        "key": "football:图卢兹",
+        "name": "图卢兹",
+        "en": "Toulouse FC",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/France%20-%20Ligue%201/FC%20Toulouse.png"
+      },
+      "away": {
+        "key": "football:朗斯",
+        "name": "朗斯",
+        "en": "RC Lens",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/France%20-%20Ligue%201/RC%20Lens.png"
+      },
+      "venue": "Stadium de Toulouse",
+      "status": "upcoming",
+      "score": null,
+      "highlight": false,
+      "tags": [
+        "法甲"
+      ],
+      "watch_links": [
+        {
+          "label": "咪咕视频（法甲）",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "爱奇艺体育",
+          "url": "https://sports.iqiyi.com/search?key=%E5%9B%BE%E5%8D%A2%E5%85%B9%20%E6%9C%97%E6%96%AF"
+        }
+      ],
+      "review_links": [
+        {
+          "label": "虎扑赛后热议",
+          "url": "https://bbs.hupu.com/search?q=%E5%9B%BE%E5%8D%A2%E5%85%B9%20%E6%9C%97%E6%96%AF"
+        },
+        {
+          "label": "B站赛后评论",
+          "url": "https://search.bilibili.com/all?keyword=%E5%9B%BE%E5%8D%A2%E5%85%B9%20%E6%9C%97%E6%96%AF"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2027-01-30T19:45:00Z",
+      "start_time_bjt": "2027-01-31 03:45",
+      "date_bjt": "2027-01-31",
+      "time_bjt": "03:45"
+    },
+    {
+      "id": "fb-ligue1-2026-160",
+      "category": "football",
+      "sub_category": "ligue1",
+      "league": "法甲",
+      "round": "第 18 轮",
+      "title": "巴黎FC vs 欧塞尔",
+      "home": {
+        "key": "football:巴黎fc",
+        "name": "巴黎FC",
+        "en": "Paris FC",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/France%20-%20Ligue%201/Paris%20FC.png"
+      },
+      "away": {
+        "key": "football:欧塞尔",
+        "name": "欧塞尔",
+        "en": "AJ Auxerre",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/France%20-%20Ligue%201/AJ%20Auxerre.png"
+      },
+      "venue": "Stade Charléty",
+      "status": "upcoming",
+      "score": null,
+      "highlight": false,
+      "tags": [
+        "法甲"
+      ],
+      "watch_links": [
+        {
+          "label": "咪咕视频（法甲）",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "爱奇艺体育",
+          "url": "https://sports.iqiyi.com/search?key=%E5%B7%B4%E9%BB%8EFC%20%E6%AC%A7%E5%A1%9E%E5%B0%94"
+        }
+      ],
+      "review_links": [
+        {
+          "label": "虎扑赛后热议",
+          "url": "https://bbs.hupu.com/search?q=%E5%B7%B4%E9%BB%8EFC%20%E6%AC%A7%E5%A1%9E%E5%B0%94"
+        },
+        {
+          "label": "B站赛后评论",
+          "url": "https://search.bilibili.com/all?keyword=%E5%B7%B4%E9%BB%8EFC%20%E6%AC%A7%E5%A1%9E%E5%B0%94"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2027-01-30T19:45:00Z",
+      "start_time_bjt": "2027-01-31 03:45",
+      "date_bjt": "2027-01-31",
+      "time_bjt": "03:45"
+    },
+    {
+      "id": "fb-ligue1-2026-154",
+      "category": "football",
+      "sub_category": "ligue1",
+      "league": "法甲",
+      "round": "第 18 轮",
+      "title": "昂热 vs 勒阿弗尔",
+      "home": {
+        "key": "football:昂热",
+        "name": "昂热",
+        "en": "Angers SCO",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/France%20-%20Ligue%201/Angers%20SCO.png"
+      },
+      "away": {
+        "key": "football:勒阿弗尔",
+        "name": "勒阿弗尔",
+        "en": "Havre Athletic Club",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/France%20-%20Ligue%201/Le%20Havre%20AC.png"
+      },
+      "venue": "Stade Raymond Kopa",
+      "status": "upcoming",
+      "score": null,
+      "highlight": false,
+      "tags": [
+        "法甲"
+      ],
+      "watch_links": [
+        {
+          "label": "咪咕视频（法甲）",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "爱奇艺体育",
+          "url": "https://sports.iqiyi.com/search?key=%E6%98%82%E7%83%AD%20%E5%8B%92%E9%98%BF%E5%BC%97%E5%B0%94"
+        }
+      ],
+      "review_links": [
+        {
+          "label": "虎扑赛后热议",
+          "url": "https://bbs.hupu.com/search?q=%E6%98%82%E7%83%AD%20%E5%8B%92%E9%98%BF%E5%BC%97%E5%B0%94"
+        },
+        {
+          "label": "B站赛后评论",
+          "url": "https://search.bilibili.com/all?keyword=%E6%98%82%E7%83%AD%20%E5%8B%92%E9%98%BF%E5%BC%97%E5%B0%94"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2027-01-30T19:45:00Z",
+      "start_time_bjt": "2027-01-31 03:45",
+      "date_bjt": "2027-01-31",
+      "time_bjt": "03:45"
     },
     {
       "id": "bwf-tmt-5947",
