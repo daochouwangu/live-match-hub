@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2027-01-02T04:20:09Z",
-  "updated_at_bjt": "2027-01-02 12:20:09",
+  "updated_at_utc": "2027-01-02T05:19:05Z",
+  "updated_at_bjt": "2027-01-02 13:19:05",
   "timezone": "Asia/Shanghai (UTC+8)",
   "counts": {
     "total": 243,
@@ -8317,6 +8317,58 @@
   ],
   "finished_matches": [
     {
+      "id": "fb-epl-2026-186",
+      "category": "football",
+      "sub_category": "epl",
+      "league": "英超",
+      "round": "第 19 轮",
+      "title": "利兹联 vs 埃弗顿",
+      "home": {
+        "key": "football:利兹联",
+        "name": "利兹联",
+        "en": "Leeds",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Leeds%20United.png"
+      },
+      "away": {
+        "key": "football:埃弗顿",
+        "name": "埃弗顿",
+        "en": "Everton",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Everton%20FC.png"
+      },
+      "venue": "Elland Road",
+      "status": "finished",
+      "score": "3 - 1",
+      "highlight": false,
+      "tags": [
+        "英超"
+      ],
+      "watch_links": [
+        {
+          "label": "咪咕视频（英超）",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "爱奇艺体育",
+          "url": "https://sports.iqiyi.com/search?key=%E5%88%A9%E5%85%B9%E8%81%94%20%E5%9F%83%E5%BC%97%E9%A1%BF"
+        }
+      ],
+      "review_links": [
+        {
+          "label": "虎扑赛后热议",
+          "url": "https://bbs.hupu.com/search?q=%E5%88%A9%E5%85%B9%E8%81%94%20%E5%9F%83%E5%BC%97%E9%A1%BF"
+        },
+        {
+          "label": "B站赛后评论",
+          "url": "https://search.bilibili.com/all?keyword=%E5%88%A9%E5%85%B9%E8%81%94%20%E5%9F%83%E5%BC%97%E9%A1%BF"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2027-01-01T20:00:00Z",
+      "start_time_bjt": "2027-01-02 04:00",
+      "date_bjt": "2027-01-02",
+      "time_bjt": "04:00"
+    },
+    {
       "id": "fb-epl-2026-171",
       "category": "football",
       "sub_category": "epl",
@@ -10400,55 +10452,6 @@
       "start_time_bjt": "2026-12-20 19:30",
       "date_bjt": "2026-12-20",
       "time_bjt": "19:30"
-    },
-    {
-      "id": "cs2-bo3-136356",
-      "category": "cs2",
-      "sub_category": "tier_a",
-      "league": "eXTREMESLAND 2026",
-      "round": "BO3 · A级",
-      "title": "TYLOO vs BC.Game",
-      "home": {
-        "key": "cs2:tyloo",
-        "name": "TYLOO",
-        "en": "TYLOO",
-        "logo": "https://files.bo3.gg/uploads/team/757/image/17873415da0f03df35299283b43408d7.png"
-      },
-      "away": {
-        "key": "cs2:bc.game",
-        "name": "BC.Game",
-        "en": "BC.Game",
-        "logo": "https://files.bo3.gg/uploads/team/10844/image/webp-af00945fca6e79b15d240acc1d1e3148.webp"
-      },
-      "venue": "线上/线下赛",
-      "status": "finished",
-      "score": "0 - 2",
-      "highlight": true,
-      "tier": "A",
-      "tags": [
-        "BO3",
-        "A级赛事"
-      ],
-      "watch_links": [],
-      "review_links": [
-        {
-          "label": "虎扑 CS2 热议",
-          "url": "https://bbs.hupu.com/search?q=CS2%20TYLOO%20BC.Game"
-        },
-        {
-          "label": "B站赛后复盘",
-          "url": "https://search.bilibili.com/all?keyword=CS2%20TYLOO%20BC.Game"
-        },
-        {
-          "label": "BO3.gg 赛后数据",
-          "url": "https://bo3.gg/matches/tyloo-cs-go-vs-bc-game-20-12-2026"
-        }
-      ],
-      "source": "BO3.gg",
-      "start_time_utc": "2026-12-20T09:55:00Z",
-      "start_time_bjt": "2026-12-20 17:55",
-      "date_bjt": "2026-12-20",
-      "time_bjt": "17:55"
     }
   ],
   "matches": [
@@ -10473,7 +10476,7 @@
       },
       "venue": "Elland Road",
       "status": "finished",
-      "score": null,
+      "score": "3 - 1",
       "highlight": false,
       "tags": [
         "英超"
