@@ -1,13 +1,13 @@
 {
-  "updated_at_utc": "2027-01-02T09:18:48Z",
-  "updated_at_bjt": "2027-01-02 17:18:48",
+  "updated_at_utc": "2027-01-02T10:18:51Z",
+  "updated_at_bjt": "2027-01-02 18:18:51",
   "timezone": "Asia/Shanghai (UTC+8)",
   "counts": {
     "total": 243,
     "football": 230,
     "badminton": 7,
     "cs2": 6,
-    "live": 0,
+    "live": 1,
     "teams": 442,
     "finished": 40
   },
@@ -10527,8 +10527,8 @@
         "logo": "https://files.bo3.gg/uploads/team/537/image/cf17a36b4e98a194a9c01f773e1e5b2d.png"
       },
       "venue": "线上/线下赛",
-      "status": "upcoming",
-      "score": null,
+      "status": "live",
+      "score": "0 - 0",
       "highlight": true,
       "tier": "B",
       "tags": [
@@ -10573,10 +10573,10 @@
         }
       ],
       "source": "BO3.gg",
-      "start_time_utc": "2027-01-02T10:00:00Z",
-      "start_time_bjt": "2027-01-02 18:00",
+      "start_time_utc": "2027-01-02T10:20:00Z",
+      "start_time_bjt": "2027-01-02 18:20",
       "date_bjt": "2027-01-02",
-      "time_bjt": "18:00"
+      "time_bjt": "18:20"
     },
     {
       "id": "fb-seriea-2026-162",
