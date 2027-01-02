@@ -1,14 +1,14 @@
 {
-  "updated_at_utc": "2027-01-02T15:18:45Z",
-  "updated_at_bjt": "2027-01-02 23:18:45",
+  "updated_at_utc": "2027-01-02T16:18:59Z",
+  "updated_at_bjt": "2027-01-03 00:18:59",
   "timezone": "Asia/Shanghai (UTC+8)",
   "counts": {
-    "total": 255,
-    "football": 242,
+    "total": 256,
+    "football": 243,
     "badminton": 7,
     "cs2": 6,
-    "live": 9,
-    "teams": 442,
+    "live": 7,
+    "teams": 441,
     "finished": 40
   },
   "sources": {
@@ -2509,19 +2509,6 @@
       "en": "Invicta",
       "aliases": [],
       "logo": "https://files.bo3.gg/uploads/team/22420/image/webp-ece84484b8a5e39baca5dc4f2abb68ae.webp"
-    },
-    {
-      "key": "cs2:johnny speeds",
-      "category": "cs2",
-      "sub_category": "cs2",
-      "league": "CS2",
-      "leagues": [
-        "CS2"
-      ],
-      "name": "Johnny Speeds",
-      "en": "Johnny Speeds",
-      "aliases": [],
-      "logo": "https://files.bo3.gg/uploads/team/9847/image/webp-4fa68f375d60fd65237b73f80504034d.webp"
     },
     {
       "key": "cs2:k27",
@@ -10688,7 +10675,7 @@
         "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/Italy%20-%20Serie%20A/SS%20Lazio.png"
       },
       "venue": "Artemio Franchi",
-      "status": "live",
+      "status": "finished",
       "score": null,
       "highlight": false,
       "tags": [
@@ -10742,7 +10729,7 @@
         "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/history/2021-22/Italy%20-%20Serie%20A/Venezia.png"
       },
       "venue": "Olimpico - Grande Torino",
-      "status": "live",
+      "status": "finished",
       "score": null,
       "highlight": false,
       "tags": [
@@ -10773,77 +10760,6 @@
       "start_time_bjt": "2027-01-02 22:00",
       "date_bjt": "2027-01-02",
       "time_bjt": "22:00"
-    },
-    {
-      "id": "cs2-bo3-136654",
-      "category": "cs2",
-      "sub_category": "tier_b",
-      "league": "RES Showdown 5: Europe",
-      "round": "BO3 · B级",
-      "title": "fnatic vs Johnny Speeds",
-      "home": {
-        "key": "cs2:fnatic",
-        "name": "fnatic",
-        "en": "fnatic",
-        "logo": "https://files.bo3.gg/uploads/team/786/image/ad89f7dc89e3fa6517672637f67cefb5.png"
-      },
-      "away": {
-        "key": "cs2:johnny speeds",
-        "name": "Johnny Speeds",
-        "en": "Johnny Speeds",
-        "logo": "https://files.bo3.gg/uploads/team/9847/image/webp-4fa68f375d60fd65237b73f80504034d.webp"
-      },
-      "venue": "线上/线下赛",
-      "status": "live",
-      "score": "1 - 0",
-      "highlight": true,
-      "tier": "B",
-      "tags": [
-        "BO3",
-        "B级赛事",
-        "关注战队"
-      ],
-      "watch_links": [
-        {
-          "label": "官方 Kick(EN)",
-          "url": "https://kick.com/rlgcs"
-        },
-        {
-          "label": "官方 YouTube(UK)",
-          "url": "https://www.youtube.com/watch?v=83_28yWwDmc"
-        },
-        {
-          "label": "官方 Twitch(UK)",
-          "url": "https://www.twitch.tv/cs2_maincast"
-        },
-        {
-          "label": "BO3.gg 赛事详情",
-          "url": "https://bo3.gg/matches/fnatic-vs-johnny-speeds-02-01-2027"
-        },
-        {
-          "label": "B站 CS2 直播",
-          "url": "https://live.bilibili.com/p/eden/area-tags?parentAreaId=2&areaId=89"
-        }
-      ],
-      "review_links": [
-        {
-          "label": "虎扑 CS2 热议",
-          "url": "https://bbs.hupu.com/search?q=CS2%20fnatic%20Johnny%20Speeds"
-        },
-        {
-          "label": "B站赛后复盘",
-          "url": "https://search.bilibili.com/all?keyword=CS2%20fnatic%20Johnny%20Speeds"
-        },
-        {
-          "label": "BO3.gg 赛后数据",
-          "url": "https://bo3.gg/matches/fnatic-vs-johnny-speeds-02-01-2027"
-        }
-      ],
-      "source": "BO3.gg",
-      "start_time_utc": "2027-01-02T14:25:00Z",
-      "start_time_bjt": "2027-01-02 22:25",
-      "date_bjt": "2027-01-02",
-      "time_bjt": "22:25"
     },
     {
       "id": "fb-epl-2026-187",
@@ -11182,7 +11098,7 @@
         "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/France%20-%20Ligue%201/Olympique%20Marseille.png"
       },
       "venue": "Stade Francis-Le Blé",
-      "status": "upcoming",
+      "status": "live",
       "score": null,
       "highlight": true,
       "tags": [
@@ -11214,6 +11130,77 @@
       "start_time_bjt": "2027-01-03 00:00",
       "date_bjt": "2027-01-03",
       "time_bjt": "00:00"
+    },
+    {
+      "id": "cs2-bo3-136655",
+      "category": "cs2",
+      "sub_category": "tier_b",
+      "league": "RES Showdown 5: Europe",
+      "round": "BO3 · B级",
+      "title": "Virtus.pro vs LUNTIKI",
+      "home": {
+        "key": "cs2:virtus.pro",
+        "name": "Virtus.pro",
+        "en": "Virtus.pro",
+        "logo": "https://files.bo3.gg/uploads/team/720/image/webp-7525554b927e72c3a4a5bea3ced72310.webp"
+      },
+      "away": {
+        "key": "cs2:luntiki",
+        "name": "LUNTIKI",
+        "en": "LUNTIKI",
+        "logo": "https://files.bo3.gg/uploads/team/25757/image/webp-8e79babe76259e3066764256fa8889d9.webp"
+      },
+      "venue": "线上/线下赛",
+      "status": "upcoming",
+      "score": null,
+      "highlight": true,
+      "tier": "B",
+      "tags": [
+        "BO3",
+        "B级赛事",
+        "关注战队"
+      ],
+      "watch_links": [
+        {
+          "label": "官方 Kick(EN)",
+          "url": "https://kick.com/rlgcs"
+        },
+        {
+          "label": "BO3.gg 赛事详情",
+          "url": "https://bo3.gg/matches/virtus-pro-vs-luntiki-02-01-2027"
+        },
+        {
+          "label": "B站 CS2 直播",
+          "url": "https://live.bilibili.com/p/eden/area-tags?parentAreaId=2&areaId=89"
+        },
+        {
+          "label": "虎牙 CS2 直播",
+          "url": "https://www.huya.com/g/862"
+        },
+        {
+          "label": "斗鱼 CS2 直播",
+          "url": "https://www.douyu.com/g_CSGO"
+        }
+      ],
+      "review_links": [
+        {
+          "label": "虎扑 CS2 热议",
+          "url": "https://bbs.hupu.com/search?q=CS2%20Virtus.pro%20LUNTIKI"
+        },
+        {
+          "label": "B站赛后复盘",
+          "url": "https://search.bilibili.com/all?keyword=CS2%20Virtus.pro%20LUNTIKI"
+        },
+        {
+          "label": "BO3.gg 赛后数据",
+          "url": "https://bo3.gg/matches/virtus-pro-vs-luntiki-02-01-2027"
+        }
+      ],
+      "source": "BO3.gg",
+      "start_time_utc": "2027-01-02T16:30:00Z",
+      "start_time_bjt": "2027-01-03 00:30",
+      "date_bjt": "2027-01-03",
+      "time_bjt": "00:30"
     },
     {
       "id": "fb-seriea-2026-168",
@@ -11374,77 +11361,6 @@
       "start_time_bjt": "2027-01-03 01:30",
       "date_bjt": "2027-01-03",
       "time_bjt": "01:30"
-    },
-    {
-      "id": "cs2-bo3-136655",
-      "category": "cs2",
-      "sub_category": "tier_b",
-      "league": "RES Showdown 5: Europe",
-      "round": "BO3 · B级",
-      "title": "Virtus.pro vs LUNTIKI",
-      "home": {
-        "key": "cs2:virtus.pro",
-        "name": "Virtus.pro",
-        "en": "Virtus.pro",
-        "logo": "https://files.bo3.gg/uploads/team/720/image/webp-7525554b927e72c3a4a5bea3ced72310.webp"
-      },
-      "away": {
-        "key": "cs2:luntiki",
-        "name": "LUNTIKI",
-        "en": "LUNTIKI",
-        "logo": "https://files.bo3.gg/uploads/team/25757/image/webp-8e79babe76259e3066764256fa8889d9.webp"
-      },
-      "venue": "线上/线下赛",
-      "status": "upcoming",
-      "score": null,
-      "highlight": true,
-      "tier": "B",
-      "tags": [
-        "BO3",
-        "B级赛事",
-        "关注战队"
-      ],
-      "watch_links": [
-        {
-          "label": "官方 Kick(EN)",
-          "url": "https://kick.com/rlgcs"
-        },
-        {
-          "label": "BO3.gg 赛事详情",
-          "url": "https://bo3.gg/matches/virtus-pro-vs-luntiki-02-01-2027"
-        },
-        {
-          "label": "B站 CS2 直播",
-          "url": "https://live.bilibili.com/p/eden/area-tags?parentAreaId=2&areaId=89"
-        },
-        {
-          "label": "虎牙 CS2 直播",
-          "url": "https://www.huya.com/g/862"
-        },
-        {
-          "label": "斗鱼 CS2 直播",
-          "url": "https://www.douyu.com/g_CSGO"
-        }
-      ],
-      "review_links": [
-        {
-          "label": "虎扑 CS2 热议",
-          "url": "https://bbs.hupu.com/search?q=CS2%20Virtus.pro%20LUNTIKI"
-        },
-        {
-          "label": "B站赛后复盘",
-          "url": "https://search.bilibili.com/all?keyword=CS2%20Virtus.pro%20LUNTIKI"
-        },
-        {
-          "label": "BO3.gg 赛后数据",
-          "url": "https://bo3.gg/matches/virtus-pro-vs-luntiki-02-01-2027"
-        }
-      ],
-      "source": "BO3.gg",
-      "start_time_utc": "2027-01-02T19:00:00Z",
-      "start_time_bjt": "2027-01-03 03:00",
-      "date_bjt": "2027-01-03",
-      "time_bjt": "03:00"
     },
     {
       "id": "fb-seriea-2026-166",
@@ -12511,6 +12427,64 @@
       "start_time_bjt": "2027-01-04 00:30",
       "date_bjt": "2027-01-04",
       "time_bjt": "00:30"
+    },
+    {
+      "id": "cs2-bo3-136657",
+      "category": "cs2",
+      "sub_category": "tier_b",
+      "league": "RES Showdown 5: Europe",
+      "round": "BO3 · B级",
+      "title": "fnatic vs TBD",
+      "home": {
+        "key": "cs2:fnatic",
+        "name": "fnatic",
+        "en": "fnatic",
+        "logo": "https://files.bo3.gg/uploads/team/786/image/ad89f7dc89e3fa6517672637f67cefb5.png"
+      },
+      "away": {
+        "key": "",
+        "name": "TBD",
+        "en": "TBD",
+        "logo": ""
+      },
+      "venue": "线上/线下赛",
+      "status": "upcoming",
+      "score": null,
+      "highlight": true,
+      "tier": "B",
+      "tags": [
+        "BO3",
+        "B级赛事",
+        "关注战队"
+      ],
+      "watch_links": [
+        {
+          "label": "官方 Kick(EN)",
+          "url": "https://kick.com/rlgcs"
+        },
+        {
+          "label": "BO3.gg 赛事详情",
+          "url": "https://bo3.gg/matches/fnatic-vs-4c9171b945-03-01-2027"
+        },
+        {
+          "label": "B站 CS2 直播",
+          "url": "https://live.bilibili.com/p/eden/area-tags?parentAreaId=2&areaId=89"
+        },
+        {
+          "label": "虎牙 CS2 直播",
+          "url": "https://www.huya.com/g/862"
+        },
+        {
+          "label": "斗鱼 CS2 直播",
+          "url": "https://www.douyu.com/g_CSGO"
+        }
+      ],
+      "review_links": [],
+      "source": "BO3.gg",
+      "start_time_utc": "2027-01-03T17:00:00Z",
+      "start_time_bjt": "2027-01-04 01:00",
+      "date_bjt": "2027-01-04",
+      "time_bjt": "01:00"
     },
     {
       "id": "fb-seriea-2026-167",
@@ -24020,6 +23994,61 @@
       "start_time_bjt": "2027-01-30 23:00",
       "date_bjt": "2027-01-30",
       "time_bjt": "23:00"
+    },
+    {
+      "id": "fb-ligue1-2026-159",
+      "category": "football",
+      "sub_category": "ligue1",
+      "league": "法甲",
+      "round": "第 18 轮",
+      "title": "摩纳哥 vs 巴黎圣日耳曼",
+      "home": {
+        "key": "football:摩纳哥",
+        "name": "摩纳哥",
+        "en": "AS Monaco",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/France%20-%20Ligue%201/AS%20Monaco.png"
+      },
+      "away": {
+        "key": "football:巴黎圣日耳曼",
+        "name": "巴黎圣日耳曼",
+        "en": "Paris Saint-Germain",
+        "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/France%20-%20Ligue%201/Paris%20Saint-Germain.png"
+      },
+      "venue": "Stade Louis II",
+      "status": "upcoming",
+      "score": null,
+      "highlight": true,
+      "tags": [
+        "法甲",
+        "ASM",
+        "巴黎",
+        "大巴黎"
+      ],
+      "watch_links": [
+        {
+          "label": "咪咕视频（法甲）",
+          "url": "https://www.miguvideo.com/p/home/16ed73096e0244d1ba1034d973a020fe"
+        },
+        {
+          "label": "爱奇艺体育",
+          "url": "https://sports.iqiyi.com/search?key=%E6%91%A9%E7%BA%B3%E5%93%A5%20%E5%B7%B4%E9%BB%8E%E5%9C%A3%E6%97%A5%E8%80%B3%E6%9B%BC"
+        }
+      ],
+      "review_links": [
+        {
+          "label": "虎扑赛后热议",
+          "url": "https://bbs.hupu.com/search?q=%E6%91%A9%E7%BA%B3%E5%93%A5%20%E5%B7%B4%E9%BB%8E%E5%9C%A3%E6%97%A5%E8%80%B3%E6%9B%BC"
+        },
+        {
+          "label": "B站赛后评论",
+          "url": "https://search.bilibili.com/all?keyword=%E6%91%A9%E7%BA%B3%E5%93%A5%20%E5%B7%B4%E9%BB%8E%E5%9C%A3%E6%97%A5%E8%80%B3%E6%9B%BC"
+        }
+      ],
+      "source": "FixtureDownload",
+      "start_time_utc": "2027-01-30T16:15:00Z",
+      "start_time_bjt": "2027-01-31 00:15",
+      "date_bjt": "2027-01-31",
+      "time_bjt": "00:15"
     },
     {
       "id": "bwf-tmt-5947",
