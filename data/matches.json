@@ -1,13 +1,13 @@
 {
-  "updated_at_utc": "2027-01-02T16:18:59Z",
-  "updated_at_bjt": "2027-01-03 00:18:59",
+  "updated_at_utc": "2027-01-02T17:19:00Z",
+  "updated_at_bjt": "2027-01-03 01:19:00",
   "timezone": "Asia/Shanghai (UTC+8)",
   "counts": {
     "total": 256,
     "football": 243,
     "badminton": 7,
     "cs2": 6,
-    "live": 7,
+    "live": 3,
     "teams": 441,
     "finished": 40
   },
@@ -10781,7 +10781,7 @@
         "logo": "https://crests.football-data.org/1076.png"
       },
       "venue": "Anfield",
-      "status": "live",
+      "status": "finished",
       "score": null,
       "highlight": true,
       "tags": [
@@ -10835,7 +10835,7 @@
         "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Crystal%20Palace.png"
       },
       "venue": "Gtech Community Stadium",
-      "status": "live",
+      "status": "finished",
       "score": null,
       "highlight": false,
       "tags": [
@@ -10887,7 +10887,7 @@
         "logo": "https://crests.football-data.org/322.png"
       },
       "venue": "Stadium of Light",
-      "status": "live",
+      "status": "finished",
       "score": null,
       "highlight": false,
       "tags": [
@@ -10939,7 +10939,7 @@
         "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/England%20-%20Premier%20League/Fulham%20FC.png"
       },
       "venue": "The City Ground",
-      "status": "live",
+      "status": "finished",
       "score": null,
       "highlight": false,
       "tags": [
@@ -10992,7 +10992,7 @@
         "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/history/2024-25/England%20-%20Premier%20League/Ipswich%20Town.png"
       },
       "venue": "Emirates Stadium",
-      "status": "live",
+      "status": "finished",
       "score": null,
       "highlight": true,
       "tags": [
@@ -11046,7 +11046,7 @@
         "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/logos/Spain%20-%20LaLiga/Valencia%20CF.png"
       },
       "venue": "Estadio Ciutat de València",
-      "status": "live",
+      "status": "upcoming",
       "score": null,
       "highlight": false,
       "tags": [
@@ -11151,8 +11151,8 @@
         "logo": "https://files.bo3.gg/uploads/team/25757/image/webp-8e79babe76259e3066764256fa8889d9.webp"
       },
       "venue": "线上/线下赛",
-      "status": "upcoming",
-      "score": null,
+      "status": "live",
+      "score": "1 - 0",
       "highlight": true,
       "tier": "B",
       "tags": [
@@ -11166,20 +11166,20 @@
           "url": "https://kick.com/rlgcs"
         },
         {
+          "label": "Twitch(RU)",
+          "url": "https://www.twitch.tv/97zoner"
+        },
+        {
+          "label": "Twitch(RU)",
+          "url": "https://www.twitch.tv/i_am_handy"
+        },
+        {
           "label": "BO3.gg 赛事详情",
           "url": "https://bo3.gg/matches/virtus-pro-vs-luntiki-02-01-2027"
         },
         {
           "label": "B站 CS2 直播",
           "url": "https://live.bilibili.com/p/eden/area-tags?parentAreaId=2&areaId=89"
-        },
-        {
-          "label": "虎牙 CS2 直播",
-          "url": "https://www.huya.com/g/862"
-        },
-        {
-          "label": "斗鱼 CS2 直播",
-          "url": "https://www.douyu.com/g_CSGO"
         }
       ],
       "review_links": [
@@ -11197,10 +11197,10 @@
         }
       ],
       "source": "BO3.gg",
-      "start_time_utc": "2027-01-02T16:30:00Z",
-      "start_time_bjt": "2027-01-03 00:30",
+      "start_time_utc": "2027-01-02T16:40:00Z",
+      "start_time_bjt": "2027-01-03 00:40",
       "date_bjt": "2027-01-03",
-      "time_bjt": "00:30"
+      "time_bjt": "00:40"
     },
     {
       "id": "fb-seriea-2026-168",
@@ -11222,7 +11222,7 @@
         "logo": "https://cdn.jsdelivr.net/gh/luukhopman/football-logos@master/history/2023-24/Italy%20-%20Serie%20A/Frosinone%20Calcio.png"
       },
       "venue": "Olimpico",
-      "status": "upcoming",
+      "status": "live",
       "score": null,
       "highlight": true,
       "tags": [
@@ -12464,7 +12464,7 @@
         },
         {
           "label": "BO3.gg 赛事详情",
-          "url": "https://bo3.gg/matches/fnatic-vs-4c9171b945-03-01-2027"
+          "url": "https://bo3.gg/matches/fnatic-vs-0d0aa789e9-03-01-2027"
         },
         {
           "label": "B站 CS2 直播",
